@@ -43404,31 +43404,6 @@
     "releaseKeyword": "apk"
   },
   {
-    "id": "net",
-    "name": "ÆNET",
-    "description": "An application to run open-source v2ray services, without ads and without trackers.",
-    "icon": "https://raw.githubusercontent.com/Elmoshy/aenet/main/docs/assets/icon.png",
-    "version": "Latest",
-    "latestVersion": "Latest",
-    "downloadUrl": "#",
-    "repoUrl": "https://github.com/Elmoshy/aenet",
-    "githubRepo": "Elmoshy/aenet",
-    "gitlabRepo": "",
-    "gitlabDomain": "",
-    "packageName": "com.bat.v2.MainActivity",
-    "category": "Utility",
-    "platform": "Android",
-    "size": "Varies",
-    "author": "Elmoshy",
-    "officialSite": "",
-    "screenshots": [
-      "https://i.ibb.co/nNgTWrSv/Screenshot-20261124-101457-NET.jpg",
-      "https://i.ibb.co/sJbQxKyD/Screenshot-20261124-101503-NET.jpg",
-      "https://i.ibb.co/27QRQjGb/Screenshot-20261124-101508-NET.jpg"
-    ],
-    "releaseKeyword": "apk"
-  },
-  {
     "id": "antigravit",
     "name": "Antigravit",
     "description": "Google Antigravity for development work in mobile",
