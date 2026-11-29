@@ -19,9 +19,12 @@ name: Build Data Plane
 
 on:
   workflow_dispatch:
-  # Trigger immediately after an app is approved and added
+  # Trigger immediately after an app is approved, added or updated
   workflow_run:
-    workflows: ["Process App Submissions (Batch)", "Process Bundle Submissions (Batch)"]
+    workflows:
+      - "Process App Submissions (Batch)"
+      - "Process App Updates (Batch)"
+      - "Process Bundle Submissions (Batch)"
     types:
       - completed
   release:
@@ -32,6 +35,9 @@ on:
 permissions:
   contents: write
 
+# Every workflow that writes the data branch shares this group and runs in turn.
+# Without it, a leaderboard or Sentinel push that lands while the build is running
+# is overwritten by the build's orphan snapshot, silently losing the update.
 concurrency:
   group: data-plane
   cancel-in-progress: false

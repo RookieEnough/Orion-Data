@@ -9,6 +9,12 @@ permissions:
   contents: write
   issues: write
 
+# Same group as Build Data Plane: that workflow rebuilds the data branch as an
+# orphan snapshot, so a leaderboard push must not overlap it or it is overwritten.
+concurrency:
+  group: data-plane
+  cancel-in-progress: false
+
 jobs:
   process-leaderboard:
     # Only run if the issue is a leaderboard submission

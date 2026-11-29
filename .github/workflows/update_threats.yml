@@ -9,6 +9,13 @@ on:
 permissions:
   contents: write
 
+# Same group as Build Data Plane: that workflow rebuilds the data branch as an
+# orphan snapshot and preserves sentinel/ from the copy it read at job start, so
+# a Sentinel push must not overlap it or the new shards are overwritten.
+concurrency:
+  group: data-plane
+  cancel-in-progress: false
+
 jobs:
   compile-intelligence:
     runs-on: ubuntu-latest
