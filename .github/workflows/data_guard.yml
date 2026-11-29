@@ -10,6 +10,7 @@ on:
     paths:
       - 'apps.json'
       - 'scripts/**'
+      - 'tests/**'
       - '.github/workflows/**'
   workflow_dispatch:
   schedule:
@@ -81,6 +82,18 @@ jobs:
                   want["browser_download_url"], have["browser_download_url"])
           print("data plane unit checks: PASS")
           PY
+
+      # Compuertas de CONTENIDO del catálogo. Antes no había ninguna: por eso llegaron a 232
+      # fichas sin paquete, 57 sin repositorio ni web y 11 paquetes declarados por dos fichas.
+      # Se corre en modo baseline: el catálogo de hoy es el suelo, y a partir de aquí no empeora.
+      - name: Catalog content gates (no empeorar)
+        run: python scripts/verificar_catalogo.py --baseline scripts/catalogo-baseline.json
+
+      # Las pruebas de los flujos de envío y actualización. Cada una es un defecto medido el
+      # 29-11: envíos cerrados como "aprobado" sin añadir nada, paquetes duplicados y
+      # actualizaciones que vaciaban campos de una ficha.
+      - name: Flow logic tests (node --test)
+        run: node --test tests/
 
       - name: Build from apps.json only (no network) and gate on size
         run: |
