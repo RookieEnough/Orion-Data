@@ -1038,9 +1038,9 @@
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
-    "repoUrl": "https://github.com/revanced",
-    "githubRepo": "RookieEnough/Orion-Data",
-    "releaseKeyword": "com.adobe",
+    "repoUrl": "https://gitlab.com/Grininja/community-builds",
+    "githubRepo": "",
+    "releaseKeyword": "lightroom-universal",
     "packageName": "com.adobe.lrmobile",
     "category": "Media",
     "platform": "Android",
@@ -1055,7 +1055,9 @@
       "https://play-lh.googleusercontent.com/GAp5eRyMa-TmzRtE6_ufzfFAoDkXZsGFfkKp9gv2Dck1qnqo4x3nar6hXylfOFNS5xPi=w526-h296-rw",
       "https://play-lh.googleusercontent.com/L0PiqX30nBi59kAjFnj5uW6JpedTW9_eFjEMio959tAqL_DXYBZ1Zmnod7XKAiX7_T0=w526-h296-rw",
       "https://play-lh.googleusercontent.com/Av_D9hfHZGQZogzjKrkBXrwBN7w816GcOYeBGyiaUzDFmK8tNpRswKxOhpzllFU6ZqNG=w526-h296-rw"
-    ]
+    ],
+    "gitlabRepo": "Grininja/community-builds",
+    "gitlabDomain": "gitlab.com"
   },
   {
     "id": "microG-re",
