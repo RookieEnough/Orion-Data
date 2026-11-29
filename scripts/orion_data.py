@@ -35,6 +35,7 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import re
 import time
 from dataclasses import dataclass, field
 from typing import Any, Dict, Iterable, List, Optional, Sequence, Tuple
@@ -649,15 +650,36 @@ def human_size(total: float) -> str:
     return ""
 
 
-def apk_bytes(release: Dict[str, Any]) -> int:
-    """Total size of the installable assets of one release."""
-    total = 0
-    for asset in _assets_of(release):
-        name = asset["name"].lower()
-        url = asset["url"].lower()
-        if name.endswith(".apk") or ".apk" in url or "apk" in name:
-            total += asset["size"]
-    return total
+def _is_apk(asset: Dict[str, Any]) -> bool:
+    name = asset["name"].lower()
+    url = asset["url"].lower()
+    return name.endswith(".apk") or ".apk" in url or "apk" in name
+
+
+VERSION_RE = re.compile(r"v?(\d+(?:\.\d+)+)")
+
+
+def version_from_name(text: str) -> str:
+    """The first version-looking number in a file or tag, as the client extracts it."""
+    match = VERSION_RE.search(str(text or "").lower())
+    return match.group(1).replace("-", ".") if match else ""
+
+
+def assets_for(app: Dict[str, Any], release: Dict[str, Any]) -> List[Dict[str, Any]]:
+    """
+    The assets of [release] that belong to [app].
+
+    A monorepo release (grininja/community-builds) publishes every app's APK in
+    one release, so summing all of them reports 13 GB for a 90 MB app. The
+    client narrows the list with `releaseKeyword`; the build has to do the same
+    or the size it publishes is fiction.
+    """
+    assets = _assets_of(release)
+    keyword = str(app.get("releaseKeyword") or "").strip().lower()
+    if not keyword:
+        return assets
+    narrowed = [a for a in assets if keyword in a["name"].lower() or keyword in a["url"].lower()]
+    return narrowed or assets
 
 
 def resolve_app(app: Dict[str, Any],
@@ -673,13 +695,22 @@ def resolve_app(app: Dict[str, Any],
     if not releases:
         return app
     row = dict(app)
-    version = latest_version(releases)
-    if version:
-        row["version"] = version
     newest = max(releases, key=_release_sort)
-    size = human_size(apk_bytes(newest))
+    assets = assets_for(app, newest)
+
+    size = human_size(sum(a["size"] for a in assets if _is_apk(a)))
     if size:
         row["size"] = size
+
+    version = latest_version(releases).strip()
+    if not version or version.lower() in ("latest", "all", "nightly", "snapshot"):
+        # A repo that ships every build under a rolling tag names the real
+        # version only in the file, so read it from there.
+        derived = next((v for v in (version_from_name(a["name"]) for a in assets) if v), "")
+        if derived:
+            version = derived
+    if version:
+        row["version"] = version
     return row
 
 
@@ -813,6 +844,14 @@ def build(apps: Sequence[Dict[str, Any]],
         report.notes.append(
             f"{live:,} of {len(apps):,} apps had their placeholder version replaced "
             f"by the live tag from the release data")
+
+    # Published for the client: apps.json with `version` and `size` already
+    # resolved from the release data, so a card is complete with no mirror fetch.
+    # `main`'s apps.json stays the hand-maintained source; this is the build output.
+    apps_blob = _dumps(resolved)
+    _write(os.path.join(out, "apps.json"), apps_blob)
+    report.tiers["apps.json (resolved)"] = TierStat(
+        "apps.json (resolved)", 1, len(apps_blob), len(apps_blob), "apps.json")
 
     categories: Dict[str, int] = {}
     for app in apps:
