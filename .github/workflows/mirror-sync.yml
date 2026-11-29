@@ -31,7 +31,10 @@ jobs:
           GITLAB_TOKEN: ${{ secrets.GITLAB_MIRROR_TOKEN }}
         run: |
           git remote add gitlab "https://oauth2:${GITLAB_TOKEN}@gitlab.com/Grininja/orion-data.git"
-          git push --force gitlab refs/remotes/origin/main:refs/heads/main refs/remotes/origin/data:refs/heads/data
+          failed=0
+          git push --force gitlab refs/remotes/origin/main:refs/heads/main || failed=1
+          git push --force gitlab refs/remotes/origin/data:refs/heads/data || failed=1
+          exit $failed
 
   mirror-codeberg:
     runs-on: ubuntu-latest
@@ -46,4 +49,7 @@ jobs:
           CODEBERG_TOKEN: ${{ secrets.CODEBERG_MIRROR_TOKEN }}
         run: |
           git remote add codeberg "https://RookieZ:${CODEBERG_TOKEN}@codeberg.org/RookieZ/Orion-Data.git"
-          git push --force codeberg refs/remotes/origin/main:refs/heads/main refs/remotes/origin/data:refs/heads/data
+          failed=0
+          git push --force codeberg refs/remotes/origin/main:refs/heads/main || failed=1
+          git push --force codeberg refs/remotes/origin/data:refs/heads/data || failed=1
+          exit $failed
