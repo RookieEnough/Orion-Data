@@ -26,12 +26,22 @@ test("un catálogo limpio sale con 0 y SIN FALLOS", () => {
   assert.match(r.stdout, /SIN FALLOS/);
 });
 
-test("un catálogo con fichas sin paquete o sin repositorio sale con 1 (el bug del ternario)", () => {
+test("una ficha ANDROID sin paquete sale con 1; una de PC sin paquete no es un fallo", () => {
+  const d0 = fs.mkdtempSync(path.join(os.tmpdir(), "cat-"));
+  const f0 = path.join(d0, "apps.json");
+  // Medido: de 232 fichas sin packageName, 201 son de PC y 29 de TV, y ninguna es Android.
+  // Exigir paquete a un programa de Windows sería un falso positivo de 232.
+  fs.writeFileSync(f0, JSON.stringify([{ id: "pc", name: "PC", category: "Utility",
+    platform: "PC", packageName: "", githubRepo: "Acme/PC", version: "1.0", icon: "https://x/i.png" }]));
+  assert.strictEqual(corre(["--catalogo", f0]).status, 0, "PC sin paquete no es un fallo");
+});
+
+test("una ficha Android sin paquete sale con 1 (el bug del ternario)", () => {
   const d = fs.mkdtempSync(path.join(os.tmpdir(), "cat-"));
   const f = path.join(d, "apps.json");
   fs.writeFileSync(f, JSON.stringify([
     { id: "a", name: "A", category: "Utility", platform: "Android",
-      packageName: "", githubRepo: "", version: "1.0", icon: "https://x/i.png" },
+      packageName: "com.a.b", githubRepo: "", version: "1.0", icon: "https://x/i.png" },
   ]));
   const r = corre(["--catalogo", f]);
   assert.strictEqual(r.status, 1, "una compuerta con defectos no puede salir en verde");
@@ -55,11 +65,13 @@ test("modo baseline: no falla si no empeora, y falla si empeora", () => {
   const d = fs.mkdtempSync(path.join(os.tmpdir(), "cat-"));
   const f = path.join(d, "apps.json");
   const b = path.join(d, "baseline.json");
+  // con repositorio y con paquete: no dispara ningún recuento del baseline
   const una = { id: "a", name: "A", category: "Utility", platform: "Android", version: "1",
-    icon: "https://x/i.png", githubRepo: "Acme/A", packageName: "" };
+    icon: "https://x/i.png", githubRepo: "Acme/A", packageName: "com.a.b" };
   fs.writeFileSync(f, JSON.stringify([una]));
-  fs.writeFileSync(b, JSON.stringify({ "sin paquete": 1, "sin fuente": 0, "paquetes repetidos": 0 }));
+  fs.writeFileSync(b, JSON.stringify({ "android sin paquete": 0, "sin fuente": 0, "paquetes repetidos": 0 }));
   assert.strictEqual(corre(["--catalogo", f, "--baseline", b]).status, 0, "igual que el baseline: pasa");
-  fs.writeFileSync(f, JSON.stringify([una, { ...una, id: "b", name: "B" }]));
+  // la segunda ficha comparte packageName: «paquetes repetidos» pasa de 0 a 1 y el baseline falla
+  fs.writeFileSync(f, JSON.stringify([una, { ...una, id: "b", name: "B", githubRepo: "Acme/B" }]));
   assert.strictEqual(corre(["--catalogo", f, "--baseline", b]).status, 1, "empeora: falla");
 });

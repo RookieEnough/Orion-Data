@@ -18,7 +18,11 @@ Nada de esto rompía nada: por eso creció. Esta compuerta lo dice y falla.
 QUÉ COMPRUEBA
 -------------
   C1 · estructura: `id` y `name` únicos y no vacíos; `category` y `platform` presentes.
-  C2 · `packageName` con forma de paquete Android (`a.b.c`, al menos dos puntos, sin espacios).
+  C2 · `packageName` con forma de paquete Android, **solo en las fichas Android**: un programa
+       de PC o de TV no tiene paquete Android y no se le puede exigir. Medido el 29-11: de las
+       232 fichas sin `packageName`, **201 son de PC y 29 de TV, y ninguna es Android**. La
+       primera versión de esta compuerta las contaba todas como fallo: un falso positivo de
+       232 que se vio al mirar el dato en vez de la cifra.
   C3 · un `packageName` no puede estar en dos fichas.
   C4 · toda ficha declara al menos una forja (`githubRepo`, `codebergRepo`, `gitlabRepo`,
        `repoUrl`) o `officialSite`.
@@ -85,12 +89,17 @@ def revisar(apps: list[dict]) -> tuple[Counter, dict[str, list], dict[str, list]
             if not (a.get(campo) or "").strip():
                 fallos[f"C1 sin {campo}"].append(a.get("id"))
         p = (a.get("packageName") or "").strip()
+        plataforma = (a.get("platform") or "").strip().lower()
+        es_android = plataforma == "android"
         if not p:
-            cuenta["sin paquete"] += 1
-            fallos["C2 sin packageName"].append(a.get("id"))
+            if es_android:
+                cuenta["android sin paquete"] += 1
+                fallos["C2 Android sin packageName"].append(a.get("id"))
+            else:
+                cuenta["no-android sin paquete"] += 1
         else:
             por_paquete[p.lower()].append(a.get("id") or "")
-            if not RE_PAQUETE.match(p):
+            if es_android and not RE_PAQUETE.match(p):
                 fallos["C2 packageName con forma inválida"].append({"id": a.get("id"), "packageName": p})
         if not any((a.get(c) or "").strip() for c in FORJAS) and not (a.get("officialSite") or "").strip():
             cuenta["sin fuente"] += 1
@@ -125,7 +134,9 @@ def main(argv: list[str]) -> int:
     cuenta, fallos, avisos = revisar(apps)
 
     print(f"{Path(args.catalogo).name}: {cuenta['fichas']} fichas · "
-          f"{cuenta['paquetes distintos']} paquetes · {cuenta['sin paquete']} sin paquete · "
+          f"{cuenta['paquetes distintos']} paquetes · "
+          f"{cuenta['android sin paquete']} Android sin paquete · "
+          f"{cuenta['no-android sin paquete']} fichas de PC/TV sin paquete (correcto) · "
           f"{cuenta['sin fuente']} sin repositorio ni web · {cuenta['paquetes repetidos']} paquetes repetidos")
     if not args.resumen:
         for clase, lista in sorted(fallos.items(), key=lambda kv: -len(kv[1])):
@@ -140,7 +151,7 @@ def main(argv: list[str]) -> int:
     if args.baseline:
         antes = json.loads(Path(args.baseline).read_text(encoding="utf-8"))
         empeora = []
-        for clave in ("sin paquete", "sin fuente", "paquetes repetidos"):
+        for clave in ("android sin paquete", "sin fuente", "paquetes repetidos"):
             if cuenta[clave] > antes.get(clave, 0):
                 empeora.append(f"{clave}: {antes.get(clave, 0)} → {cuenta[clave]}")
         if empeora:
