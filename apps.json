@@ -46624,5 +46624,33 @@
       "https://raw.githubusercontent.com/Yhoanes/opencode-android/main/docs/assets/settings_experimental.jpg"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "iznofy",
+    "name": "IZNOFY",
+    "description": "IZNOFY is a cross-platform music and audiobook streaming player with offline caching, synced karaoke lyrics, a 5-band equalizer, E2E encrypted cloud sync, and playlist transfer from Yandex Music, Spotify, and YT Music.",
+    "icon": "https://raw.githubusercontent.com/iznorabotyaga-debug/iznofy/main/icon-512.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/iznorabotyaga-debug/iznofy",
+    "githubRepo": "iznorabotyaga-debug/iznofy",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "app.iznofy.music",
+    "category": "Music",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "iznorabotyaga-debug",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/iznorabotyaga-debug/iznofy/main/assets/home_page.jpg",
+      "https://raw.githubusercontent.com/iznorabotyaga-debug/iznofy/main/assets/full-screen-player_page.jpg",
+      "https://raw.githubusercontent.com/iznorabotyaga-debug/iznofy/main/assets/lyrics_page.jpg",
+      "https://raw.githubusercontent.com/iznorabotyaga-debug/iznofy/main/assets/my_vibe_page.jpg",
+      "https://raw.githubusercontent.com/iznorabotyaga-debug/iznofy/main/assets/library_page.jpg",
+      "https://raw.githubusercontent.com/iznorabotyaga-debug/iznofy/main/assets/import_playlist_page.jpg"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
