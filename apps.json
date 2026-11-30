@@ -47620,5 +47620,60 @@
       "https://raw.githubusercontent.com/skt019/iPlay/main/screenshots/06-settings.jpg"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "zahercyber",
+    "name": "ZaherCyber",
+    "description": "تطبيق Android عربي/إنجليزي للتعلّم ومتابعة الأخبار والمصادر والأدوات مفتوحة المصدر في الأمن السيبراني، مع أدلة حماية ومحتوى تعليمي.",
+    "icon": "https://raw.githubusercontent.com/AcademyF6Team/ZaherCyber/refs/heads/main/icon.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/AcademyF6Team/ZaherCyber",
+    "githubRepo": "AcademyF6Team/ZaherCyber",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.zahercyber.app",
+    "category": "Education",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "AcademyF6Team",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/AcademyF6Team/ZaherCyber/refs/heads/main/screenshot1.png",
+      "https://raw.githubusercontent.com/AcademyF6Team/ZaherCyber/refs/heads/main/screenshot2.png",
+      "https://raw.githubusercontent.com/AcademyF6Team/ZaherCyber/main/screenshot3.png"
+    ],
+    "releaseKeyword": "apk"
+  },
+  {
+    "id": "tv-tools",
+    "name": "TV Tools",
+    "description": "Control your Android TV, manage apps, and transfer files over Wi-Fi.",
+    "icon": "https://raw.githubusercontent.com/Avithegod2010/TV-Tools/main/fastlane/metadata/android/en-US/images/icon.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/Avithegod2010/TV-Tools",
+    "githubRepo": "Avithegod2010/TV-Tools",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.tvtools.app",
+    "category": "Utility",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "Avithegod2010",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Avithegod2010/TV-Tools/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+      "https://raw.githubusercontent.com/Avithegod2010/TV-Tools/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
+      "https://raw.githubusercontent.com/Avithegod2010/TV-Tools/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png",
+      "https://raw.githubusercontent.com/Avithegod2010/TV-Tools/main/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png",
+      "https://raw.githubusercontent.com/Avithegod2010/TV-Tools/main/fastlane/metadata/android/en-US/images/phoneScreenshots/5.png",
+      "https://raw.githubusercontent.com/Avithegod2010/TV-Tools/main/fastlane/metadata/android/en-US/images/phoneScreenshots/6.png",
+      "https://raw.githubusercontent.com/Avithegod2010/TV-Tools/main/docs/screenshots/04-info.png",
+      "https://raw.githubusercontent.com/Avithegod2010/TV-Tools/main/docs/screenshots/05-files.png"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
