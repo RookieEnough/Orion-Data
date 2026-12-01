@@ -682,6 +682,37 @@ def assets_for(app: Dict[str, Any], release: Dict[str, Any]) -> List[Dict[str, A
     return narrowed or assets
 
 
+# The client ranks a release's APKs by architecture and displays the FIRST one
+# (CatalogProcessor.determineArch + ARCH_ORDER). The build has to pick the same asset or
+# tier 0 and tier 3 disagree about an app's size: a monorepo release holds the universal
+# APK plus per-ABI splits, so summing them published 269.7 MB for a 132.0 MB app and the
+# detail sheet visibly corrected itself a second after opening.
+_ARCH_ORDER = {"Universal": 1, "ARM64": 2, "ARMv8a": 2, "ARMv7": 3, "ARMv7a": 3, "TV": 4}
+_TV_WORD = re.compile(r"(?:^|[^a-z])(?:android[-_ ]?tv|atv|tv)(?:$|[^a-z])")
+_ARM_WORD = re.compile(r"(?:^|[^a-z])arm(?:$|[^a-z0-9])")
+
+
+def determine_arch(name: str) -> str:
+    """The client's own architecture labels, so both sides rank identically."""
+    lowered = str(name or "").lower()
+    if _TV_WORD.search(lowered):
+        return "TV"
+    if any(tok in lowered for tok in ("arm64", "aarch64", "v8a", "armv8", "arm-v8", "arm_v8", "arm8")):
+        return "ARMv8a"
+    if any(tok in lowered for tok in ("armeabi", "armv7", "arm-v7", "arm_v7", "arm7", "v7a")) or _ARM_WORD.search(lowered):
+        return "ARMv7a"
+    return "Universal"
+
+
+def best_apk(assets: Sequence[Dict[str, Any]]) -> Optional[Dict[str, Any]]:
+    """The single asset the client would show: first after ranking universal, 64-bit, 32-bit, TV."""
+    apks = [a for a in assets if _is_apk(a)]
+    if not apks:
+        return None
+    # sorted() is stable, so assets of equal rank keep the order the repo published them in.
+    return sorted(apks, key=lambda a: _ARCH_ORDER.get(determine_arch(a["name"]), 4))[0]
+
+
 def resolve_app(app: Dict[str, Any],
                 releases_by_repo: Dict[str, List[Dict[str, Any]]]) -> Dict[str, Any]:
     """
@@ -697,16 +728,19 @@ def resolve_app(app: Dict[str, Any],
     row = dict(app)
     newest = max(releases, key=_release_sort)
     assets = assets_for(app, newest)
+    picked = best_apk(assets)
 
-    size = human_size(sum(a["size"] for a in assets if _is_apk(a)))
-    if size:
-        row["size"] = size
+    if picked is not None:
+        size = human_size(picked["size"])
+        if size:
+            row["size"] = size
 
     version = latest_version(releases).strip()
     if not version or version.lower() in ("latest", "all", "nightly", "snapshot"):
-        # A repo that ships every build under a rolling tag names the real
-        # version only in the file, so read it from there.
-        derived = next((v for v in (version_from_name(a["name"]) for a in assets) if v), "")
+        # A repo that ships every build under a rolling tag names the real version only in
+        # the file. The client reads it from the first ranked asset, so check that one first.
+        ordered = ([picked] if picked is not None else []) + [a for a in assets if a is not picked]
+        derived = next((v for v in (version_from_name(a["name"]) for a in ordered) if v), "")
         if derived:
             version = derived
     if version:
