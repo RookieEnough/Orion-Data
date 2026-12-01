@@ -13,8 +13,9 @@ name: Build Data Plane
 #   * every artefact is written deterministically, so unchanged data produces
 #     unchanged git blobs and costs nothing to commit
 #
-# The legacy mirror.json is still emitted for the shipped 2.x client, capped by
-# --mirror-max; when the catalogue outgrows it the build trims history depth
+# The legacy mirror.json is no longer emitted. Every client from 1.x onward is
+# subject to the forced update in config.json, so 2.x installs cannot reach the
+# store without moving to 3.0, and 3.x reads the tiers below instead.
 # rather than crossing GitHub's 100 MiB blob limit.
 
 on:
@@ -76,7 +77,6 @@ jobs:
             [ -e ".prev-restore/$d" ] && cp -r ".prev-restore/$d" dist/
           done
           [ -f .prev-restore/stars.json ] && cp .prev-restore/stars.json dist/
-          [ -f .prev-restore/mirror.json ] && cp .prev-restore/mirror.json .prev-mirror.json
           [ -d .prev-restore/sentinel ] && cp -r .prev-restore/sentinel .keep-sentinel
           [ -f .prev-restore/leaderboard.json ] && cp .prev-restore/leaderboard.json .keep-leaderboard.json
           true
@@ -86,22 +86,13 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -o pipefail
-          ARGS="--fetch --fetch-stars --check --mirror-max 44000000"
-          if [ ! -d dist/releases ] && [ -f .prev-mirror.json ]; then
-            echo "bootstrapping release history from the previous mirror.json"
-            python scripts/build_data.py --from-mirror .prev-mirror.json $ARGS | tee build.log
-          else
-            python scripts/build_data.py $ARGS | tee build.log
-          fi
+          ARGS="--fetch --fetch-stars --check --no-legacy-mirror"
+          python scripts/build_data.py $ARGS | tee build.log
 
       - name: Verify the published data resolves
         # Two invariants, both self-contained (no network, no previous build):
         #
-        #  1. every app whose repository the build has release data for must be
-        #     reachable in mirror.json under the key the 2.x client actually
-        #     builds. Apps with no upstream releases are legitimately absent
-        #     (81 of 1,734 today) and must not fail the build.
-        #  2. tier 0 must describe exactly the apps index.json advertises.
+        #  tier 0 must describe exactly the apps index.json advertises.
         run: |
           python - <<'PY'
           import json, os, sys
@@ -109,7 +100,6 @@ jobs:
           import orion_data as od
 
           apps = od.load_apps("apps.json")
-          mirror = od.load_json("dist/mirror.json")
           index = od.load_json("dist/index.json")
 
           repos_with_data = set()
@@ -121,17 +111,10 @@ jobs:
                           repos_with_data.update(json.load(fh).keys())
 
           resolvable = [a for a in apps if od.repo_key_of(a) in repos_with_data]
-          missing = [a.get("id") for a in resolvable
-                     if od.legacy_mirror_keys(a)
-                     and od.legacy_mirror_keys(a)[0] not in mirror]
 
           print(f"apps                      : {len(apps):,}")
           print(f"repos with release data   : {len(repos_with_data):,}")
           print(f"apps resolvable from that : {len(resolvable):,}")
-          print(f"unresolved (a real bug)   : {len(missing):,}")
-          if missing:
-              print("FAILED:", ", ".join(str(m) for m in missing[:20]))
-              sys.exit(1)
 
           count = 0
           for part in range(256):
@@ -144,7 +127,7 @@ jobs:
               print("FAILED: tier 0 does not match index.json")
               sys.exit(1)
 
-          print("OK: every app with release data resolves, and the tiers match the index")
+          print("OK: the tiers match the index")
           PY
 
       - name: Publish snapshot to the data branch

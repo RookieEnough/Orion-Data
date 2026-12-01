@@ -32,15 +32,11 @@ By keeping these concerns in dedicated, version-controlled files, the store clie
 | Path | Type | Purpose |
 |------|------|---------|
 | `.github` | Directory | GitHub Actions workflows and repository automation |
-| `config` | Directory | Environment and application configuration files |
 | `docs` | Directory | Documentation — **[DATA_CONTRACT.md](docs/DATA_CONTRACT.md)**, **[SCALING.md](docs/SCALING.md)** |
-| `downloads` | Directory | Downloadable assets served to clients |
 | `scripts` | Directory | Data-plane builder, auditors and utilities |
 | `workers` | Directory | Background worker services for data processing |
 | `apps.json` | Manifest | **Source of truth**: catalog of applications available in the store |
 | `config.json` | Manifest | Primary runtime configuration |
-| `mirror_config.json` | Manifest | Mirror endpoints and fallback source configuration |
-| `package.json` | Manifest | Node.js project manifest and dependencies |
 | `release_notes.json` | Manifest | Structured release history and changelogs |
 
 Generated data is never committed to `main`. The builder writes it to `dist/`
@@ -52,15 +48,11 @@ and the `Build Data Plane` workflow publishes it to the `data` branch.
 Orion-Data/
 ├── .github/                  # GitHub Actions workflows and automation
 │   └── workflows/            # build, guard and release pipelines
-├── config/                   # Environment and application configuration
 ├── docs/                     # DATA_CONTRACT.md, SCALING.md, project docs
-├── downloads/                # Downloadable assets served to clients
 ├── scripts/                  # Data-plane builder and auditors
 ├── workers/                  # Background worker services
 ├── apps.json                 # Source of truth: the application catalog
 ├── config.json               # Primary runtime configuration
-├── mirror_config.json        # Mirror endpoints and fallback sources
-├── package.json              # Node.js project manifest
 ├── release_notes.json        # Structured release history
 └── README.md
 ```
@@ -109,10 +101,6 @@ Holds **structured release notes**, enabling the store to surface changelogs to 
 
 Provides **central configuration** for the repository's tooling and deployment behavior, keeping environment-specific values out of code.
 
-### `package.json`
-
-The **Node.js project manifest**, declaring dependencies and scripts used by the automation layer.
-
 ## Automation & Workers
 
 The `.github` directory contains CI workflows that handle validation, artifact publishing, and release management. Supporting logic lives in two directories:
@@ -127,7 +115,6 @@ Together, these components ensure that data generation and distribution remain a
 ```bash
 git clone https://github.com/RookieEnough/Orion-Data.git
 cd Orion-Data
-npm install                     # only needed by the scraper/mirror tooling
 ```
 
 `apps.json` is plain JSON and needs no build step. Building the data plane needs
