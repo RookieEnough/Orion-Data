@@ -86,7 +86,12 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -o pipefail
-          ARGS="--fetch --fetch-stars --check --no-legacy-mirror"
+          # --history-depth caps tiers 2/3 at a fixed number of releases per repo. The
+          # default is 0, which means keep everything, and the merge with the previous
+          # data branch made that grow without limit. 12 releases per app is still years
+          # of version choice for repos that publish occasionally, and roughly the last
+          # 12 days for the ones that build daily.
+          ARGS="--fetch --fetch-stars --check --no-legacy-mirror --history-depth 12"
           python scripts/build_data.py $ARGS | tee build.log
 
       - name: Verify the published data resolves
