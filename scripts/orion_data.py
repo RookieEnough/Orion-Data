@@ -967,12 +967,15 @@ def build(apps: Sequence[Dict[str, Any]],
             "versions": "versions/{part}.bin",
             "detail": "detail/{h1}/{h2}.json",
             "releases": "releases/{h1}/{h2}.json",
-            "legacy_mirror": "mirror.json",
             "stars": "stars.json",
         },
         "tiers": report.as_dict()["tiers"],
-        "legacy_mirror": report.legacy_mirror,
     }
+    # The legacy mirror is retired: publishing a path to it would advertise a
+    # 404, so the key only exists while the file is actually written.
+    if config.write_legacy_mirror:
+        index["paths"]["legacy_mirror"] = "mirror.json"
+        index["legacy_mirror"] = report.legacy_mirror
     _write(os.path.join(out, "index.json"),
            json.dumps(index, indent=1, sort_keys=True).encode("utf-8"))
     _write(os.path.join(out, "build-report.json"),
