@@ -27,6 +27,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -206,6 +207,225 @@ def fetch_graphql(repos: Sequence[str], token: str, depth: int = 20,
 
 
 # --------------------------------------------------------------------------
+# Non-GitHub fetching (GitLab / Codeberg)
+# --------------------------------------------------------------------------
+#
+# fetch_conditional only speaks to the GitHub API. GitLab and Codeberg
+# repositories 404 there, and because a failed fetch keeps the cached
+# history, their release data stayed frozen at whatever the legacy-mirror
+# bootstrap had loaded (found 2026-12-01: the whole Morphe catalogue kept
+# serving pre-rebuild file sizes, and builds whose files were added after
+# the bootstrap never reached the store at all). These fetchers produce
+# the same release shape from each host's own API.
+#
+# Both APIs are public for public projects, so no token is needed, and the
+# catalogue has only a few dozen such repos, so they are fetched
+# unconditionally on every --fetch run instead of joining the ETag store.
+# Any failure returns None and the caller keeps the previous history for
+# that repo, exactly like a GitHub error does.
+
+_GITLAB_GENERIC_RE = re.compile(r"/packages/generic/([^/]+)/([^/]+)/([^/]+)$")
+
+
+def _fetch_json(url: str, timeout: int = 30) -> Any:
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(req, timeout=timeout) as response:
+        return json.loads(response.read() or b"null")
+
+
+def _head_size(url: str, timeout: int = 20) -> int:
+    """Content-Length of [url] after redirects; 0 when the host won't say."""
+    req = urllib.request.Request(url, method="HEAD",
+                                 headers={"User-Agent": USER_AGENT})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as response:
+            return int(response.headers.get("Content-Length") or 0)
+    except Exception:                                      # noqa: BLE001
+        return 0
+
+
+def _gitlab_package_sizes(base: str, project_id: int,
+                          cache: Dict[Tuple[str, str], Dict[str, int]],
+                          package: str, version: str) -> Dict[str, int]:
+    """file_name -> size for one generic package version ({} on failure)."""
+    key = (package, version)
+    if key in cache:
+        return cache[key]
+    sizes: Dict[str, int] = {}
+    try:
+        query = urllib.parse.urlencode({
+            "package_type": "generic", "package_name": package,
+            "package_version": version, "per_page": 100})
+        packages = _fetch_json(f"{base}/projects/{project_id}/packages?{query}")
+        package_id = (packages or [{}])[0].get("id")
+        if package_id:
+            page = 1
+            while page <= 10:
+                files = _fetch_json(
+                    f"{base}/projects/{project_id}/packages/{package_id}"
+                    f"/package_files?per_page=100&page={page}")
+                if not files:
+                    break
+                for item in files:
+                    sizes[str(item.get("file_name") or "")] = int(item.get("size") or 0)
+                if len(files) < 100:
+                    break
+                page += 1
+    except Exception:                                      # noqa: BLE001
+        sizes = {}
+    cache[key] = sizes
+    return sizes
+
+
+def fetch_gitlab(repo: str, domain: str = "gitlab.com",
+                 per_page: int = 20) -> Optional[List[Dict[str, Any]]]:
+    """
+    Releases of a GitLab project in the GitHub shape the builder consumes.
+
+    Asset sizes are not part of GitLab's release payload: links into a
+    generic package take their size from that package's file list, every
+    other link is HEADed. A link whose size cannot be determined keeps
+    size 0 rather than dropping the asset.
+    """
+    if "/" not in repo or "://" in repo:
+        return None
+    base = f"https://{domain}/api/v4"
+    try:
+        project = _fetch_json(
+            f"{base}/projects/{urllib.parse.quote(repo, safe='')}")
+        project_id = int(project.get("id") or 0)
+        if not project_id:
+            return None
+        raw = _fetch_json(
+            f"{base}/projects/{project_id}/releases?per_page={per_page}")
+    except Exception:                                      # noqa: BLE001
+        return None
+    if not isinstance(raw, list):
+        return None
+
+    size_cache: Dict[Tuple[str, str], Dict[str, int]] = {}
+    releases: List[Dict[str, Any]] = []
+    for item in raw:
+        if not isinstance(item, dict):
+            continue
+        links = ((item.get("assets") or {}).get("links")) or []
+        assets: List[Dict[str, Any]] = []
+        for link in links:
+            if not isinstance(link, dict):
+                continue
+            url = str(link.get("direct_asset_url") or link.get("url") or "")
+            name = str(link.get("name") or "")
+            if not url or not name:
+                continue
+            size = 0
+            match = _GITLAB_GENERIC_RE.search(url)
+            if match:
+                sizes = _gitlab_package_sizes(
+                    base, project_id, size_cache,
+                    urllib.parse.unquote(match.group(1)),
+                    urllib.parse.unquote(match.group(2)))
+                # The link's display name need not be the file's name
+                # (a link can be labelled just "APK"), so look the size up
+                # by the file name in the URL first.
+                size = (sizes.get(urllib.parse.unquote(match.group(3)), 0)
+                        or sizes.get(name, 0))
+            if not size:
+                size = _head_size(url)
+            assets.append({"name": name, "size": size,
+                           "browser_download_url": url, "download_count": 0})
+        releases.append({
+            "tag_name": str(item.get("tag_name") or ""),
+            "name": str(item.get("name") or item.get("tag_name") or ""),
+            "prerelease": False,
+            "published_at": str(item.get("released_at")
+                                or item.get("created_at") or ""),
+            "assets": assets,
+        })
+    return releases
+
+
+def fetch_codeberg(repo: str, limit: int = 50) -> Optional[List[Dict[str, Any]]]:
+    """Releases of a Codeberg (Gitea) repo, in the same GitHub shape."""
+    owner, _, name = repo.partition("/")
+    if not owner or not name or "/" in name or "://" in repo:
+        return None
+    try:
+        raw = _fetch_json(
+            f"https://codeberg.org/api/v1/repos/{owner}/{name}"
+            f"/releases?limit={limit}")
+    except Exception:                                      # noqa: BLE001
+        return None
+    if not isinstance(raw, list):
+        return None
+    releases: List[Dict[str, Any]] = []
+    for item in raw:
+        if not isinstance(item, dict):
+            continue
+        assets = []
+        for asset in item.get("assets") or []:
+            if not isinstance(asset, dict):
+                continue
+            url = str(asset.get("browser_download_url") or "")
+            asset_name = str(asset.get("name") or "")
+            if not url or not asset_name:
+                continue
+            assets.append({"name": asset_name,
+                           "size": int(asset.get("size") or 0),
+                           "browser_download_url": url,
+                           "download_count": int(asset.get("download_count") or 0)})
+        releases.append({
+            "tag_name": str(item.get("tag_name") or ""),
+            "name": str(item.get("name") or item.get("tag_name") or ""),
+            "prerelease": bool(item.get("prerelease")),
+            "published_at": str(item.get("published_at") or ""),
+            "assets": assets,
+        })
+    return releases
+
+
+def repo_providers(apps: Sequence[Dict[str, Any]]) -> Dict[str, Tuple[str, str]]:
+    """repo key -> (provider, gitlab domain), as the catalogue declares it."""
+    out: Dict[str, Tuple[str, str]] = {}
+    for app in apps:
+        key = od.repo_key_of(app)
+        if not key:
+            continue
+        provider = od.provider_of(app) or "github"
+        domain = ""
+        if provider == "gitlab":
+            domain = (str(app.get("gitlabDomain") or "gitlab.com")
+                      .strip().lower() or "gitlab.com")
+        current = out.get(key)
+        if current is None or (current[0] != "github" and provider == "github"):
+            out[key] = (provider, domain)
+    return out
+
+
+def refresh_non_github(targets: Sequence[Tuple[str, str, str]],
+                       workers: int = 6) -> Dict[str, List[Dict[str, Any]]]:
+    """
+    Fetch every non-GitHub repo in [targets] ((repo, provider, domain)).
+
+    Returns only the repos that fetched successfully; the caller overwrites
+    history for those and keeps the cached history for the rest.
+    """
+    def one(target: Tuple[str, str, str]) -> Tuple[str, Optional[List[Dict[str, Any]]]]:
+        repo, provider, domain = target
+        if provider == "gitlab":
+            return repo, fetch_gitlab(repo, domain or "gitlab.com")
+        if provider == "codeberg":
+            return repo, fetch_codeberg(repo)
+        return repo, None
+
+    out: Dict[str, List[Dict[str, Any]]] = {}
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        for repo, releases in pool.map(one, list(targets)):
+            if releases is not None:
+                out[repo] = releases
+    return out
+
+
+# --------------------------------------------------------------------------
 # Stars
 # --------------------------------------------------------------------------
 
@@ -376,16 +596,27 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
                 etags = json.load(open(state_path, encoding="utf-8"))
             except Exception:                              # noqa: BLE001
                 etags = {}
-        print(f"conditional refresh of {len(repos):,} repos")
+        providers = repo_providers(apps)
+        gh_repos = [r for r in repos
+                    if providers.get(r, ("github", ""))[0] == "github"]
+        other = [(r, providers[r][0], providers[r][1]) for r in repos
+                 if providers.get(r, ("github", ""))[0] != "github"]
+        print(f"conditional refresh of {len(gh_repos):,} GitHub repos")
         history, new_etags, status = fetch_conditional(
-            repos, history, etags, token, workers=args.workers, limit=args.limit)
+            gh_repos, history, etags, token, workers=args.workers, limit=args.limit)
         os.makedirs(os.path.dirname(state_path), exist_ok=True)
         with open(state_path, "w", encoding="utf-8") as handle:
             json.dump(new_etags, handle, sort_keys=True)
-        changed = [r for r in repos if status.get("200") and r not in etags]
+        changed = [r for r in gh_repos if status.get("200") and r not in etags]
         if args.graphql and token and changed:
             print(f"graphql refresh for {len(changed):,} changed repos")
-            history.update(fetch_graphql(repos, token, changed_only=changed))
+            history.update(fetch_graphql(gh_repos, token, changed_only=changed))
+        if other:
+            refreshed = refresh_non_github(other, workers=args.workers)
+            for repo, releases in refreshed.items():
+                history[repo] = releases
+            print(f"   non-GitHub refresh: {len(refreshed):,} of "
+                  f"{len(other):,} repos updated")
 
     stars: Optional[Dict[str, Any]] = None
     stars_path = args.stars or os.path.join(args.out, "stars.json")

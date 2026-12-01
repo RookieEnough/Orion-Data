@@ -685,7 +685,7 @@ def assets_for(app: Dict[str, Any], release: Dict[str, Any]) -> List[Dict[str, A
 def resolve_app(app: Dict[str, Any],
                 releases_by_repo: Dict[str, List[Dict[str, Any]]]) -> Dict[str, Any]:
     """
-    Fill in the live version and a real size for one app.
+    Fill in the live version, a real size and the total download count for one app.
 
     `apps.json` carries placeholders (`"Latest"`, `"Varies"`); the truth only
     exists in the release data. Resolving it here means a client can label and
@@ -711,6 +711,24 @@ def resolve_app(app: Dict[str, Any],
             version = derived
     if version:
         row["version"] = version
+
+    # Total downloads across every release of this repo, APK assets only.
+    # This is the same number the 3.0.0 client computes itself from a tier-3
+    # bucket (CatalogProcessor.releasesFromBucket keeps APK assets only, and
+    # processItem sums `downloads` over all releases), and the same number
+    # the 2.x mirror path summed per repo. No keyword narrowing: the client
+    # does not narrow when counting, so narrowing here would make the list
+    # count disagree with the count the app shows on the detail page.
+    # GitLab releases carry no per-file counts, so those apps keep no field,
+    # exactly as before.
+    total_downloads = sum(
+        a["downloads"]
+        for release in releases
+        for a in _assets_of(release)
+        if _is_apk(a)
+    )
+    if total_downloads > 0:
+        row["downloadCount"] = total_downloads
     return row
 
 
@@ -844,6 +862,12 @@ def build(apps: Sequence[Dict[str, Any]],
         report.notes.append(
             f"{live:,} of {len(apps):,} apps had their placeholder version replaced "
             f"by the live tag from the release data")
+
+    counted = sum(1 for r in resolved if r.get("downloadCount"))
+    if counted:
+        report.notes.append(
+            f"{counted:,} of {len(apps):,} apps carry a downloadCount summed "
+            f"from their repo's release assets")
 
     # Published for the client: apps.json with `version` and `size` already
     # resolved from the release data, so a card is complete with no mirror fetch.
