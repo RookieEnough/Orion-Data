@@ -1,9 +1,13 @@
 # Orion Data Plane — client contract
 
 Schema **3**. This document is the contract between `RookieEnough/Orion-Data`
-(the data plane) and any client that reads it. The shipped 2.x client keeps
-working against `mirror.json`; a 3.x client reads the tiers below and gets a
-boot cost that does not grow with the size of the catalogue.
+(the data plane) and any client that reads it. A client reads the tiers below
+and gets a boot cost that does not grow with the size of the catalogue.
+
+The legacy `mirror.json` is retired. The forced update in `config.json`
+(`minStoreVersion`) has applied since 1.x, so a 2.x install cannot reach the
+store without moving to 3.0. Section 8 documents the old shape for reference
+only; nothing is published from it any more.
 
 Base URL — any of these serve identical bytes:
 
@@ -24,7 +28,7 @@ https://cdn.jsdelivr.net/gh/RookieEnough/Orion-Data@data/
 | 1 | `versions/<pp>.bin` | **23 B** | background update check |
 | 2 | `detail/<h1>/<h2>.json` | **828 B** | only when an app sheet opens |
 | 3 | `releases/<h1>/<h2>.json` | **4,112 B** | only when the version picker opens |
-| — | `mirror.json` | 10,933 B | the 2.x client only |
+| — | `mirror.json` | retired | no longer published |
 | — | `index.json` | ~2 KB | once, for counts and schema |
 | — | `stars.json` | ~38 KB | at boot, optional |
 
@@ -266,7 +270,12 @@ always lossless. CI verifies this against all 81,878 live asset URLs.
 
 ---
 
-## 8. `mirror.json` — the 2.x compatibility path
+## 8. `mirror.json` — retired (kept for reference)
+
+**Not published any more.** This section is kept so the old wire shape stays
+documented: the 2.x client that read it can no longer reach the store without
+updating, because `minStoreVersion` in `config.json` gates every 1.x-or-later
+install on 3.0. The builder runs with `--no-legacy-mirror`.
 
 Unchanged shape, two changes:
 
