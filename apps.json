@@ -35385,9 +35385,13 @@
     "author": "theaokiyoshi",
     "officialSite": "https://theaokiyoshi.github.io/Minamo/",
     "screenshots": [
-      "https://github.com/theaokiyoshi/Minamo/blob/main/discover.png",
-      "https://github.com/theaokiyoshi/Minamo/blob/main/library.png",
-      "https://github.com/theaokiyoshi/Minamo/blob/main/customization.png"
+      "https://raw.githubusercontent.com/RookieEnough/Orion-Data/main/assets/screenshots/minamo-welcome.jpg",
+      "https://raw.githubusercontent.com/RookieEnough/Orion-Data/main/assets/screenshots/minamo-discover.jpg",
+      "https://raw.githubusercontent.com/RookieEnough/Orion-Data/main/assets/screenshots/minamo-library.jpg",
+      "https://raw.githubusercontent.com/RookieEnough/Orion-Data/main/assets/screenshots/minamo-bookmarks.jpg",
+      "https://raw.githubusercontent.com/RookieEnough/Orion-Data/main/assets/screenshots/minamo-schedule.jpg",
+      "https://raw.githubusercontent.com/RookieEnough/Orion-Data/main/assets/screenshots/minamo-search.jpg",
+      "https://raw.githubusercontent.com/RookieEnough/Orion-Data/main/assets/screenshots/minamo-customization.jpg"
     ],
     "releaseKeyword": "apk"
   },
