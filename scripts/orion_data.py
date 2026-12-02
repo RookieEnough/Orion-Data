@@ -224,6 +224,30 @@ def shard_path(key: str, depth: int = 2) -> Tuple[str, ...]:
     return tuple(f"{digest[i]:02x}" for i in range(depth))
 
 
+def repo_slug(value: Any) -> str:
+    """
+    `owner/repo`, whatever the catalogue happened to store.
+
+    Some entries put a full URL in `githubRepo` instead of the slug. Passing that straight through made
+    the release request ask for `/repos/https://github.com/owner/repo/releases`, which 404s, so those
+    apps never had a version, a size or a download count -- not because the data was missing upstream.
+    """
+    v = str(value or "").strip().strip("/")
+    if not v:
+        return ""
+    if "://" in v:
+        v = v.split("://", 1)[1]
+        parts = [p for p in v.split("/") if p]
+        if len(parts) < 3:
+            return ""
+        return f"{parts[1]}/{parts[2]}".replace(".git", "").rstrip("/").lower()
+    v = v.split("?", 1)[0].split("#", 1)[0]
+    parts = [p for p in v.split("/") if p]
+    if len(parts) < 2:
+        return ""
+    return f"{parts[-2]}/{parts[-1]}".replace(".git", "").rstrip("/").lower()
+
+
 def repo_key_of(app: Dict[str, Any]) -> str:
     """
     The real primary key of release data: owner/repo, lowercased.
@@ -234,14 +258,13 @@ def repo_key_of(app: Dict[str, Any]) -> str:
     for name in ("githubRepo", "gitlabRepo", "codebergRepo"):
         value = app.get(name)
         if value:
-            return str(value).strip().strip("/").lower()
+            return repo_slug(value)
     url = str(app.get("repoUrl") or "")
     for host in ("github.com/", "gitlab.com/", "codeberg.org/"):
         if host in url:
-            tail = url.split(host, 1)[1]
-            pieces = tail.split("/")
-            if len(pieces) >= 2:
-                return f"{pieces[0]}/{pieces[1]}".replace(".git", "").rstrip("/").lower()
+            slug = repo_slug(url)
+            if slug:
+                return slug
     return ""
 
 
@@ -502,8 +525,23 @@ def repo_asset_prefix(releases: Sequence[Dict[str, Any]]) -> str:
     return shared[:cut + 1] if cut >= 0 else ""
 
 
+def release_notes(release: Dict[str, Any], limit: int = 900) -> str:
+    """
+    A release body, squeezed into something worth storing.
+
+    The client used to read release notes by calling the forge API per app, which is rate limited
+    and left many apps with a blank "What's new" panel. The body therefore travels with tier 3.
+    Only the newest release of each repository keeps its notes, so the tier stays bounded.
+    """
+    body = str(release.get("body") or "").replace("\r\n", "\n").strip()
+    if not body:
+        return ""
+    body = re.sub(r"\n{3,}", "\n\n", body)
+    return body[:limit].rstrip()
+
+
 def compact_release(release: Dict[str, Any], repo: str = "",
-                    repo_prefix: str = "") -> Dict[str, Any]:
+                    repo_prefix: str = "", notes: str = "") -> Dict[str, Any]:
     """
     Tier 3 shape. Short keys, epoch dates, no derivable fields.
 
@@ -561,7 +599,7 @@ def compact_release(release: Dict[str, Any], repo: str = "",
             "c": asset["downloads"],
         })
 
-    return {
+    out = {
         "t": tag,
         "n": "" if name == tag else name,
         "p": 1 if release.get("prerelease") else 0,
@@ -569,6 +607,10 @@ def compact_release(release: Dict[str, Any], repo: str = "",
         "b": stored_base,
         "a": packed,
     }
+    # "b" is already the asset base, so the notes use their own key.
+    if notes:
+        out["x"] = notes
+    return out
 
 
 def _rebuild_base(repo_prefix: str, tag: str, repo: str = "") -> str:
@@ -604,13 +646,18 @@ def expand_compact_release(release: Dict[str, Any], repo: str = "",
             "browser_download_url": remainder if remainder else (base + name),
             "download_count": int(asset.get("c") or 0),
         })
-    return {
+    out = {
         "tag_name": tag,
         "name": release.get("n") or tag,
         "prerelease": bool(release.get("p")),
         "published_at": int(release.get("d") or 0),
         "assets": assets,
     }
+    # Round-trip the notes: the next run rebuilds this repo's history from the compact tier, and
+    # without this the body would be dropped one run after it was captured.
+    if release.get("x"):
+        out["body"] = release.get("x")
+    return out
 
 
 def legacy_release(release: Dict[str, Any]) -> Dict[str, Any]:
@@ -965,9 +1012,12 @@ def build(apps: Sequence[Dict[str, Any]],
             continue
         history[repo] = ordered
         prefix = repo_asset_prefix(ordered)
+        # Notes only for the newest release: that is the one the detail sheet shows, and keeping
+        # them for all history would grow the tier for nothing.
+        notes_for = {id(ordered[0]): release_notes(ordered[0])} if ordered else {}
         release_buckets.setdefault(shard_path(repo, 2), {})[repo] = {
             "p": prefix,
-            "r": [compact_release(r, repo, prefix) for r in ordered],
+            "r": [compact_release(r, repo, prefix, notes_for.get(id(r), "")) for r in ordered],
         }
     for bucket, payload in sorted(release_buckets.items()):
         blob = _dumps(payload)

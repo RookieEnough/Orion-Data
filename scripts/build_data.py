@@ -148,7 +148,7 @@ query($owner:String!,$name:String!,$n:Int!){
   repository(owner:$owner,name:$name){
     releases(first:$n,orderBy:{field:CREATED_AT,direction:DESC}){
       nodes{
-        tagName name isPrerelease publishedAt
+        tagName name isPrerelease publishedAt description
         releaseAssets(first:50){nodes{name size downloadUrl downloadCount}}
       }
     }
@@ -180,6 +180,7 @@ def _graphql_one(session_headers: Dict[str, str], repo: str, depth: int) -> Opti
             "name": item.get("name"),
             "prerelease": bool(item.get("isPrerelease")),
             "published_at": item.get("publishedAt"),
+            "body": item.get("description") or "",
             "assets": [{"name": a.get("name"), "size": a.get("size"),
                         "browser_download_url": a.get("downloadUrl"),
                         "download_count": a.get("downloadCount")} for a in assets],
