@@ -462,6 +462,31 @@ def _release_sort(release: Dict[str, Any]) -> Tuple[int, str]:
     return (_epoch(_release_date(release)), str(release.get("tag_name") or ""))
 
 
+def _default_pool(releases: Sequence[Dict[str, Any]]) -> List[Dict[str, Any]]:
+    """
+    The releases eligible to be an app's default: every stable release when
+    the repo has any, otherwise all of them, so a beta-only repo still
+    resolves to its newest beta. A prerelease can never become the default
+    download of an app that also ships stable builds.
+    """
+    stable = [r for r in releases if not r.get("prerelease")]
+    return stable if stable else list(releases)
+
+
+def order_history(releases: Sequence[Dict[str, Any]], depth: int) -> List[Dict[str, Any]]:
+    """
+    Stored release history: stable releases newest-first, then prereleases
+    newest-first, capped at `depth`. Keeping stables ahead means a flood of
+    betas can never push an app's newest stable out of a capped history.
+    """
+    stable = sorted((r for r in releases if not r.get("prerelease")),
+                    key=_release_sort, reverse=True)
+    beta = sorted((r for r in releases if r.get("prerelease")),
+                  key=_release_sort, reverse=True)
+    ordered = stable + beta
+    return ordered[:depth] if depth else ordered
+
+
 def _assets_of(release: Dict[str, Any]) -> List[Dict[str, Any]]:
     assets = release.get("assets")
     if isinstance(assets, dict):          # GitLab
@@ -683,7 +708,7 @@ def legacy_release(release: Dict[str, Any]) -> Dict[str, Any]:
 def latest_version(releases: Sequence[Dict[str, Any]]) -> str:
     if not releases:
         return ""
-    best = max(releases, key=_release_sort)
+    best = max(_default_pool(releases), key=_release_sort)
     return str(best.get("tag_name") or "")
 
 
@@ -773,7 +798,7 @@ def resolve_app(app: Dict[str, Any],
     if not releases:
         return app
     row = dict(app)
-    newest = max(releases, key=_release_sort)
+    newest = max(_default_pool(releases), key=_release_sort)
     assets = assets_for(app, newest)
     picked = best_apk(assets)
 
@@ -1005,9 +1030,7 @@ def build(apps: Sequence[Dict[str, Any]],
     history: Dict[str, List[Dict[str, Any]]] = {}
     release_buckets: Dict[Tuple[str, str], Dict[str, Any]] = {}
     for repo, releases in releases_by_repo.items():
-        ordered = sorted(releases, key=_release_sort, reverse=True)
-        if config.history_depth:
-            ordered = ordered[:config.history_depth]
+        ordered = order_history(releases, config.history_depth)
         if not ordered:
             continue
         history[repo] = ordered
