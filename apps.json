@@ -49510,5 +49510,55 @@
       "https://raw.githubusercontent.com/hdemirbass/hdemirbassmusic/main/Screenshot_20261203_164559_hdemirbassmusic.jpg"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "github-pro",
+    "name": "GitHub Pro",
+    "description": "Native Android GitHub client for repositories, code, issues, pull requests, Actions workflows, releases, discussions, notifications and accelerated downloads. Built with Kotlin and Jetpack Compose.",
+    "icon": "https://raw.githubusercontent.com/luogen-vip/GitHubPro/main/assets/icons/icon-512.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/luogen-vip/GitHubPro",
+    "githubRepo": "luogen-vip/GitHubPro",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.luogen.ghpro",
+    "category": "Development",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "luogen-vip",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/luogen-vip/GitHubPro/main/assets/screenshots/1-home.png",
+      "https://raw.githubusercontent.com/luogen-vip/GitHubPro/main/assets/screenshots/2-workflow.png",
+      "https://raw.githubusercontent.com/luogen-vip/GitHubPro/main/assets/screenshots/3-issue.png"
+    ],
+    "releaseKeyword": "apk"
+  },
+  {
+    "id": "filo",
+    "name": "FILO",
+    "description": "FILO is a fast, modern, and privacy-first file manager for Android built with Jetpack Compose and expressive Material 3 design. Browse local storage and folder-grouped media (Images, Videos, Audio, Docs), open files directly with the built-in image gallery, Media3 video player, music player, and PDF/DOCX viewer, share files offline over Wi-Fi with LocalSend, and connect Google Drive, Dropbox, MEGA, SMB, SFTP, FTP, WebDAV, or Nextcloud complete with Storage Cleaner, a Biometric Vault, ZIP/RAR extraction, and AMOLED pure-black theming.",
+    "icon": "https://raw.githubusercontent.com/Rajesh2215043/FILO/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/Rajesh2215043/FILO.git",
+    "githubRepo": "Rajesh2215043/FILO",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.filo.filemanager",
+    "category": "Utility",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "Rajesh2215043",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Rajesh2215043/FILO/main/screenshots/home.png",
+      "https://raw.githubusercontent.com/Rajesh2215043/FILO/main/screenshots/browse.png",
+      "https://raw.githubusercontent.com/Rajesh2215043/FILO/main/screenshots/settings.png"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
