@@ -49244,5 +49244,35 @@
       "https://i.ibb.co/99msKHPM/Screenshot-20261203-024759.png"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "tomevoice",
+    "name": "TomeVoice",
+    "description": "Any book, read aloud. An Android reader for EPUB, PDF (scanned ones by OCR), DjVu, DOCX, MOBI, FB2 and more, with on-device natural voices, word highlighting and screen-off listening.",
+    "icon": "https://raw.githubusercontent.com/Sayandeep1013/TomeVoice/main/app/assets/brand/icon.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/Sayandeep1013/TomeVoice",
+    "githubRepo": "Sayandeep1013/TomeVoice",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "app.tomevoice",
+    "category": "Reading",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "Sayandeep1013",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Sayandeep1013/TomeVoice/main/docs/images/own-colours.png",
+      "https://raw.githubusercontent.com/Sayandeep1013/TomeVoice/main/docs/images/store/1-library.jpg",
+      "https://raw.githubusercontent.com/Sayandeep1013/TomeVoice/main/docs/images/store/2-reading-aloud.jpg",
+      "https://raw.githubusercontent.com/Sayandeep1013/TomeVoice/main/docs/images/store/3-listening.jpg",
+      "https://raw.githubusercontent.com/Sayandeep1013/TomeVoice/main/docs/images/store/4-journal.jpg",
+      "https://raw.githubusercontent.com/Sayandeep1013/TomeVoice/main/docs/images/store/6-memory-graph.jpg",
+      "https://raw.githubusercontent.com/Sayandeep1013/TomeVoice/main/docs/images/store/7-ai-chat.jpg",
+      "https://raw.githubusercontent.com/Sayandeep1013/TomeVoice/main/docs/images/store/8-themes.jpg"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
