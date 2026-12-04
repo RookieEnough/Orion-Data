@@ -501,6 +501,7 @@ def _assets_of(release: Dict[str, Any]) -> List[Dict[str, Any]]:
             "url": str(asset.get("browser_download_url")
                        or asset.get("direct_asset_url") or asset.get("url") or ""),
             "downloads": int(asset.get("download_count") or 0),
+            "created_at": int(asset.get("created_at") or 0),
         })
     return out
 
@@ -635,6 +636,55 @@ def compact_release(release: Dict[str, Any], repo: str = "",
     # "b" is already the asset base, so the notes use their own key.
     if notes:
         out["x"] = notes
+    return out
+
+
+def compact_releases(release: Dict[str, Any], repo: str = "",
+                     repo_prefix: str = "", notes: str = "") -> List[Dict[str, Any]]:
+    """
+    Tier 3 entries for one release.
+
+    A release whose assets carry their own upload dates (the GitLab generic
+    package behind the Morphe catalogue) is split into one entry per asset
+    version, each stamped with its own files' newest upload date. Every one
+    of those apps shares a single rolling release whose own date never
+    moves, so stamping them all with the release date freezes each app at
+    the release's creation date: the client's same-version rebuild check
+    then fires on a date that has nothing to do with the app, and can never
+    see a rebuild that did happen. Releases without per-file dates (GitHub,
+    Codeberg) compact exactly as before.
+
+    A release reloaded from the previous build (expand_compact_release)
+    carries its date as an epoch int, which _release_date would stringify
+    and _epoch then fail to parse, zeroing the date on every rebuild from
+    history. Normalise it back to an ISO string first so a round trip
+    through tier 3 keeps the date it started with.
+    """
+    if isinstance(release.get("published_at"), (int, float)):
+        release = dict(release)
+        release["published_at"] = time.strftime(
+            "%Y-%m-%dT%H:%M:%SZ", time.gmtime(int(release["published_at"])))
+    assets = _assets_of(release)
+    if not any(a["created_at"] > 0 for a in assets):
+        return [compact_release(release, repo, repo_prefix, notes)]
+    groups: Dict[str, List[Dict[str, Any]]] = {}
+    for asset in assets:
+        groups.setdefault(version_from_name(asset["name"]), []).append(asset)
+    out = []
+    for i, group in enumerate(groups.values()):
+        clone = dict(release)
+        clone["assets"] = [{
+            "name": a["name"], "size": a["size"],
+            "browser_download_url": a["url"],
+            "download_count": a["downloads"],
+            "created_at": a["created_at"],
+        } for a in group]
+        dates = [a["created_at"] for a in group if a["created_at"] > 0]
+        if dates:
+            clone["published_at"] = time.strftime(
+                "%Y-%m-%dT%H:%M:%SZ", time.gmtime(max(dates)))
+        out.append(compact_release(clone, repo, repo_prefix,
+                                   notes if i == 0 else ""))
     return out
 
 
@@ -1040,7 +1090,9 @@ def build(apps: Sequence[Dict[str, Any]],
         notes_for = {id(ordered[0]): release_notes(ordered[0])} if ordered else {}
         release_buckets.setdefault(shard_path(repo, 2), {})[repo] = {
             "p": prefix,
-            "r": [compact_release(r, repo, prefix, notes_for.get(id(r), "")) for r in ordered],
+            "r": [entry for r in ordered
+                  for entry in compact_releases(r, repo, prefix,
+                                                notes_for.get(id(r), ""))],
         }
     for bucket, payload in sorted(release_buckets.items()):
         blob = _dumps(payload)

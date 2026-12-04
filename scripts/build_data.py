@@ -25,6 +25,7 @@ git blobs and costs nothing to commit.
 from __future__ import annotations
 
 import argparse
+import calendar
 import json
 import os
 import re
@@ -228,6 +229,17 @@ def fetch_graphql(repos: Sequence[str], token: str, depth: int = 20,
 _GITLAB_GENERIC_RE = re.compile(r"/packages/generic/([^/]+)/([^/]+)/([^/]+)$")
 
 
+def _iso_epoch(text: Any) -> int:
+    """UTC epoch for an ISO-8601 timestamp (0 when unparseable).
+
+    Unlike od._epoch this is timezone-safe: package file timestamps are
+    UTC, and mktime would shift them by the build machine's offset."""
+    try:
+        return calendar.timegm(time.strptime(str(text)[:19], "%Y-%m-%dT%H:%M:%S"))
+    except Exception:                                      # noqa: BLE001
+        return 0
+
+
 def _fetch_json(url: str, timeout: int = 30) -> Any:
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     with urllib.request.urlopen(req, timeout=timeout) as response:
@@ -245,14 +257,17 @@ def _head_size(url: str, timeout: int = 20) -> int:
         return 0
 
 
-def _gitlab_package_sizes(base: str, project_id: int,
-                          cache: Dict[Tuple[str, str], Dict[str, int]],
-                          package: str, version: str) -> Dict[str, int]:
-    """file_name -> size for one generic package version ({} on failure)."""
+def _gitlab_package_files(base: str, project_id: int,
+                          cache: Dict[Tuple[str, str],
+                                      Dict[str, Tuple[int, int]]],
+                          package: str, version: str) -> Dict[str, Tuple[int, int]]:
+    """file_name -> (size, created epoch) for one generic package version
+    ({} on failure). The creation date is what lets the data plane stamp
+    each file with its own upload date instead of the shared release date."""
     key = (package, version)
     if key in cache:
         return cache[key]
-    sizes: Dict[str, int] = {}
+    files_map: Dict[str, Tuple[int, int]] = {}
     try:
         query = urllib.parse.urlencode({
             "package_type": "generic", "package_name": package,
@@ -268,14 +283,16 @@ def _gitlab_package_sizes(base: str, project_id: int,
                 if not files:
                     break
                 for item in files:
-                    sizes[str(item.get("file_name") or "")] = int(item.get("size") or 0)
+                    files_map[str(item.get("file_name") or "")] = (
+                        int(item.get("size") or 0),
+                        _iso_epoch(item.get("created_at")))
                 if len(files) < 100:
                     break
                 page += 1
     except Exception:                                      # noqa: BLE001
-        sizes = {}
-    cache[key] = sizes
-    return sizes
+        files_map = {}
+    cache[key] = files_map
+    return files_map
 
 
 def fetch_gitlab(repo: str, domain: str = "gitlab.com",
@@ -304,7 +321,7 @@ def fetch_gitlab(repo: str, domain: str = "gitlab.com",
     if not isinstance(raw, list):
         return None
 
-    size_cache: Dict[Tuple[str, str], Dict[str, int]] = {}
+    size_cache: Dict[Tuple[str, str], Dict[str, Tuple[int, int]]] = {}
     releases: List[Dict[str, Any]] = []
     for item in raw:
         if not isinstance(item, dict):
@@ -319,21 +336,25 @@ def fetch_gitlab(repo: str, domain: str = "gitlab.com",
             if not url or not name:
                 continue
             size = 0
+            created = 0
             match = _GITLAB_GENERIC_RE.search(url)
             if match:
-                sizes = _gitlab_package_sizes(
+                files = _gitlab_package_files(
                     base, project_id, size_cache,
                     urllib.parse.unquote(match.group(1)),
                     urllib.parse.unquote(match.group(2)))
                 # The link's display name need not be the file's name
-                # (a link can be labelled just "APK"), so look the size up
+                # (a link can be labelled just "APK"), so look the file up
                 # by the file name in the URL first.
-                size = (sizes.get(urllib.parse.unquote(match.group(3)), 0)
-                        or sizes.get(name, 0))
+                entry = (files.get(urllib.parse.unquote(match.group(3)))
+                         or files.get(name))
+                if entry:
+                    size, created = entry
             if not size:
                 size = _head_size(url)
             assets.append({"name": name, "size": size,
-                           "browser_download_url": url, "download_count": 0})
+                           "browser_download_url": url, "download_count": 0,
+                           "created_at": created})
         releases.append({
             "tag_name": str(item.get("tag_name") or ""),
             "name": str(item.get("name") or item.get("tag_name") or ""),
