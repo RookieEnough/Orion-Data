@@ -23759,7 +23759,7 @@
     "id": "shuffler",
     "name": "Shuffler",
     "description": "Stream movies, series, and anime from a single app. Browse trending content, explore platform exclusives from Netflix, Prime, Disney+, HBO Max, and more, then watch instantly via torrent or direct links with hardware-accelerated playback, subtitle support, and Chromecast. Download to watch offline. Auto-ranked quality streams.\n\nCurrently in beta, you'll have to join discord through the app to get your account!",
-    "icon": "https://raw.githubusercontent.com/xeljazwix/ShufflerApp/refs/heads/main/ic_launcher.png",
+    "icon": "https://raw.githubusercontent.com/xeljazwix/ShufflerApp/main/assets/branding/app-icon-512.png",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
