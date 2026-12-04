@@ -501,7 +501,12 @@ def _assets_of(release: Dict[str, Any]) -> List[Dict[str, Any]]:
             "url": str(asset.get("browser_download_url")
                        or asset.get("direct_asset_url") or asset.get("url") or ""),
             "downloads": int(asset.get("download_count") or 0),
-            "created_at": int(asset.get("created_at") or 0),
+            # Only the GitLab fetcher sets this, as an epoch int. GitHub's
+            # raw payload also has a "created_at" but as an ISO string, and
+            # per-file dates are only meaningful for the shared GitLab
+            # package, so anything that is not a number is ignored.
+            "created_at": int(asset["created_at"])
+            if isinstance(asset.get("created_at"), (int, float)) else 0,
         })
     return out
 
