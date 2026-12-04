@@ -49560,5 +49560,31 @@
       "https://raw.githubusercontent.com/Rajesh2215043/FILO/main/screenshots/settings.png"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "chatsweep",
+    "name": "ChatSweep",
+    "description": "See where WhatsApp's storage goes, then clear it one file at a time. A two-pile deck with 90-day keeps, a quarantine you can undo, and one-tap cache clearing. Works offline, no analytics, one permission.",
+    "icon": "https://raw.githubusercontent.com/hammer1900/chatsweep/main/fastlane/metadata/android/en-US/images/icon.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/hammer1900/chatsweep",
+    "githubRepo": "hammer1900/chatsweep",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "io.github.hammer1900.chatsweep",
+    "category": "Utility",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "hammer1900",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/hammer1900/chatsweep/main/docs/images/01-xray.png",
+      "https://raw.githubusercontent.com/hammer1900/chatsweep/main/docs/images/02-deck-video.png",
+      "https://raw.githubusercontent.com/hammer1900/chatsweep/main/docs/images/03-deck-images.png",
+      "https://raw.githubusercontent.com/hammer1900/chatsweep/main/docs/images/04-quarantine.png",
+      "https://raw.githubusercontent.com/hammer1900/chatsweep/main/docs/images/05-settings.png"
+    ]
   }
 ]
