@@ -49589,33 +49589,6 @@
     "releaseKeyword": "apk"
   },
   {
-    "id": "twinndroid",
-    "name": "TwinnDroid",
-    "description": "Run multiple copies of any Android app with separate logins. No root. Clone apps with custom names, icons and permissions, extract APKs, and theme it your way.",
-    "icon": "https://github.com/starlightjulie.png",
-    "version": "Latest",
-    "latestVersion": "Latest",
-    "downloadUrl": "#",
-    "repoUrl": "https://github.com/starlightjulie/TwinnDroid",
-    "githubRepo": "starlightjulie/TwinnDroid",
-    "gitlabRepo": "",
-    "gitlabDomain": "",
-    "packageName": "com.twinndroid",
-    "category": "Utility",
-    "platform": "Android",
-    "size": "Varies",
-    "author": "starlightjulie",
-    "officialSite": "",
-    "screenshots": [
-      "https://raw.githubusercontent.com/starlightjulie/TwinnDroid/main/docs/screenshots/clones.png",
-      "https://raw.githubusercontent.com/starlightjulie/TwinnDroid/main/docs/screenshots/editor.png",
-      "https://raw.githubusercontent.com/starlightjulie/TwinnDroid/main/docs/screenshots/appearance.png",
-      "https://raw.githubusercontent.com/starlightjulie/TwinnDroid/main/docs/screenshots/sandbox.png",
-      "https://raw.githubusercontent.com/starlightjulie/TwinnDroid/main/docs/screenshots/isolation.png"
-    ],
-    "releaseKeyword": "apk"
-  },
-  {
     "id": "monocons",
     "name": "Monocons ",
     "description": "Monochrome brand icons for Android launchers.",
