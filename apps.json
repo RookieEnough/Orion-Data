@@ -1422,7 +1422,7 @@
     "id": "greenshot",
     "name": "Greenshot",
     "description": "An open-source screenshot tool for Windows with annotation, OCR, and export features, unlocking professional-grade captures without watermarks or subscriptions.",
-    "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Greenshot_logo.svg/2048px-Greenshot_logo.svg.png",
+    "icon": "https://getgreenshot.org/assets/greenshot-logo.png",
     "version": "Latest",
     "latestVersion": "1.2.10",
     "downloadUrl": "https://getgreenshot.org/",
@@ -3631,7 +3631,7 @@
       "https://raw.githubusercontent.com/namidaco/namida-assets/main/screenshots/readme/settings/settings_theme.webp",
       "https://raw.githubusercontent.com/namidaco/namida-assets/main/screenshots/readme/settings/settings_youtube.webp"
     ],
-    "releaseKeyword": "namida-v5.6.1"
+    "releaseKeyword": "namida-v8.6.7"
   },
   {
     "id": "siyuan",
