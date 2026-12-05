@@ -1,0 +1,75 @@
+{
+ "apps": 1877,
+ "categories": {
+  "Anime": 45,
+  "Browsers": 29,
+  "Customization": 113,
+  "Development": 71,
+  "Education": 32,
+  "Educational": 1,
+  "Games": 51,
+  "Health": 39,
+  "Media": 256,
+  "Music": 161,
+  "Privacy": 87,
+  "Productivity": 200,
+  "Reading": 68,
+  "Social": 80,
+  "Streaming": 1,
+  "TV": 1,
+  "Utilities": 1,
+  "Utility": 640,
+  "music": 1
+ },
+ "generated_at": "2026-12-05T13:41:59Z",
+ "part_bytes": 1,
+ "parts": 256,
+ "paths": {
+  "catalog": "catalog/{part}.bin",
+  "detail": "detail/{h1}/{h2}.json",
+  "releases": "releases/{h1}/{h2}.json",
+  "stars": "stars.json",
+  "versions": "versions/{part}.bin"
+ },
+ "repos": 1578,
+ "schema": 3,
+ "shard_depth": 2,
+ "tiers": {
+  "0 catalog": {
+   "files": 256,
+   "largest_bytes": 3932,
+   "largest_path": "catalog/93.bin",
+   "total_bytes": 378449
+  },
+  "1 versions": {
+   "files": 256,
+   "largest_bytes": 477,
+   "largest_path": "versions/9f.bin",
+   "total_bytes": 41879
+  },
+  "2 detail": {
+   "files": 1851,
+   "largest_bytes": 3561,
+   "largest_path": "detail/e1/eb.json",
+   "total_bytes": 1556688
+  },
+  "3 releases": {
+   "files": 1550,
+   "largest_bytes": 218699,
+   "largest_path": "releases/f9/81.json",
+   "total_bytes": 6480075
+  },
+  "apps.json (resolved)": {
+   "files": 1,
+   "largest_bytes": 2486509,
+   "largest_path": "apps.json",
+   "total_bytes": 2486509
+  },
+  "stars": {
+   "files": 1,
+   "largest_bytes": 0,
+   "largest_path": "",
+   "total_bytes": 43624
+  }
+ }
+}
