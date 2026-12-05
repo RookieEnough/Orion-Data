@@ -2473,5 +2473,14 @@
     "class": "Warrior",
     "avatar_url": "https://api.dicebear.com/9.x/big-ears/svg?seed=Avery",
     "last_updated": 1796473896429
+  },
+  {
+    "username": "Caramel",
+    "xp": 640,
+    "level": 7,
+    "title": "Rookie",
+    "class": "Warrior",
+    "avatar_url": "https://api.dicebear.com/9.x/big-smile/svg?seed=Jessica",
+    "last_updated": 1796495309137
   }
 ]
