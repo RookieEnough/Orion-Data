@@ -202,7 +202,9 @@ jobs:
 
               let updatedCount = 0;
               let updatedNames = [];
-              let processedIssues = [];
+              const actualizadas = [];
+              const noActualizadas = [];
+              const tocadosDelEnvio = [];
 
               issues.forEach(issue => {
                 const parsed = extractJson(issue.body);
@@ -294,10 +296,12 @@ jobs:
                       delete app.icon;
                     }
 
-                    currentApps[existingIndex] = {
-                      ...currentApps[existingIndex],
-                      ...app
-                    };
+                    // Solo los campos actualizables, y nunca se vacía uno que ya tenía valor.
+                    // Antes se hacía `{...actual, ...app}`: un cuerpo con `"repoUrl": ""`
+                    // borraba el repositorio, y con él la posibilidad de actualizar la app.
+                    const { ficha, tocados } = aplicarActualizacion(currentApps[existingIndex], app);
+                    currentApps[existingIndex] = ficha;
+                    tocadosDelEnvio.push({ nombre: ficha.name, campos: tocados });
 
                     updatedCount++;
 
@@ -312,10 +316,14 @@ jobs:
                   }
                 });
 
-                processedIssues.push({
-                  number: issue.number,
-                  url: issue.url
-                });
+                if (tocadosDelEnvio.length) {
+                  actualizadas.push({ number: issue.number, url: issue.url,
+                                      nombre: tocadosDelEnvio[0].nombre,
+                                      campos: [...new Set(tocadosDelEnvio.flatMap(t => t.campos))] });
+                } else {
+                  noActualizadas.push({ number: issue.number,
+                    motivo: "ninguna app del envío está en el catálogo, o no cambió ningún campo" });
+                }
               });
 
               if (updatedCount > 0) {
@@ -339,10 +347,8 @@ jobs:
                 );
               }
 
-              fs.writeFileSync(
-                'processed_issues.json',
-                JSON.stringify(processedIssues, null, 2)
-              );
+              fs.writeFileSync('actualizadas.json', JSON.stringify(actualizadas, null, 2));
+              fs.writeFileSync('no_actualizadas.json', JSON.stringify(noActualizadas, null, 2));
 
             } catch (e) {
               core.setFailed(e.message);
@@ -361,16 +367,30 @@ jobs:
             echo "No changes to commit."
           fi
 
-      - name: Close Processed Issues
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          if [ -f processed_issues.json ]; then
-            for num in $(jq -r '.[].number' processed_issues.json); do
-              gh issue close "$num" \
-                --comment "✅ Submission Approved! The app data has been successfully updated in the latest batch processing."
-            done
-          fi
+      - name: Close only what was really updated, and say what was not
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const hechas = JSON.parse(fs.readFileSync('actualizadas.json', 'utf8'));
+            const nohechas = JSON.parse(fs.readFileSync('no_actualizadas.json', 'utf8'));
+            for (const c of hechas) {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner, repo: context.repo.repo, issue_number: c.number,
+                body: `✅ Actualizada${c.campos.length === 1 ? "" : "s"} «${c.nombre}»: ${c.campos.join(", ")}.`,
+              });
+              await github.rest.issues.update({
+                owner: context.repo.owner, repo: context.repo.repo, issue_number: c.number,
+                state: 'closed', state_reason: 'completed',
+              });
+            }
+            for (const p of nohechas) {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner, repo: context.repo.repo, issue_number: p.number,
+                body: `⏳ No se pudo actualizar y el envío queda abierto:\n\n- ${p.motivo}`,
+              });
+            }
+            console.log(`actualizadas ${hechas.length} · pendientes ${nohechas.length}`);
 
       - name: Notify Discord of Success
         uses: actions/github-script@v7
