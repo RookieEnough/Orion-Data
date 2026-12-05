@@ -50215,5 +50215,30 @@
       "https://raw.githubusercontent.com/EnderDragonEP/Drawer/main/.asset/screenshot-appearance-full.png"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "tooncraft",
+    "name": "ToonCraft",
+    "description": "An open-source 2D animation app for Android tablets and the desktop, on its own Rust engine and GPU renderer: frame-by-frame drawing with onion skin, keyframes and motion paths, symbols, bones, a camera, effects, sound and movie export.",
+    "icon": "https://raw.githubusercontent.com/bearcraft-studios/tooncraft/main/assets/app-icon/tooncraft-512.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/bearcraft-studios/tooncraft",
+    "githubRepo": "bearcraft-studios/tooncraft",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "io.github.artcraftandroid.tooncraft",
+    "category": "Media",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "bearcraft-studios",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/bearcraft-studios/tooncraft/main/docs/images/canvas.jpg",
+      "https://raw.githubusercontent.com/bearcraft-studios/tooncraft/main/docs/images/timeline.jpg",
+      "https://raw.githubusercontent.com/bearcraft-studios/tooncraft/main/docs/images/layers.jpg"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
