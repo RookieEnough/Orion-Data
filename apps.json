@@ -50186,5 +50186,34 @@
       "https://raw.githubusercontent.com/wmww/tawc/main/fastlane/metadata/android/en-US/images/phoneScreenshots/5_qbittorrent.png"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "drawer",
+    "name": "Drawer",
+    "description": "An app drawer for Android with iOS's Liquid Glass look",
+    "icon": "https://raw.githubusercontent.com/EnderDragonEP/Drawer/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/EnderDragonEP/Drawer",
+    "githubRepo": "EnderDragonEP/Drawer",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "dev.ender.drawer",
+    "category": "Utility",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "EnderDragonEP",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/EnderDragonEP/Drawer/main/.asset/screenshot-lens.png",
+      "https://raw.githubusercontent.com/EnderDragonEP/Drawer/main/.asset/screenshot-folder.png",
+      "https://raw.githubusercontent.com/EnderDragonEP/Drawer/main/.asset/screenshot-index.png",
+      "https://raw.githubusercontent.com/EnderDragonEP/Drawer/main/.asset/screenshot-popup.png",
+      "https://raw.githubusercontent.com/EnderDragonEP/Drawer/main/.asset/screenshot-menu.png",
+      "https://raw.githubusercontent.com/EnderDragonEP/Drawer/main/.asset/screenshot-settings-full.png",
+      "https://raw.githubusercontent.com/EnderDragonEP/Drawer/main/.asset/screenshot-appearance-full.png"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
