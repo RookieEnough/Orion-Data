@@ -711,7 +711,7 @@
     "category": "Social",
     "platform": "Android",
     "size": "Varies",
-    "author": "RookieEnough",
+    "author": "HushFacebook",
     "screenshots": [
       "https://play-lh.googleusercontent.com/3H7wdpSX7ipLsCk_X_OvlmJ3FvBDQNVjuBhKHmKKWpDThS63sjmAu34Gx6vt8w5q86sYMRicdkpiQiNiU8-39w=w526-h296-rw",
       "https://play-lh.googleusercontent.com/ilWUr9x_JcqFczNoY-Z6rOEtS26TlKMQH2f9i0qLURpwk2Y8GbUNFj4anA3Lwz6qr0PCrxq3Kur7LJEjIiiPYg=w526-h296-rw",
@@ -6811,7 +6811,7 @@
     "icon": "https://raw.githubusercontent.com/Econ01/HydroTracker/refs/heads/master/screenshots/icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
-    "downloadUrl": "#",
+    "downloadUrl": "https://github.com/Econ01/HydroTracker",
     "repoUrl": "https://github.com/Econ01/HydroTracker",
     "githubRepo": "Econ01/HydroTracker",
     "gitlabRepo": "",
@@ -10913,7 +10913,7 @@
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "https://github.com/tapframe/NuvioTV",
-    "repoUrl": "https://github.com/tapframe/NuvioTV",
+    "repoUrl": "https://github.com/NuvioMedia/NuvioTV",
     "githubRepo": "tapframe/NuvioTV",
     "gitlabRepo": "",
     "gitlabDomain": "",
@@ -10921,7 +10921,7 @@
     "category": "Media",
     "platform": "TV",
     "size": "Varies",
-    "author": "Tapframe",
+    "author": "NuvioMedia",
     "officialSite": "https://github.com/tapframe/NuvioTV",
     "screenshots": [
       "https://play-lh.googleusercontent.com/BXjnmTrcG8i4OIwwnPz8cKtXY9K17KsGaymc6HNcEMXfX_nlNV1K-GmSz5e43w5PbApFpq-fhl4jJXvCFCvHS7A=w1052-h592-rw",
@@ -19795,7 +19795,7 @@
     "platform": "Android",
     "size": "Varies",
     "author": "Cactus-Apps",
-    "officialSite": "",
+    "officialSite": "https://atlasys.vercel.app",
     "screenshots": [
       "https://raw.githubusercontent.com/Cactus-Apps/Atlasys/master/assets/images/atlasys-demo.jpg",
       "https://raw.githubusercontent.com/Cactus-Apps/Atlasys/master/assets/images/atlasys-demo-route.jpg",
@@ -26420,7 +26420,7 @@
     "category": "Media",
     "platform": "TV",
     "size": "Varies",
-    "author": "https://github.com/wuplayapp/wuplay-releases",
+    "author": "wuplayapp",
     "officialSite": "",
     "screenshots": [
       "https://raw.githubusercontent.com/wuplayapp/wuplay-releases/main/screenshots/home.png",
@@ -34856,7 +34856,7 @@
     "platform": "Android",
     "size": "Varies",
     "author": "Cactus-Apps",
-    "officialSite": "",
+    "officialSite": "https://nowhereapp.vercel.app",
     "screenshots": [
       "https://raw.githubusercontent.com/Cactus-Apps/Nowhere/master/assets/images/github/nowhere_fake_drive.jpg",
       "https://raw.githubusercontent.com/Cactus-Apps/Nowhere/master/assets/images/github/nowhere_fake_walk.jpg",
@@ -36075,7 +36075,7 @@
     "githubRepo": "sheikhti1205/Norfold",
     "gitlabRepo": "",
     "gitlabDomain": "",
-    "packageName": "com.findback.app",
+    "packageName": "com.norfold.app",
     "category": "Social",
     "platform": "Android",
     "size": "Varies",
@@ -36290,7 +36290,7 @@
     "githubRepo": "ehsaanullah0/ehsaanplay",
     "gitlabRepo": "",
     "gitlabDomain": "",
-    "packageName": "ehsaanplay-beta.apk",
+    "packageName": "apk",
     "category": "Media",
     "platform": "Android",
     "size": "Varies",
@@ -37425,10 +37425,10 @@
     "author": "BindasTime",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/BindasTime/Flickora/main/Screenshots/tv-shows.jpg",
-      "https://raw.githubusercontent.com/BindasTime/Flickora/main/Screenshots/my-list.jpg",
-      "https://github.com/BindasTime/Flickora/raw/main/Screenshots/browse-movies.jpg",
-      "https://github.com/BindasTime/Flickora/raw/main/Screenshots/home.jpg"
+      "https://github.com/BindasTime/Flickora/blob/main/Screenshots/home.jpg",
+      "https://github.com/BindasTime/Flickora/blob/main/Screenshots/browse-movies.jpg",
+      "https://github.com/BindasTime/Flickora/blob/main/Screenshots/tv-shows.jpg",
+      "https://github.com/BindasTime/Flickora/blob/main/Screenshots/my-list.jpg"
     ],
     "releaseKeyword": "apk"
   },
@@ -38743,7 +38743,7 @@
     "icon": "https://raw.githubusercontent.com/akosdevhu/OctoGit/a3b395303f54cff7061da22eff3bc812c9ea3d53/octogit.png",
     "version": "Latest",
     "latestVersion": "Latest",
-    "downloadUrl": "https://github.com/akosdevhu/OctoGit",
+    "downloadUrl": "https://github.com/akosdevhu/OctoGit/",
     "repoUrl": "https://github.com/akosdevhu/OctoGit/",
     "githubRepo": "akosdevhu/OctoGit",
     "gitlabRepo": "",
@@ -39938,7 +39938,7 @@
   {
     "id": "maglev",
     "name": "Maglev",
-    "description": "Download anything on Android: videos from web pages, ordinary links and torrents. Ad-free browser, HLS/m3u8 stream saver, search across 40+ sources, feeds that auto-download. Works as a 1DM alternative",
+    "description": "Paste or share almost any link and Maglev downloads it: a video page, a file, a magnet link or a .torrent file, all in one list. Includes a private browser with built-in ad blocking, MP3/Opus/M4A audio, subtitles and debrid support. Small, open source, pixel-art look, no ads.",
     "icon": "https://raw.githubusercontent.com/Kaos599/Maglev/main/fastlane/metadata/android/en-US/images/icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
@@ -39954,12 +39954,12 @@
     "author": "Kaos599",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/Kaos599/Maglev/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
-      "https://raw.githubusercontent.com/Kaos599/Maglev/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
-      "https://raw.githubusercontent.com/Kaos599/Maglev/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png",
-      "https://raw.githubusercontent.com/Kaos599/Maglev/main/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png",
-      "https://raw.githubusercontent.com/Kaos599/Maglev/main/fastlane/metadata/android/en-US/images/phoneScreenshots/5.png",
-      "https://raw.githubusercontent.com/Kaos599/Maglev/main/fastlane/metadata/android/en-US/images/phoneScreenshots/6.png"
+      "https://raw.githubusercontent.com/Kaos599/Maglev/main/store/images/canon/any-link.png",
+      "https://raw.githubusercontent.com/Kaos599/Maglev/main/store/images/canon/quality.png",
+      "https://raw.githubusercontent.com/Kaos599/Maglev/main/store/images/canon/search.png",
+      "https://raw.githubusercontent.com/Kaos599/Maglev/main/store/images/canon/browser.png",
+      "https://raw.githubusercontent.com/Kaos599/Maglev/main/store/images/canon/subtitles.png",
+      "https://raw.githubusercontent.com/Kaos599/Maglev/main/store/images/canon/feeds.png"
     ],
     "releaseKeyword": "apk"
   },
@@ -40725,7 +40725,7 @@
   {
     "id": "nox-sound",
     "name": "Nox Sound",
-    "description": "Nox Sound — Stream, organize, and play your music effortlessly on Android.\n\n• Direct YouTube Music Access: Connect your account to stream saved songs, explore recommendations, and sync your personal library.\n• Unified Local & Online Playback: Play tracks stored on your device alongside online streams in one place.\n• Uninterrupted Background Audio: Keep music running smoothly while multitasking with responsive lock-screen and queue controls.\n• Live Synced Lyrics: Follow every beat with accurate, auto-scrolling lyrics timed to the track.\n• Essential Daily Tools: Built-in sleep timer, quick favorites, custom playlists, and a distraction-free dark interface.\n",
+    "description": "Nox Sound — Music, crafted for a better listening experience.\nListen. Discover. Enjoy.\n\n• Direct YouTube Music Access: Connect your account to access saved songs, explore recommendations, and sync your personal library.\n\n• Unified Local & Online Playback: Play tracks stored on your device alongside online streams in one place.\n\n• Uninterrupted Background Audio: Keep music running smoothly while multitasking with responsive lock-screen and queue controls.\n\n• Synced Lyrics: Follow every beat with accurate, auto-scrolling lyrics.\n\n• Essential Daily Tools: Built-in sleep timer, download manager, custom playlists,",
     "icon": "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/app_icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
@@ -42122,7 +42122,7 @@
   },
   {
     "id": "huiguang-pixiv",
-    "name": "Huiguang Pixiv",
+    "name": "Hikari",
     "description": "A third-party Pixiv Android client built with Jetpack Compose & COUI-Kit.",
     "icon": "https://i.ibb.co/RpM4xYLX/icon.png",
     "version": "Latest",
@@ -43100,7 +43100,7 @@
     "category": "Utility",
     "platform": "Android",
     "size": "Varies",
-    "author": "CYPHERLYNX",
+    "author": "X0D4N",
     "officialSite": "",
     "screenshots": [
       "https://raw.githubusercontent.com/CYPHERLYNX/Open-Essential/main/assets/capture.jpg",
@@ -43431,7 +43431,7 @@
     "gitlabRepo": "",
     "gitlabDomain": "",
     "packageName": "com.deliacheminot.mona",
-    "category": "Productivity",
+    "category": "Health",
     "platform": "Android",
     "size": "Varies",
     "author": "mona-hrt",
@@ -43558,7 +43558,7 @@
   },
   {
     "id": "yagnilauncher",
-    "name": "YagniLauncher",
+    "name": "Yagni Launcher",
     "description": "Stock Android Launcher From Scratch",
     "icon": "https://raw.githubusercontent.com/T31n/YagniLauncher/master/fastlane/metadata/android/en-US/images/icon.png",
     "version": "Latest",
@@ -44435,7 +44435,7 @@
   {
     "id": "screenstream",
     "name": "ScreenStream",
-    "description": "ScreenStream Android App",
+    "description": "ScreenStream is an open-source Android application for streaming your device screen and audio. Use Local mode (MJPEG) or Global mode (WebRTC) to view the stream in a web browser, or use RTSP mode with a compatible RTSP client, server, or player.",
     "icon": "https://thumbs5.imagebam.com/aa/3c/eb/ME1EIN2X_t.png",
     "version": "Latest",
     "latestVersion": "Latest",
@@ -45590,7 +45590,7 @@
     "gitlabDomain": "",
     "packageName": "",
     "category": "Music",
-    "platform": "TV",
+    "platform": "PC",
     "size": "Varies",
     "author": "grapedjuice",
     "officialSite": "",
@@ -46064,7 +46064,7 @@
   },
   {
     "id": "easyhost",
-    "name": "EasyHost",
+    "name": "https://raw.githubusercontent.com/FronGee521/EasyHost/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png⁠",
     "description": "Локальный веб-сервер для Android: выбираете папку с проектами, запускаете — и сайт доступен на телефоне и по LAN в той же Wi-Fi-сети. HTML, CSS, JS. Тёмная тема, уведомление о работе, настраиваемый порт.",
     "icon": "https://raw.githubusercontent.com/FronGee521/EasyHost/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
     "version": "Latest",
@@ -46231,7 +46231,7 @@
   {
     "id": "rinox-player",
     "name": "Rinox Player",
-    "description": "Open-Source 100% Offline Pro 4K Video Player for Android. Powered by LibVLC FFmpeg engine, 120Hz/144Hz smooth playback, 10-band equalizer, Privacy Vault & Jetpack Compose AMOLED UI.",
+    "description": "Crafted for true media consumers—Zero Ads, 100% Offline Pro Video Player supporting all formats (SD to 4K & 10-Bit HDR). Move subtitles anywhere on screen, control everything from a clean right-side panel without blocking your video, play audio in the background, boost sound with an equalizer & lock personal videos in Privacy Vault—built with smooth 120/144Hz Jetpack Compose AMOLED UI.",
     "icon": "https://raw.githubusercontent.com/rifadhasan3429/Rinox-Player/main/icon.jpg",
     "version": "Latest",
     "latestVersion": "Latest",
@@ -47286,7 +47286,7 @@
     "latestVersion": "Latest",
     "downloadUrl": "#",
     "repoUrl": "https://github.com/tpxlegend/mome-movies",
-    "githubRepo": "tpxlegend/mome-movies",
+    "githubRepo": "https://github.com/tpxlegend/MOME-Movies",
     "gitlabRepo": "",
     "gitlabDomain": "",
     "packageName": "com.tpxstudio.mome",
@@ -47632,7 +47632,7 @@
   {
     "id": "iplay",
     "name": "iPlay",
-    "description": "iPlay - Android HD Video & Music Player with Dolby Atmos 7.1 Surround Room Visualizer, Background Playback & GitHub Auto-Update",
+    "description": "iPlay v9.9.5 — No Track • No Ads • Open-Source Video & Music Player (All Formats), Live & Favourite Indian IPTV (1,600+ channels with swipe-up Similar Channels), Dark Black AMOLED Theme, Clean PiP, Dolby Atmos 7.1 & 4-Digit PIN Private Vault.",
     "icon": "https://raw.githubusercontent.com/skt019/iPlay/main/icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
@@ -47641,19 +47641,20 @@
     "githubRepo": "skt019/iPlay",
     "gitlabRepo": "",
     "gitlabDomain": "",
-    "packageName": "com.buddyapps.atmosplayer",
+    "packageName": "com.buddyapps.iplay",
     "category": "Media",
     "platform": "Android",
     "size": "Varies",
     "author": "skt019",
-    "officialSite": "",
+    "officialSite": "https://skt019.github.io/iPlay/",
     "screenshots": [
-      "https://raw.githubusercontent.com/skt019/iPlay/main/screenshots/01-library-playlists.jpg",
-      "https://raw.githubusercontent.com/skt019/iPlay/main/screenshots/02-movie-playlist.jpg",
-      "https://raw.githubusercontent.com/skt019/iPlay/main/screenshots/03-music-player-3d.jpg",
-      "https://raw.githubusercontent.com/skt019/iPlay/main/screenshots/04-video-player.jpg",
-      "https://raw.githubusercontent.com/skt019/iPlay/main/screenshots/05-dolby-7-1-surround.jpg",
-      "https://raw.githubusercontent.com/skt019/iPlay/main/screenshots/06-settings.jpg"
+      "https://raw.githubusercontent.com/skt019/iPlay/main/screenshots/01-library-playlists.png",
+      "https://raw.githubusercontent.com/skt019/iPlay/main/screenshots/02-iptv-indian-channels.png",
+      "https://raw.githubusercontent.com/skt019/iPlay/main/screenshots/03-video-player-quality.png",
+      "https://raw.githubusercontent.com/skt019/iPlay/main/screenshots/04-music-player-3d.png",
+      "https://raw.githubusercontent.com/skt019/iPlay/main/screenshots/06-dolby-7-1-surround.png",
+      "https://raw.githubusercontent.com/skt019/iPlay/main/screenshots/07-private-vault-pin.png",
+      "https://raw.githubusercontent.com/skt019/iPlay/main/screenshots/08-settings-iptv-update.png"
     ],
     "releaseKeyword": "apk"
   },
@@ -48667,7 +48668,7 @@
   {
     "id": "masrofy",
     "name": "Masrofy",
-    "description": "Masrofy is a personal budget app for students and young earners, in English and Egyptian Arabic. Set your monthly income, log what you spend in a few taps (even offline), and see what's left and how much you can spend each day. Give each category a budget and see where you're over. You can also save towards goals, keep track of money you lent or borrowed, set up recurring expenses, and read monthly and yearly reports. Choose from five themes, with light and dark modes, and lock the app with your fingerprint. Your budget is private to your account. No ads, no analytics, no trackers.",
+    "description": "Masrofy is a personal budget app for students and young earners, in English and Egyptian Arabic. Set your monthly income, log what you spend in a few taps (even offline), and see what's left and how much you can spend each day. Give each category a budget and see where you're over. Keep your cash, bank account and phone wallet as accounts and see how much is in each. You can also save towards goals, keep track of money you lent or borrowed, share costs with friends in groups, set up recurring expenses, and read monthly and yearly reports, with a year in review. Choose from six themes, with light and dark modes, and lock the app with your fingerprint. Your budget is private to your account. No ads, no analytics, no trackers.",
     "icon": "https://raw.githubusercontent.com/ygyoussefgouda-art/Budget-Proj/main/docs/store/icon-512.png",
     "version": "Latest",
     "latestVersion": "Latest",
@@ -49110,7 +49111,7 @@
   },
   {
     "id": "cue-launcher",
-    "name": "Cue Launcher",
+    "name": "cue-lancher",
     "description": "Cue: React & Act: Android launcher. Your rules, your triggers. A dynamic dashboard that reacts to your context.",
     "icon": "https://raw.githubusercontent.com/jaroslav-sazma/cue-launcher/main/fastlane/metadata/android/en-US/images/icon.png",
     "version": "Latest",
@@ -49470,7 +49471,7 @@
     "platform": "Android",
     "size": "Varies",
     "author": "WhatTFF",
-    "officialSite": "",
+    "officialSite": "https://whattff.github.io/Unplug/",
     "screenshots": [
       "https://raw.githubusercontent.com/WhatTFF/Unplug/main/docs/screenshots/lock-screen-countdown.png",
       "https://raw.githubusercontent.com/WhatTFF/Unplug/main/docs/screenshots/lock-screen-options.png",
@@ -50534,13 +50535,9 @@
     "officialSite": "",
     "screenshots": [
       "https://raw.githubusercontent.com/biolend83/tubehaus/main/docs/devices.jpg",
-      "https://github.com/teruis.png?size=48",
-      "https://raw.githubusercontent.com/biolend83/tubehaus/main/docs/tour.gif",
-      "https://github.com/onedge.png?size=48",
-      "https://github.com/Aaqibhafeezkhan.png?size=48",
-      "https://github.com/bh-official.png?size=48",
-      "https://github.com/eran3d.png?size=48",
-      "https://github.com/Neatly9509.png?size=48"
+      "https://raw.githubusercontent.com/biolend83/tubehaus/main/docs/screenshot-home.jpg",
+      "https://raw.githubusercontent.com/biolend83/tubehaus/main/docs/social-preview.png",
+      "https://raw.githubusercontent.com/biolend83/tubehaus/main/docs/tour.gif"
     ],
     "releaseKeyword": "apk"
   },
@@ -50751,7 +50748,7 @@
     "gitlabRepo": "",
     "gitlabDomain": "",
     "packageName": "com.yuno",
-    "category": "Music",
+    "category": "media",
     "platform": "Android",
     "size": "Varies",
     "author": "danielkanan",
