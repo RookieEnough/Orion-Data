@@ -51072,5 +51072,59 @@
       "https://klipora.sites.tab.bot/img/detail.webp"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "chatsweep",
+    "name": "ChatSweep",
+    "description": "See where WhatsApp's storage goes, then clear it one file at a time. A two-pile deck with 90-day keeps, a quarantine you can undo, and one-tap cache clearing. Works offline, no analytics, one permission.",
+    "icon": "https://raw.githubusercontent.com/hammer1900/chatsweep/main/fastlane/metadata/android/en-US/images/icon.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/hammer1900/chatsweep",
+    "githubRepo": "hammer1900/chatsweep",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "io.github.hammer1900.chatsweep",
+    "category": "Utility",
+    "platform": "Android",
+    "size": "6.2 MB",
+    "author": "hammer1900",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/hammer1900/chatsweep/main/docs/images/01-xray.png",
+      "https://raw.githubusercontent.com/hammer1900/chatsweep/main/docs/images/02-deck-video.png",
+      "https://raw.githubusercontent.com/hammer1900/chatsweep/main/docs/images/03-deck-images.png",
+      "https://raw.githubusercontent.com/hammer1900/chatsweep/main/docs/images/04-quarantine.png",
+      "https://raw.githubusercontent.com/hammer1900/chatsweep/main/docs/images/05-settings.png"
+    ],
+    "releaseKeyword": "apk"
+  },
+  {
+    "id": "cmf-companion",
+    "name": "CMF Companion",
+    "description": "Open-source BLE companion for CMF watches: vitals, GPS & watch faces.",
+    "icon": "https://raw.githubusercontent.com/ArunaK-netizen/cmf_watch_client/companion-overhaul/assets/App%20Icon.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/ArunaK-netizen/cmf_watch_client",
+    "githubRepo": "ArunaK-netizen/cmf_watch_client",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.cmfwatch.companion",
+    "category": "Health",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "Arunak-netizen",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/ArunaK-netizen/cmf_watch_client/companion-overhaul/assets/Today%20Screen.png",
+      "https://raw.githubusercontent.com/ArunaK-netizen/cmf_watch_client/companion-overhaul/assets/Vitals%20Screen.png",
+      "https://raw.githubusercontent.com/ArunaK-netizen/cmf_watch_client/companion-overhaul/assets/Workout%20Screen.png",
+      "https://raw.githubusercontent.com/ArunaK-netizen/cmf_watch_client/companion-overhaul/assets/Device%20Screen.png",
+      "https://raw.githubusercontent.com/ArunaK-netizen/cmf_watch_client/companion-overhaul/assets/Watch%20Faces.png"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
