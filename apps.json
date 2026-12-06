@@ -50866,5 +50866,47 @@
       "https://raw.githubusercontent.com/shin7xjp/zfanfics/main/public/5.jpg"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "liquiddrive",
+    "name": "LiquidDrive",
+    "description": "Turn your Telegram into a private cloud drive. Upload, organize, preview and download files with a liquid-glass interface.",
+    "icon": "https://raw.githubusercontent.com/walidhosaain/liquiddrive/refs/heads/main/build/icons/icon-master-1024.png",
+    "version": "Latest",
+    "latestVersion": "1.1",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/walidhosaain/liquiddrive",
+    "githubRepo": "walidhosaain/liquiddrive",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.liquiddrive.app",
+    "category": "Utility",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "Walid Hossain",
+    "officialSite": "",
+    "screenshots": [],
+    "releaseKeyword": "liquiddrive"
+  },
+  {
+    "id": "html-to-apk-builder",
+    "name": "HTML to APK Builder",
+    "description": "Convert any HTML into a standalone Android app, fully offline, with a live preview and liquid-glass theme.",
+    "icon": "https://raw.githubusercontent.com/walidhosaain/html-to-apk-builder/refs/heads/main/builder-app/icon-src/icon-master-1024.png",
+    "version": "Latest",
+    "latestVersion": "1.2",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/walidhosaain/html-to-apk-builder",
+    "githubRepo": "walidhosaain/html-to-apk-builder",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.htmlapk.builder",
+    "category": "Development",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "Walid Hossain",
+    "officialSite": "",
+    "screenshots": [],
+    "releaseKeyword": "html-to-apk-builder"
   }
 ]
