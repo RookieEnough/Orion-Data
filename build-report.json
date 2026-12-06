@@ -1,0 +1,71 @@
+{
+ "apps": 1901,
+ "categories": {
+  "Anime": 46,
+  "Browsers": 30,
+  "Customization": 113,
+  "Development": 71,
+  "Education": 32,
+  "Educational": 1,
+  "Games": 51,
+  "Health": 39,
+  "Media": 261,
+  "Music": 163,
+  "Privacy": 87,
+  "Productivity": 205,
+  "Reading": 68,
+  "Social": 81,
+  "Streaming": 1,
+  "TV": 1,
+  "Utilities": 1,
+  "Utility": 649,
+  "music": 1
+ },
+ "generated_at": "2026-12-06T13:43:03Z",
+ "legacy_mirror": {},
+ "notes": [
+  "1,709 of 1,901 apps had their placeholder version replaced by the live tag from the release data",
+  "1,551 of 1,901 apps carry a downloadCount summed from their repo's release assets"
+ ],
+ "repos": 1620,
+ "schema": 3,
+ "tiers": {
+  "0 catalog": {
+   "files": 256,
+   "largest_bytes": 3941,
+   "largest_path": "catalog/93.bin",
+   "total_bytes": 383188
+  },
+  "1 versions": {
+   "files": 256,
+   "largest_bytes": 492,
+   "largest_path": "versions/9f.bin",
+   "total_bytes": 42459
+  },
+  "2 detail": {
+   "files": 1875,
+   "largest_bytes": 3561,
+   "largest_path": "detail/e1/eb.json",
+   "total_bytes": 1574222
+  },
+  "3 releases": {
+   "files": 1593,
+   "largest_bytes": 218704,
+   "largest_path": "releases/f9/81.json",
+   "total_bytes": 6644150
+  },
+  "apps.json (resolved)": {
+   "files": 1,
+   "largest_bytes": 2517463,
+   "largest_path": "apps.json",
+   "total_bytes": 2517463
+  },
+  "stars": {
+   "files": 1,
+   "largest_bytes": 0,
+   "largest_path": "",
+   "total_bytes": 44939
+  }
+ },
+ "warnings": []
+}
