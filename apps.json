@@ -33554,9 +33554,10 @@
     "author": "kbamponsem",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/kbamponsem/little-log/main/app/screenshot-baby.png",
       "https://raw.githubusercontent.com/kbamponsem/little-log/main/app/screenshot-today.png",
+      "https://raw.githubusercontent.com/kbamponsem/little-log/main/app/screenshot-history.png",
       "https://raw.githubusercontent.com/kbamponsem/little-log/main/app/screenshot-trends.png",
+      "https://raw.githubusercontent.com/kbamponsem/little-log/main/app/screenshot-baby.png",
       "https://raw.githubusercontent.com/kbamponsem/little-log/main/app/screenshot-feeding.png"
     ],
     "releaseKeyword": "apk"
