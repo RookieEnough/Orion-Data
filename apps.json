@@ -36764,13 +36764,11 @@
     "author": "Armin-ph",
     "officialSite": "",
     "screenshots": [
-      "https://hostmyimg.com/i/d805ab4731.png",
-      "https://hostmyimg.com/i/e518d1648a.png",
-      "https://hostmyimg.com/i/db85fb238a.png",
-      "https://hostmyimg.com/i/de21778620.png",
-      "https://hostmyimg.com/i/044593cd66.png",
-      "https://hostmyimg.com/i/531e7f46d7.png",
-      "https://hostmyimg.com/i/23381231b0.png"
+      "https://myimgs.org/storage/images/97742/1000017049.jpg",
+      "https://myimgs.org/storage/images/97743/1000017048.jpg",
+      "https://myimgs.org/storage/images/97746/1000017047.jpg",
+      "https://myimgs.org/storage/images/97747/1000017046.jpg",
+      "https://myimgs.org/storage/images/97748/1000017045.jpg"
     ],
     "releaseKeyword": "apk"
   },
@@ -39768,10 +39766,10 @@
     "author": "Armin-ph",
     "officialSite": "",
     "screenshots": [
-      "https://i.imageupload.app/7cbdeb82c8acc591dfab.png",
-      "https://i.imageupload.app/084441f7d5392644e581.png",
-      "https://i.imageupload.app/2caa48d7d0f4c04f2b4c.png",
-      "https://i.imageupload.app/1bc0ab54bd4007201168.png"
+      "https://myimgs.org/storage/images/97786/1000017063.png",
+      "https://myimgs.org/storage/images/97787/1000017062.png",
+      "https://myimgs.org/storage/images/97788/1000017061.png",
+      "https://myimgs.org/storage/images/97789/1000017064.png"
     ],
     "releaseKeyword": "apk"
   },
@@ -47055,14 +47053,12 @@
     "author": "ZHINFINITY",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/ZHINFINITY/Mpv-infinity/main/fastlane/metadata/android/en-US/images/phoneScreenshots/about.jpg",
-      "https://raw.githubusercontent.com/ZHINFINITY/Mpv-infinity/main/fastlane/metadata/android/en-US/images/phoneScreenshots/chapters.png",
-      "https://raw.githubusercontent.com/ZHINFINITY/Mpv-infinity/main/fastlane/metadata/android/en-US/images/phoneScreenshots/folderscreen.jpg",
-      "https://raw.githubusercontent.com/ZHINFINITY/Mpv-infinity/main/fastlane/metadata/android/en-US/images/phoneScreenshots/folderscreen.png",
-      "https://raw.githubusercontent.com/ZHINFINITY/Mpv-infinity/main/fastlane/metadata/android/en-US/images/phoneScreenshots/framenavigation.png",
-      "https://raw.githubusercontent.com/ZHINFINITY/Mpv-infinity/main/fastlane/metadata/android/en-US/images/phoneScreenshots/pip.png",
-      "https://raw.githubusercontent.com/ZHINFINITY/Mpv-infinity/main/fastlane/metadata/android/en-US/images/phoneScreenshots/player.png",
-      "https://raw.githubusercontent.com/ZHINFINITY/Mpv-infinity/main/fastlane/metadata/android/en-US/images/phoneScreenshots/playlistwindow-grid.png"
+      "https://raw.githubusercontent.com/ZHINFINITY/Mpv-infinity/main/docs/showcase/player-liquid-glass.jpg",
+      "https://raw.githubusercontent.com/ZHINFINITY/Mpv-infinity/main/docs/showcase/folder-list.jpg",
+      "https://raw.githubusercontent.com/ZHINFINITY/Mpv-infinity/main/docs/showcase/about-v2.2.0.jpg",
+      "https://raw.githubusercontent.com/ZHINFINITY/Mpv-infinity/main/docs/showcase/picture-in-picture.jpg",
+      "https://raw.githubusercontent.com/ZHINFINITY/Mpv-infinity/main/docs/showcase/chapters-sheet.jpg",
+      "https://raw.githubusercontent.com/ZHINFINITY/Mpv-infinity/main/docs/showcase/decoder-sheet.jpg"
     ],
     "releaseKeyword": "apk"
   },
@@ -50016,9 +50012,11 @@
     "author": "addy015",
     "officialSite": "",
     "screenshots": [
-      "https://i.postimg.cc/BnXHYKdm/Screenshot-2026-1204-221706.png",
-      "https://i.postimg.cc/K8RBqMdQ/Screenshot-2026-1204-221831.png",
-      "https://i.postimg.cc/RVPwLRbH/Screenshot-2026-1204-221902.png"
+      "https://raw.githubusercontent.com/addy015/recumend/master/public/screenshots/home.jpg",
+      "https://raw.githubusercontent.com/addy015/recumend/master/public/screenshots/leaderboard.jpg",
+      "https://raw.githubusercontent.com/addy015/recumend/master/public/screenshots/myrecs.jpg",
+      "https://raw.githubusercontent.com/addy015/recumend/master/public/screenshots/shared.jpg",
+      "https://raw.githubusercontent.com/addy015/recumend/master/public/screenshots/friends.jpg"
     ],
     "releaseKeyword": "apk"
   },
