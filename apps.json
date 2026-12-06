@@ -50204,10 +50204,12 @@
     "author": "EnderDragonEP",
     "officialSite": "",
     "screenshots": [
+      "https://raw.githubusercontent.com/EnderDragonEP/Drawer/main/.asset/banner-vertical.png",
       "https://raw.githubusercontent.com/EnderDragonEP/Drawer/main/.asset/screenshot-lens.png",
       "https://raw.githubusercontent.com/EnderDragonEP/Drawer/main/.asset/screenshot-folder.png",
       "https://raw.githubusercontent.com/EnderDragonEP/Drawer/main/.asset/screenshot-index.png",
       "https://raw.githubusercontent.com/EnderDragonEP/Drawer/main/.asset/screenshot-popup.png",
+      "https://raw.githubusercontent.com/EnderDragonEP/Drawer/main/.asset/screenshot-search.png",
       "https://raw.githubusercontent.com/EnderDragonEP/Drawer/main/.asset/screenshot-menu.png",
       "https://raw.githubusercontent.com/EnderDragonEP/Drawer/main/.asset/screenshot-settings-full.png",
       "https://raw.githubusercontent.com/EnderDragonEP/Drawer/main/.asset/screenshot-appearance-full.png"
@@ -50516,7 +50518,7 @@
     "id": "tubehaus",
     "name": "TubeHaus",
     "description": "A private YouTube client: self-hosted web version (one docker compose) and native apps for Android, Windows, macOS, Linux and iPad/iPhone. No Google account, no tracking. Not affiliated with YouTube or Google.",
-    "icon": "https://github.com/biolend83.png",
+    "icon": "https://raw.githubusercontent.com/biolend83/tubehaus/refs/heads/main/docs/icon.svg",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
