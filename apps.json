@@ -50839,5 +50839,32 @@
       "https://raw.githubusercontent.com/MoHamed-B-M/exphone/main/docs/screenshots/call.png"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "zfanfics",
+    "name": "Zfanfics",
+    "description": "A quiet, dedicated novel-writing studio for authors.",
+    "icon": "https://raw.githubusercontent.com/shin7xjp/zfanfics/refs/heads/main/public/icon.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/shin7xjp/zfanfics",
+    "githubRepo": "shin7xjp/zfanfics",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.shinjp.zfanfics",
+    "category": "Productivity",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "shin7xjp",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/shin7xjp/zfanfics/main/public/1.jpg",
+      "https://raw.githubusercontent.com/shin7xjp/zfanfics/main/public/2.jpg",
+      "https://raw.githubusercontent.com/shin7xjp/zfanfics/main/public/3.jpg",
+      "https://raw.githubusercontent.com/shin7xjp/zfanfics/main/public/4.jpg",
+      "https://raw.githubusercontent.com/shin7xjp/zfanfics/main/public/5.jpg"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
