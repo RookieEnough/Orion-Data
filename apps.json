@@ -27898,7 +27898,7 @@
   {
     "id": "pulsemusic",
     "name": "Pulse Music",
-    "description": "An open-source YouTube Music streaming app for Android and Desktop featuring real-time synchronized Apple Music and Spotify styled lyrics, continuous playback with zero freezing, and local playback.",
+    "description": "An open-source YouTube Music & Spotify streaming app for Android and Desktop featuring 100% Pure White Light and True AMOLED Dark Chocolate Truffle themes, real-time word-synced lyrics with backdrop blur, Studio 10-band EQ & Spatial Audio, BoardUI Home & Settings, Listen Together rooms, and continuous freeze-free playback.",
     "icon": "https://raw.githubusercontent.com/muthumanikandanb2005-ux/PulseMusic/main/fastlane/metadata/android/en-US/images/pulse_icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
@@ -27914,7 +27914,6 @@
     "author": "muthumanikandanb2005-ux",
     "officialSite": "https://github.com/muthumanikandanb2005-ux/PulseMusic",
     "screenshots": [
-      "https://raw.githubusercontent.com/muthumanikandanb2005-ux/PulseMusic/main/fastlane/metadata/android/en-US/images/phoneScreenshots/theme_pearl_lavender.png",
       "https://raw.githubusercontent.com/muthumanikandanb2005-ux/PulseMusic/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
       "https://raw.githubusercontent.com/muthumanikandanb2005-ux/PulseMusic/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
       "https://raw.githubusercontent.com/muthumanikandanb2005-ux/PulseMusic/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png",
@@ -37703,7 +37702,7 @@
   },
   {
     "id": "mpvmx",
-    "name": "Mpvmx",
+    "name": "MpvMx",
     "description": "mpvmx — MISHAD EDITION\n\nA Powerful Media Player for Video and Audio\n\nmpvmx is a feature-rich Android media player designed to deliver a smooth, flexible, and enjoyable media playback experience. Built on the open-source mpvRx project, MISHAD EDITION brings a personalized identity with a focus on usability, performance, and useful playback features.\n\nKey Features\n\n- Video Playback: Enjoy high-quality video playback with flexible playback controls.\n- Audio Player: Play your favorite music and audio files with a dedicated audio playback experience.\n- Audio Sleep Timer: Set a sleep timer directly in the audio player and let playback stop automatically after your chosen duration. Perfect for listening to music, podcasts, or other audio while falling asleep.\n- Subtitle Support: Enjoy videos with subtitle support.\n- Playback Controls: Manage your media playback with convenient controls.\n- Personalized Experience: A customized MISHAD EDITION with its own identity and branding.\n\nMISHAD EDITION\n\nmpvmx is independently customized and maintained as MISHAD EDITION, based on the open-source mpvRx project.\n\nDeveloper & Customization: MISHAD\nPackage ID: \"com.mishad.mpvmx\"\nLicense: AGPL-3.0-or-later\n\nGitHub: https://github.com/mmishad6-design/Mpvmx\n\nThis app is designed by MISHAD.",
     "icon": "https://raw.githubusercontent.com/mmishad6-design/Mpvmx/main/website/public/images/icon.svg",
     "version": "Latest",
@@ -47687,7 +47686,7 @@
     "id": "tv-tools",
     "name": "TV Tools",
     "description": "Control your Android TV, manage apps, and transfer files over Wi-Fi.",
-    "icon": "https://raw.githubusercontent.com/Avithegod2010/TV-Tools/main/fastlane/metadata/android/en-US/images/icon.png",
+    "icon": "https://raw.githubusercontent.com/Avithegod2010/TV-Tools/v2.2.5/docs/branding/tv-tools-icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
@@ -47773,7 +47772,7 @@
   {
     "id": "melodify-android",
     "name": "Melodify Android",
-    "description": "Melodify is a clean, minimal, and completely ad-free music streaming app for Android.",
+    "description": "Melodify is a clean, minimal, and completely ad-free music streaming app for Android, powered by unofficial JioSaavn API. Enjoy high-quality music without any interruptions!",
     "icon": "https://raw.githubusercontent.com/UranophileLab/Melodify-Android/master/fastlane/metadata/android/en-US/images/icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
@@ -49502,9 +49501,9 @@
     "author": "hdemirbass",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/hdemirbass/hdemirbassmusic/main/Screenshot_20261203_083213_hdemirbassmusic.jpg",
-      "https://raw.githubusercontent.com/hdemirbass/hdemirbassmusic/main/Screenshot_20261203_083251_hdemirbassmusic.jpg",
-      "https://raw.githubusercontent.com/hdemirbass/hdemirbassmusic/main/Screenshot_20261203_164559_hdemirbassmusic.jpg"
+      "https://raw.githubusercontent.com/hdemirbass/hdemirbassmusic/master/Screenshot/hdemirbassmusic1.jpg",
+      "https://raw.githubusercontent.com/hdemirbass/hdemirbassmusic/master/Screenshot/hdemirbassmusic3.jpg",
+      "https://raw.githubusercontent.com/hdemirbass/hdemirbassmusic/master/Screenshot/hdemirbassmusic7.jpg"
     ],
     "releaseKeyword": "apk"
   },
@@ -49561,7 +49560,7 @@
   {
     "id": "lobby",
     "name": "LoBBY",
-    "description": "Local-first encrypted Wi-Fi file sharing built with Compose Multiplatform",
+    "description": "🌐 Different devices. Different ecosystems. One seamless way to share.\n\n📲 Free, offline file sharing between iPhone, Android and PC.\n\n📁 Share photos, videos, documents and more seamlessly across iOS, Android and PC. No internet connection, no cloud uploads, no cables. Just fast, simple file sharing between your devices.\n\n🔄 With nearby device discovery and WebDAV support, LoBBY makes moving files between different ecosystems feel effortless. 🔒 Built with privacy at its core, it's completely free and open source, with no ads, trackers or telemetry. Your devices, your files, your freedom. 🚀",
     "icon": "https://raw.githubusercontent.com/Code-xed/LoBBY/main/assets/lobby-icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
@@ -49577,7 +49576,6 @@
     "author": "Code-xed",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/Code-xed/LoBBY/main/assets/lobby-screenshot.jpg",
       "https://raw.githubusercontent.com/Code-xed/LoBBY/main/assets/lobby-screenshot-1.jpg",
       "https://raw.githubusercontent.com/Code-xed/LoBBY/main/assets/lobby-screenshot-2.jpg",
       "https://raw.githubusercontent.com/Code-xed/LoBBY/main/assets/lobby-screenshot-3.jpg",
@@ -51075,7 +51073,7 @@
   {
     "id": "chatsweep",
     "name": "ChatSweep",
-    "description": "See where WhatsApp's storage goes, then clear it one file at a time. A two-pile deck with 90-day keeps, a quarantine you can undo, and one-tap cache clearing. Works offline, no analytics, one permission.",
+    "description": "See where WhatsApp storage goes, then clear it one file at a time. A two-pile deck with 90-day keeps, a Done summary, a quarantine that can be undone for three days, and duplicate detection. Settings can build a feedback draft. Works offline, no analytics, one user-facing permission.",
     "icon": "https://raw.githubusercontent.com/hammer1900/chatsweep/main/fastlane/metadata/android/en-US/images/icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
@@ -51166,7 +51164,7 @@
     "githubRepo": "mi-app-hub/mi-weather",
     "gitlabRepo": "",
     "gitlabDomain": "",
-    "packageName": "com.jlees.mibrowser",
+    "packageName": "com.jlees.miweather",
     "category": "Utility",
     "platform": "Android",
     "size": "Varies",
