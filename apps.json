@@ -40972,33 +40972,6 @@
     "releaseKeyword": "apk"
   },
   {
-    "id": "hydrv",
-    "name": "HYDRV",
-    "description": "Android release browsing, kept clean.",
-    "icon": "https://github.com/Team-HYDRV.png",
-    "version": "Latest",
-    "latestVersion": "Latest",
-    "downloadUrl": "#",
-    "repoUrl": "https://github.com/Team-HYDRV/HYDRV",
-    "githubRepo": "Team-HYDRV/HYDRV",
-    "gitlabRepo": "",
-    "gitlabDomain": "",
-    "packageName": "app.hydra.manager",
-    "category": "Utility",
-    "platform": "Android",
-    "size": "Varies",
-    "author": "Team-HYDRV",
-    "officialSite": "",
-    "screenshots": [
-      "https://raw.githubusercontent.com/Team-HYDRV/HYDRV/main/assets/screenshots/permissions.png",
-      "https://raw.githubusercontent.com/Team-HYDRV/HYDRV/main/assets/screenshots/home.png",
-      "https://raw.githubusercontent.com/Team-HYDRV/HYDRV/main/assets/screenshots/general.png",
-      "https://raw.githubusercontent.com/Team-HYDRV/HYDRV/main/assets/screenshots/about.png",
-      "https://raw.githubusercontent.com/Team-HYDRV/HYDRV/main/assets/ic_rounded_repo_v2.png"
-    ],
-    "releaseKeyword": "apk"
-  },
-  {
     "id": "asciiyart",
     "name": "AsciiYart ",
     "description": "A lightweight, standalone Windows desktop application to transform photos into stylized ASCII art with custom palettes and high-resolution exports.",
