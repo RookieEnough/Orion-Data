@@ -57,7 +57,30 @@ CATALOG_COLUMNS = (
 # Tier 2: only needed when the user opens an app.
 DETAIL_FIELDS = ("description", "screenshots", "officialSite", "patches", "telegram")
 
-PLATFORMS = ("Android", "Windows", "Linux", "iOS", "Web")
+# Tier 0 stores the platform as an *index* into this tuple, so the list is
+# append-only: index 0..4 keep their meaning forever, and a client that only knows
+# the first five still reads those rows correctly. "PC" and "TV" are the values
+# `apps.json` actually uses for desktop and Android-TV entries (235 and 34 apps at
+# the time of writing). Without them those rows encoded as 255 and decoded as
+# "Unknown", which is indistinguishable from a genuinely broken row.
+PLATFORMS = ("Android", "Windows", "Linux", "iOS", "Web", "PC", "TV")
+UNKNOWN_PLATFORM = 255
+_PLATFORM_INDEX = {name.lower(): index for index, name in enumerate(PLATFORMS)}
+
+
+def platform_index(value: Any) -> int:
+    """
+    The tier-0 platform byte for [value].
+
+    Matched case-insensitively because the catalogue has drifted (`"pc"` on one entry),
+    and 255 is reserved for "not a platform we know" so that a future value never
+    silently lands on a neighbour's index.
+    """
+    text = str(value or "").strip()
+    if not text:
+        return _PLATFORM_INDEX["android"]
+    return _PLATFORM_INDEX.get(text.lower(), UNKNOWN_PLATFORM)
+
 
 # The shipped 2.x client parses the mirror by hand and reads only these keys.
 # `html_url`, `content_type`, `link_type` and `channel` are never touched.
@@ -330,9 +353,7 @@ def encode_catalog(apps: Sequence[Dict[str, Any]], part_bytes: int = 1) -> Dict[
                     write_uvarint(record, icon_idx)
                     write_str(record, icon_rest)
                 elif name == "platform":
-                    platform = str(app.get("platform") or "Android")
-                    write_uvarint(record, PLATFORMS.index(platform)
-                                  if platform in PLATFORMS else 255)
+                    write_uvarint(record, platform_index(app.get("platform")))
                 elif name == "repo":
                     # The derived owner/repo key, not an app field.
                     write_uvarint(record, cols["repo"].intern(repo_key_of(app)))
@@ -381,7 +402,8 @@ def decode_catalog(blob: bytes) -> List[Dict[str, Any]]:
                 host = hosts[idx]
                 app["icon"] = (host + remainder) if host else remainder
             elif name == "platform":
-                app["platform"] = PLATFORMS[idx] if idx < len(PLATFORMS) else "Unknown"
+                app["platform"] = (PLATFORMS[idx] if idx < len(PLATFORMS)
+                                   else "Unknown")
             else:
                 app[name] = cols[name][idx]
         apps.append(app)
@@ -777,9 +799,20 @@ def human_size(total: float) -> str:
     return ""
 
 
+# Repos publish signature and checksum files next to the APK (`app.apk.idsig`,
+# `app.apk.sha256`, `app.apk.sig`). They carry the word "apk" in their name but are not
+# installable, so they must never count as a variant: Obtainium publishes 4 real APKs
+# next to 12 of these, and a 276 KB `.idsig` would otherwise win the arch ranking and
+# become the size published for the whole app.
+_ASSET_SIDECAR_SUFFIXES = (".idsig", ".sha256", ".sha512", ".sha1", ".md5",
+                           ".sig", ".asc", ".txt")
+
+
 def _is_apk(asset: Dict[str, Any]) -> bool:
     name = asset["name"].lower()
     url = asset["url"].lower()
+    if name.endswith(_ASSET_SIDECAR_SUFFIXES):
+        return False
     return name.endswith(".apk") or ".apk" in url or "apk" in name
 
 
@@ -800,13 +833,17 @@ def assets_for(app: Dict[str, Any], release: Dict[str, Any]) -> List[Dict[str, A
     one release, so summing all of them reports 13 GB for a 90 MB app. The
     client narrows the list with `releaseKeyword`; the build has to do the same
     or the size it publishes is fiction.
+
+    A keyword that matches nothing yields nothing on purpose: the release then holds
+    no file this app can install, and reporting the size of whatever large APK happens
+    to be in it (443 MB of a TV plugin for a phone remote) is worse than reporting no
+    size. `dead_keywords` is what surfaces that state.
     """
     assets = _assets_of(release)
     keyword = str(app.get("releaseKeyword") or "").strip().lower()
     if not keyword:
         return assets
-    narrowed = [a for a in assets if keyword in a["name"].lower() or keyword in a["url"].lower()]
-    return narrowed or assets
+    return [a for a in assets if keyword in a["name"].lower() or keyword in a["url"].lower()]
 
 
 # The client ranks a release's APKs by architecture and displays the FIRST one
@@ -814,9 +851,22 @@ def assets_for(app: Dict[str, Any], release: Dict[str, Any]) -> List[Dict[str, A
 # tier 0 and tier 3 disagree about an app's size: a monorepo release holds the universal
 # APK plus per-ABI splits, so summing them published 269.7 MB for a 132.0 MB app and the
 # detail sheet visibly corrected itself a second after opening.
-_ARCH_ORDER = {"Universal": 1, "ARM64": 2, "ARMv8a": 2, "ARMv7": 3, "ARMv7a": 3, "TV": 4}
+#
+# 64-bit x86 has to be ranked explicitly. It is still an APK word ("app-x86_64.apk"),
+# so before it was a label of its own it fell through to "Universal" and every x86
+# build outranked the arm64 split -- the card then reported the desktop-emulator
+# build's size and version for a phone app. x86 splits rank last because no phone
+# ships them: when a release offers both, the ARM build is the one to report.
+#
+# The client ranks with its own ARCH_ORDER (Orion-Store: data/CatalogProcessor.kt,
+# client/OrionDataPlane.kt). Keep the two orders in step or tier 0 publishes one
+# asset's size while the detail sheet shows another's.
+_ARCH_ORDER = {"Universal": 1, "ARM64": 2, "ARMv8a": 2, "ARMv7": 3, "ARMv7a": 3,
+               "TV": 4, "X86_64": 5, "X86": 6}
 _TV_WORD = re.compile(r"(?:^|[^a-z])(?:android[-_ ]?tv|atv|tv)(?:$|[^a-z])")
 _ARM_WORD = re.compile(r"(?:^|[^a-z])arm(?:$|[^a-z0-9])")
+_X86_64_WORD = re.compile(r"(?:^|[^a-z0-9])(?:x86[-_]?64|x64|amd64)(?:$|[^a-z0-9])")
+_X86_WORD = re.compile(r"(?:^|[^a-z0-9])(?:x86|i[3-6]86)(?:$|[^a-z0-9])")
 
 
 def determine_arch(name: str) -> str:
@@ -828,6 +878,12 @@ def determine_arch(name: str) -> str:
         return "ARMv8a"
     if any(tok in lowered for tok in ("armeabi", "armv7", "arm-v7", "arm_v7", "arm7", "v7a")) or _ARM_WORD.search(lowered):
         return "ARMv7a"
+    # "x86_64" has to be tested before the narrower "x86" pattern, which would
+    # otherwise match as well and report a 64-bit build as 32-bit.
+    if _X86_64_WORD.search(lowered):
+        return "X86_64"
+    if _X86_WORD.search(lowered):
+        return "X86"
     return "Universal"
 
 
@@ -838,6 +894,32 @@ def best_apk(assets: Sequence[Dict[str, Any]]) -> Optional[Dict[str, Any]]:
         return None
     # sorted() is stable, so assets of equal rank keep the order the repo published them in.
     return sorted(apks, key=lambda a: _ARCH_ORDER.get(determine_arch(a["name"]), 4))[0]
+
+
+def latest_release_for(app: Dict[str, Any],
+                       releases: Sequence[Dict[str, Any]]) -> Optional[Dict[str, Any]]:
+    """
+    The newest release this app can actually download from.
+
+    Repos tag per platform (`android/github/4.03.0/198`, `ios/alpha/3.03.0/171`,
+    `windows-v1.7.1`, `android-v1.2.0`). The client drops every release whose assets
+    the keyword does not match, so taking the newest release overall published a
+    version the app cannot install -- visibly wrong for an Android card in a repo whose
+    newest tag is a Windows build. The stable-first pool is respected too, so a beta
+    that happens to carry the keyword still cannot become the default of a repo that
+    ships stable builds.
+    """
+    ordered = sorted(_default_pool(releases), key=_release_sort, reverse=True)
+    if not ordered:
+        return None
+    keyword = str(app.get("releaseKeyword") or "").strip().lower()
+    if not keyword:
+        return ordered[0]
+    for release in ordered:
+        if any(keyword in asset["name"].lower() or keyword in asset["url"].lower()
+               for asset in _assets_of(release)):
+            return release
+    return ordered[0]
 
 
 def resolve_app(app: Dict[str, Any],
@@ -853,7 +935,8 @@ def resolve_app(app: Dict[str, Any],
     if not releases:
         return app
     row = dict(app)
-    newest = max(_default_pool(releases), key=_release_sort)
+    newest = (latest_release_for(app, releases)
+              or max(_default_pool(releases), key=_release_sort))
     assets = assets_for(app, newest)
     picked = best_apk(assets)
 
@@ -862,7 +945,7 @@ def resolve_app(app: Dict[str, Any],
         if size:
             row["size"] = size
 
-    version = latest_version(releases).strip()
+    version = str(newest.get("tag_name") or "").strip()
     if not version or version.lower() in ("latest", "all", "nightly", "snapshot"):
         # A repo that ships every build under a rolling tag names the real version only in
         # the file. The client reads it from the first ranked asset, so check that one first.
@@ -891,6 +974,42 @@ def resolve_app(app: Dict[str, Any],
     if total_downloads > 0:
         row["downloadCount"] = total_downloads
     return row
+
+
+def dead_keywords(apps: Sequence[Dict[str, Any]],
+                  releases_by_repo: Dict[str, List[Dict[str, Any]]]) -> List[Tuple[str, str]]:
+    """
+    Apps whose `releaseKeyword` matches no asset in any of their releases.
+
+    A keyword that pins a version (`nextplayer-v0.14.1`) stops matching the day
+    upstream tags its next release, and the client then answers "no downloadable
+    release link found" for an app whose releases are perfectly healthy -- a 404 that
+    looks like a dead upstream. There is no way to notice that from a diff, so the
+    build reports it every run and CI surfaces it before a user hits Download.
+
+    Every release is scanned, not just the newest one: repos that tag per platform
+    (`android/github/3.0.8/284`, `ios/alpha/3.0.4/242`) publish the APK under an older
+    tag than their newest, and the client keeps a release as long as *any* of them
+    matches. Flagging those would train everyone to ignore the warning.
+
+    Returns `(app id, keyword)` pairs, sorted, so the report is deterministic.
+    """
+    dead: List[Tuple[str, str]] = []
+    for app in apps:
+        keyword = str(app.get("releaseKeyword") or "").strip().lower()
+        if not keyword:
+            continue
+        releases = releases_by_repo.get(repo_key_of(app)) or []
+        if not releases:
+            continue
+        matched = any(
+            keyword in asset["name"].lower() or keyword in asset["url"].lower()
+            for release in releases
+            for asset in _assets_of(release)
+        )
+        if not matched:
+            dead.append((app_key_of(app), keyword))
+    return sorted(dead)
 
 
 # --------------------------------------------------------------------------
@@ -1029,6 +1148,14 @@ def build(apps: Sequence[Dict[str, Any]],
         report.notes.append(
             f"{counted:,} of {len(apps):,} apps carry a downloadCount summed "
             f"from their repo's release assets")
+
+    dead = dead_keywords(apps, releases_by_repo)
+    if dead:
+        shown = ", ".join(f"{app_id}='{keyword}'" for app_id, keyword in dead[:15])
+        report.warnings.append(
+            f"{len(dead):,} app(s) have a releaseKeyword that matches no asset in any of "
+            f"their releases, so the client cannot build a download link for them: "
+            f"{shown}{', ...' if len(dead) > 15 else ''}")
 
     # Published for the client: apps.json with `version` and `size` already
     # resolved from the release data, so a card is complete with no mirror fetch.

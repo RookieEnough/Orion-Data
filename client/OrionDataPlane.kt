@@ -29,8 +29,16 @@ object OrionDataPlane {
         "downloadUrl", "releaseKeyword",
     )
 
-    /** Index of the platform byte, and 255 means "unknown". */
-    val PLATFORMS = listOf("Android", "Windows", "Linux", "iOS", "Web")
+    /**
+     * Index of the platform byte, and 255 means "unknown".
+     *
+     * Append-only and mirrored exactly in `scripts/orion_data.py::PLATFORMS`, because
+     * the byte is an index: "PC" (desktop) and "TV" (Android TV) are what the catalogue
+     * actually uses, and without them those rows decoded as "Unknown" for every app on
+     * a PC/TV shelf. A client that only knows the first five still reads Android..Web
+     * correctly; it just shows "Unknown" for the two appended values.
+     */
+    val PLATFORMS = listOf("Android", "Windows", "Linux", "iOS", "Web", "PC", "TV")
 
     /** One row of tier 0 — everything needed to draw a card and start an install. */
     data class CatalogApp(

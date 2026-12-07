@@ -196,7 +196,7 @@
     "downloadUrl": "#",
     "repoUrl": "https://github.com/zhanghai/MaterialFiles",
     "githubRepo": "zhanghai/MaterialFiles",
-    "releaseKeyword": "universal.apk",
+    "releaseKeyword": "apk",
     "packageName": "me.zhanghai.android.files",
     "category": "Utility",
     "platform": "Android",
@@ -294,8 +294,8 @@
     "downloadUrl": "#",
     "repoUrl": "https://github.com/ImranR98/Obtainium",
     "githubRepo": "ImranR98/Obtainium",
-    "releaseKeyword": "fdroid-release",
-    "packageName": "dev.imranr.obtainium",
+    "releaseKeyword": "fdroid",
+    "packageName": "dev.imranr.obtainium.fdroid",
     "category": "Utility",
     "platform": "Android",
     "size": "Varies",
@@ -3331,7 +3331,7 @@
       "https://github.com/AKS-Labs/CircleToSearch/raw/main/fastlane/metadata/android/en-US/images/phoneScreenshots/7.png",
       "https://github.com/AKS-Labs/CircleToSearch/raw/main/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png"
     ],
-    "releaseKeyword": "app-release"
+    "releaseKeyword": "apk"
   },
   {
     "id": "unipatcher",
@@ -3408,7 +3408,7 @@
       "https://cdn.mobygames.com/screenshots/12165230-flappy-bird-android-instructions.png",
       "https://compote.slate.com/images/accbb97d-d467-4859-80dc-9a425265c1c6.jpg"
     ],
-    "releaseKeyword": "FlappyBird"
+    "releaseKeyword": "apk"
   },
   {
     "id": "chainner",
@@ -3508,7 +3508,7 @@
       "https://raw.githubusercontent.com/anilbeesetti/nextplayer/refs/heads/main/fastlane/metadata/android/en-US/images/phoneScreenshots/6.png",
       "https://raw.githubusercontent.com/anilbeesetti/nextplayer/refs/heads/main/fastlane/metadata/android/en-US/images/phoneScreenshots/7.png"
     ],
-    "releaseKeyword": "nextplayer-v0.14.1"
+    "releaseKeyword": "apk"
   },
   {
     "id": "organic-maps",
@@ -3631,7 +3631,7 @@
       "https://raw.githubusercontent.com/namidaco/namida-assets/main/screenshots/readme/settings/settings_theme.webp",
       "https://raw.githubusercontent.com/namidaco/namida-assets/main/screenshots/readme/settings/settings_youtube.webp"
     ],
-    "releaseKeyword": "namida-v8.6.7"
+    "releaseKeyword": "apk"
   },
   {
     "id": "siyuan",
@@ -6236,7 +6236,7 @@
       "https://raw.githubusercontent.com/HemantKArya/BloomeeTunes/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/04.jpg",
       "https://raw.githubusercontent.com/HemantKArya/BloomeeTunes/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/05.jpg"
     ],
-    "releaseKeyword": "universal"
+    "releaseKeyword": "apk"
   },
   {
     "id": "kreate",
@@ -6729,7 +6729,7 @@
       "https://image2url.com/r2/default/files/1769451869923-884c052d-8a0a-43c6-be72-788af1f634f3.jpg",
       "https://image2url.com/r2/default/files/1769451897143-90950a6f-54fa-4b05-9405-fc9741b87e3a.jpg"
     ],
-    "releaseKeyword": "app"
+    "releaseKeyword": "apk"
   },
   {
     "id": "sdk-monitor",
@@ -6830,7 +6830,7 @@
       "https://raw.githubusercontent.com/Econ01/HydroTracker/refs/heads/master/screenshots/dark.png",
       "https://raw.githubusercontent.com/Econ01/HydroTracker/refs/heads/master/screenshots/add-water.png"
     ],
-    "releaseKeyword": "app"
+    "releaseKeyword": "apk"
   },
   {
     "id": "newpipe",
@@ -7530,7 +7530,7 @@
       "https://raw.githubusercontent.com/cuadratico/NothingK/refs/heads/master/fastlane/metadata/android/en-US/images/phoneScreenshots/image_5.png",
       "https://raw.githubusercontent.com/cuadratico/NothingK/refs/heads/master/fastlane/metadata/android/en-US/images/phoneScreenshots/image_6.png"
     ],
-    "releaseKeyword": "NothingK"
+    "releaseKeyword": "apk"
   },
   {
     "id": "anyapk",
@@ -12935,7 +12935,7 @@
       "https://raw.githubusercontent.com/niedev/RTranslator/refs/heads/v2.00/images/TextTranslation_and_WalkieTalkie.png",
       "https://raw.githubusercontent.com/niedev/RTranslator/refs/heads/v2.00/images/TextTranslation_and_WalkieTalkie.png"
     ],
-    "releaseKeyword": "RTranslator_2.1.5"
+    "releaseKeyword": "apk"
   },
   {
     "id": "readeck",
@@ -16365,8 +16365,8 @@
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
-    "repoUrl": "https://github.com/Akylas/oss-weather",
-    "githubRepo": "Akylas/oss-weather",
+    "repoUrl": "https://github.com/ossappscollective/oss-weather",
+    "githubRepo": "ossappscollective/oss-weather",
     "gitlabRepo": "",
     "gitlabDomain": "",
     "packageName": "com.akylas.weather",
@@ -18375,7 +18375,7 @@
       "https://codeberg.org/y20k/transistor/raw/branch/master/metadata/en-US/images/phoneScreenshots/05-transistor.png",
       "https://codeberg.org/y20k/transistor/raw/branch/master/metadata/en-US/images/phoneScreenshots/06-transistor.png"
     ],
-    "releaseKeyword": "transistor-app-release-4.3.6.apk"
+    "releaseKeyword": "transistor-app-release"
   },
   {
     "id": "quick-slate",
@@ -19143,7 +19143,7 @@
       "https://raw.githubusercontent.com/rajmani7584/Payload-Dumper-Android/main/fastlane/metadata/android/en-US/images/phoneScreenshots/screenshot_4.png",
       "https://raw.githubusercontent.com/rajmani7584/Payload-Dumper-Android/main/fastlane/metadata/android/en-US/images/phoneScreenshots/screenshot_5.png"
     ],
-    "releaseKeyword": "PayloadDumper-v5.0"
+    "releaseKeyword": "apk"
   },
   {
     "id": "reality",
@@ -20358,7 +20358,7 @@
       "https://play-lh.googleusercontent.com/c4gme9mZipZaznEyKFT9w6rVndQPFc4YbwUm92JjLcYjeTlToEZL4Hs24c77EK-dIA=w1052-h592-rw",
       "https://play-lh.googleusercontent.com/wih_WEjUZBxlME8K4-JJu-2soGw8DLF_tkf4XDM1Y770siZdI60vPf23wrROXC-b0SU=w1052-h592-rw"
     ],
-    "releaseKeyword": "brave nightly"
+    "releaseKeyword": "apk"
   },
   {
     "id": "utag",
@@ -22731,7 +22731,7 @@
       "https://raw.githubusercontent.com/bcrtvkcs/moonlight-zenith-android/refs/heads/master/screenshots/Screenshot_20260613-224124_MoonlightZenith.png",
       "https://raw.githubusercontent.com/bcrtvkcs/moonlight-zenith-android/refs/heads/master/screenshots/Screenshot_20260613-224131_MoonlightZenith.png"
     ],
-    "releaseKeyword": "app-nonRoot-release.apk"
+    "releaseKeyword": "nonRoot"
   },
   {
     "id": "mpvrx",
@@ -23050,7 +23050,7 @@
       "https://raw.githubusercontent.com/leekleak/traffic-light/main/fastlane%2Fmetadata%2Fandroid%2Fen-US%2Fimages%2FphoneScreenshots%2Fscreenshot03.png",
       "https://raw.githubusercontent.com/leekleak/traffic-light/main/fastlane%2Fmetadata%2Fandroid%2Fen-US%2Fimages%2FphoneScreenshots%2Fscreenshot04.png"
     ],
-    "releaseKeyword": "Version"
+    "releaseKeyword": "apk"
   },
   {
     "id": "jio-savan",
@@ -32911,8 +32911,8 @@
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
-    "repoUrl": "https://github.com/RDK456/1-download-manager",
-    "githubRepo": "RDK456/1-download-manager",
+    "repoUrl": "https://github.com/RDK456/open-download-manager",
+    "githubRepo": "RDK456/open-download-manager",
     "gitlabRepo": "",
     "gitlabDomain": "",
     "packageName": "com.downloadhub.app",
@@ -33735,8 +33735,8 @@
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
-    "repoUrl": "github.com/krambovic/lumen-kvn",
-    "githubRepo": "krambovic/lumen-kvn",
+    "repoUrl": "https://github.com/krambovic/Lumen",
+    "githubRepo": "krambovic/Lumen",
     "gitlabRepo": "",
     "gitlabDomain": "",
     "packageName": "net.kramb.lumen",
@@ -34158,7 +34158,7 @@
       "https://raw.githubusercontent.com/jolabs40/TVSlim/main/docs/captures/tv-slim-windows-television.png",
       "https://raw.githubusercontent.com/jolabs40/TVSlim/main/docs/social-preview.png"
     ],
-    "releaseKeyword": "apk"
+    "releaseKeyword": "remote"
   },
   {
     "id": "unit-converter-v2",
@@ -44579,14 +44579,14 @@
     "icon": "https://raw.githubusercontent.com/NikhilKain/relay/main/site/images/icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
-    "downloadUrl": "#",
+    "downloadUrl": "https://github.com/NikhilKain/relay/releases/latest",
     "repoUrl": "https://github.com/NikhilKain/relay",
     "githubRepo": "NikhilKain/relay",
     "gitlabRepo": "",
     "gitlabDomain": "",
-    "packageName": "Relay-1.0.9.exe",
+    "packageName": "",
     "category": "Utility",
-    "platform": "Android",
+    "platform": "PC",
     "size": "Varies",
     "author": "NikhilKain",
     "officialSite": "",
@@ -44595,7 +44595,7 @@
       "https://raw.githubusercontent.com/ehsaanullah0/ehsaan-studio/main/assets/Photo%202026-11-26%2022.09.05.png",
       "https://raw.githubusercontent.com/ehsaanullah0/ehsaan-studio/main/assets/Photo%202026-11-26%2022.09.09.png"
     ],
-    "releaseKeyword": "apk"
+    "releaseKeyword": ".exe"
   },
   {
     "id": "8mb-local",

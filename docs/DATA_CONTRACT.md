@@ -123,7 +123,7 @@ column in the same order:
 | 6 | `repo` | varint → table | `owner/repo`, lowercase, may be `""` |
 | 7 | `version` | varint → table | may be `"Latest"` / `"Varies"` |
 | 8 | `size` | varint → table | human string, may be `"Varies"` |
-| 9 | `platform` | varint | index into `["Android","Windows","Linux","iOS","Web"]`, `255` = unknown |
+| 9 | `platform` | varint | index into `["Android","Windows","Linux","iOS","Web","PC","TV"]`, `255` = unknown |
 | 10 | `downloadUrl` | varint → table | `"#"` when the release tier should be used |
 | 11 | `releaseKeyword` | varint → table | asset-name filter, may be `""` |
 
@@ -351,3 +351,8 @@ roughly 5x and the newest five versions per app remain selectable.
    catalogue.
 4. `legacy_mirror.depth` in `build-report.json` tells you whether the 2.x
    version picker is currently running on reduced history.
+5. The tier-0 `platform` byte is an index into a fixed list
+   (`Android, Windows, Linux, iOS, Web, PC, TV`). Values may only be
+   **appended** — never reordered or removed — so an old client keeps decoding
+   the indices it knows and shows `Unknown` for anything added after it
+   shipped.

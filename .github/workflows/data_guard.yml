@@ -47,17 +47,102 @@ jobs:
                "repoUrl": "https://github.com/Acme/Beta", "version": "2.0.0",
                "size": "8 MB", "platform": "Linux"},
           ]
+          # Rows are spread over hash partitions, so the round-trip is checked over the
+          # union of all parts, not per part: "a" and "b" do not share one.
+          decoded = {}
           for part in od.encode_catalog(apps).values():
-              got = od.decode_catalog(part)
-              assert len(got) == 2, got
-              for want, have in zip(apps, sorted(got, key=lambda x: x["id"])):
-                  assert want["id"] == have["id"]
-                  assert want["icon"] == have["icon"], (want["icon"], have["icon"])
-                  assert want["platform"] == have["platform"]
+              decoded.update({row["id"]: row for row in od.decode_catalog(part)})
+          assert set(decoded) == {"a", "b"}, sorted(decoded)
+          for want in apps:
+              have = decoded[want["id"]]
+              assert want["id"] == have["id"]
+              assert want["icon"] == have["icon"], (want["icon"], have["icon"])
+              assert want["platform"] == have["platform"]
 
+          versions = {}
           for part in od.encode_versions(apps).values():
-              got = od.decode_versions(part)
-              assert got["a"] == "1.2.3" and got["b"] == "2.0.0", got
+              versions.update(od.decode_versions(part))
+          assert versions["a"] == "1.2.3" and versions["b"] == "2.0.0", versions
+
+          # The platform byte is an index into an append-only list. "PC" and "TV" are
+          # real catalogue values (268 + 34 apps); before they were in PLATFORMS they
+          # encoded as 255 and every desktop / Android-TV card read "Unknown".
+          # Match case-insensitively ("pc" exists in the catalogue) and keep 255 for
+          # values the list does not know, so a future platform never lands on a
+          # neighbour's index.
+          platform_apps = [
+              {"id": "pc", "name": "Desk", "platform": "PC", "githubRepo": "a/b"},
+              {"id": "tv", "name": "Tube", "platform": "TV", "githubRepo": "a/b"},
+              {"id": "lower", "name": "Lower", "platform": "pc", "githubRepo": "a/b"},
+              {"id": "and", "name": "Droid", "platform": "Android", "githubRepo": "a/b"},
+              {"id": "none", "name": "Blank", "githubRepo": "a/b"},
+              {"id": "odd", "name": "Amiga", "platform": "AmigaOS", "githubRepo": "a/b"},
+          ]
+          platform_of = {}
+          for part in od.encode_catalog(platform_apps).values():
+              platform_of.update({a["id"]: a["platform"] for a in od.decode_catalog(part)})
+          assert platform_of["pc"] == "PC", platform_of
+          assert platform_of["tv"] == "TV", platform_of
+          assert platform_of["lower"] == "PC", platform_of
+          assert platform_of["and"] == "Android", platform_of
+          assert platform_of["none"] == "Android", platform_of
+          assert platform_of["odd"] == "Unknown", platform_of
+
+          # Architecture ranking. x86_64 / x86 used to fall through to "Universal",
+          # which ranks ahead of ARMv8a, so a desktop-emulator build won the ranking
+          # and its size/version were published for a phone app.
+          for name, want in {
+              "app-universal.apk": "Universal",
+              "app-arm64-v8a.apk": "ARMv8a",
+              "app-armeabi-v7a.apk": "ARMv7a",
+              "app-x86_64.apk": "X86_64",
+              "app-x86.apk": "X86",
+              "app-amd64.apk": "X86_64",
+              "app-release.apk": "Universal",
+          }.items():
+              assert od.determine_arch(name) == want, (name, od.determine_arch(name))
+          assert od.determine_arch("app-x86_64.apk") != od.determine_arch("app-x86.apk")
+
+          ranked = [
+              {"name": "app-arm64-v8a.apk", "size": 20, "url": "", "downloads": 0},
+              {"name": "app-x86_64.apk", "size": 24, "url": "", "downloads": 0},
+              {"name": "app-x86.apk", "size": 22, "url": "", "downloads": 0},
+          ]
+          assert od.best_apk(ranked)["name"] == "app-arm64-v8a.apk", od.best_apk(ranked)
+
+          # Signature / checksum sidecars carry "apk" in the name but are not
+          # installable; they must never win the ranking or count towards the size.
+          sidecars = [
+              {"name": "app-release.apk", "size": 1000, "url": "", "downloads": 0},
+              {"name": "app-release.apk.idsig", "size": 9, "url": "", "downloads": 0},
+              {"name": "app-release.apk.sha256", "size": 1, "url": "", "downloads": 0},
+          ]
+          assert od.best_apk(sidecars)["name"] == "app-release.apk"
+
+          # A keyword that pins a version stops matching on the next upstream tag and
+          # the client answers "no downloadable release link found" for a healthy app.
+          pinned = [{"id": "next", "githubRepo": "o/r", "releaseKeyword": "next-v0.1.0"}]
+          pinned_history = {"o/r": [{"tag_name": "v0.2.0", "published_at": "2026-01-01T00:00:00Z",
+                                     "assets": [{"name": "next-v0.2.0-arm64.apk", "size": 1,
+                                                 "browser_download_url": "", "download_count": 0}]}]}
+          assert od.dead_keywords(pinned, pinned_history) == [("next", "next-v0.1.0")]
+
+          # ... and that a keyword which does match is not reported.
+          ok = [{"id": "next", "githubRepo": "o/r", "releaseKeyword": "apk"}]
+          assert od.dead_keywords(ok, pinned_history) == []
+
+          # Per-platform tag repos keep the APK under an older tag than their newest
+          # release (android/github/... vs ios/alpha/...), and the client keeps every
+          # release that matches. Only "matches nothing at all" is a broken app.
+          tagged = {"o/r": [
+              {"tag_name": "ios/alpha/3.0.4/242", "published_at": "2026-02-01T00:00:00Z",
+               "assets": [{"name": "app.ipa", "size": 1, "browser_download_url": "", "download_count": 0}]},
+              {"tag_name": "android/github/3.0.3/284", "published_at": "2026-01-01T00:00:00Z",
+               "assets": [{"name": "app-arm64-v8a-release.apk", "size": 1,
+                           "browser_download_url": "", "download_count": 0}]},
+          ]}
+          assert od.dead_keywords([{"id": "tagged", "githubRepo": "o/r",
+                                    "releaseKeyword": "apk"}], tagged) == []
 
           # tier 3 URL factoring must be lossless, including %2B in asset names
           repo = "Acme/Alpha"
