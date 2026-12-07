@@ -47773,7 +47773,7 @@
   {
     "id": "melodify-android",
     "name": "Melodify Android",
-    "description": "Flutter Arabic/English app for technology and cybersecurity news, a catalog of open-source tools, and practical references for professionals and learners.",
+    "description": "Melodify is a clean, minimal, and completely ad-free music streaming app for Android.",
     "icon": "https://raw.githubusercontent.com/UranophileLab/Melodify-Android/master/fastlane/metadata/android/en-US/images/icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
@@ -48023,12 +48023,12 @@
     "id": "animetrix",
     "name": "Animetrix",
     "description": "Películas, series y anime en español, con Seguir viendo, Mi lista y notificaciones de estrenos.",
-    "icon": "https://raw.githubusercontent.com/jittervpn/Animetrix/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "icon": "https://raw.githubusercontent.com/jittervpn/animetrix-app/851f72902ec7e6d76279059b68110697a9b814b1/assets/icono.png",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
-    "repoUrl": "https://github.com/jittervpn/Animetrix",
-    "githubRepo": "jittervpn/Animetrix",
+    "repoUrl": "https://github.com/jittervpn/animetrix-app",
+    "githubRepo": "jittervpn/animetrix-app",
     "gitlabRepo": "",
     "gitlabDomain": "",
     "packageName": "lat.animetrix.app",
@@ -48038,10 +48038,10 @@
     "author": "jittervpn",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/jittervpn/Animetrix/c13241cccac6eda3e114f79a5427d9fee91763d8/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
-      "https://raw.githubusercontent.com/jittervpn/Animetrix/c13241cccac6eda3e114f79a5427d9fee91763d8/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
-      "https://raw.githubusercontent.com/jittervpn/Animetrix/c13241cccac6eda3e114f79a5427d9fee91763d8/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png",
-      "https://raw.githubusercontent.com/jittervpn/Animetrix/c13241cccac6eda3e114f79a5427d9fee91763d8/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png"
+      "https://raw.githubusercontent.com/jittervpn/animetrix-app/851f72902ec7e6d76279059b68110697a9b814b1/assets/capturas/1.png",
+      "https://raw.githubusercontent.com/jittervpn/animetrix-app/851f72902ec7e6d76279059b68110697a9b814b1/assets/capturas/2.png",
+      "https://raw.githubusercontent.com/jittervpn/animetrix-app/851f72902ec7e6d76279059b68110697a9b814b1/assets/capturas/3.png",
+      "https://raw.githubusercontent.com/jittervpn/animetrix-app/851f72902ec7e6d76279059b68110697a9b814b1/assets/capturas/4.png"
     ],
     "releaseKeyword": "apk"
   },
@@ -51003,7 +51003,7 @@
     "gitlabDomain": "",
     "packageName": "com.dmitriy.aquilum",
     "category": "Utility",
-    "platform": "Android",
+    "platform": "PC",
     "size": "Varies",
     "author": "Freaction",
     "officialSite": "",
