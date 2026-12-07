@@ -9,9 +9,9 @@
     "message": "Sorry about the daily updates lately. I rebuilt Orion's data backend, and now the app needs a few updates to settle on top of it. You might see some visual bugs for a bit, I'm fixing them as fast as I can. It will be stable and better very soon. Sorry for the inconvenience.",
     "show": true
   },
-  "latestStoreVersion": "3.5.5",
+  "latestStoreVersion": "3.5.6",
   "minStoreVersion": "3.0.0",
-  "storeDownloadUrl": "https://github.com/RookieEnough/Orion-Store/releases/download/3.5.5/app-release.apk",
+  "storeDownloadUrl": "https://github.com/RookieEnough/Orion-Store/releases/download/3.5.6/app-release.apk",
   "supportEmail": "orionstoredev@gmail.com",
   "easterEggUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
   "socials": {
