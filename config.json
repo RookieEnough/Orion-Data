@@ -12,6 +12,12 @@
   "latestStoreVersion": "3.5.6",
   "minStoreVersion": "2.0.0",
   "storeDownloadUrl": "https://github.com/RookieEnough/Orion-Store/releases/download/3.5.6/app-release.apk",
+  "storeBeta": {
+    "enabled": true,
+    "latestVersion": "",
+    "downloadUrl": "",
+    "notesUrl": ""
+  },
   "supportEmail": "orionstoredev@gmail.com",
   "easterEggUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
   "socials": {
