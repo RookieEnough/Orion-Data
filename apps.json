@@ -30606,7 +30606,7 @@
   {
     "id": "streamix",
     "name": "Streamix",
-    "description": "This Android app offers 3 different profiles for free movies,youtube,adult streaming \n\nTo access those profile hold the top left corner button on homescreen \nTo access the hidden adult profile click the same button 7 times\n\nMore updates are coming soon",
+    "description": "Streamix is an Android media app for movies, series, YouTube, and adult shorts. It uses a three-profile model so each kind of content has its own home feed, search history, library, watch progress, and recommendations.",
     "icon": "https://raw.githubusercontent.com/Shabd45261/Streamix.github.io/main/Final_Icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
