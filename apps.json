@@ -25505,7 +25505,7 @@
     "id": "bitchord",
     "name": "BitChord",
     "description": "BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music",
-    "icon": "https://i.ibb.co/5xJfVVpW/17883921070078272973722827783469.jpg",
+    "icon": "https://victorraulrr.info/wp-content/uploads/2026/10/bitchord-apk.png",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
@@ -47674,14 +47674,11 @@
     "author": "Avithegod2010",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/Avithegod2010/TV-Tools/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
-      "https://raw.githubusercontent.com/Avithegod2010/TV-Tools/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
-      "https://raw.githubusercontent.com/Avithegod2010/TV-Tools/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png",
-      "https://raw.githubusercontent.com/Avithegod2010/TV-Tools/main/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png",
-      "https://raw.githubusercontent.com/Avithegod2010/TV-Tools/main/fastlane/metadata/android/en-US/images/phoneScreenshots/5.png",
-      "https://raw.githubusercontent.com/Avithegod2010/TV-Tools/main/fastlane/metadata/android/en-US/images/phoneScreenshots/6.png",
-      "https://raw.githubusercontent.com/Avithegod2010/TV-Tools/main/docs/screenshots/04-info.png",
-      "https://raw.githubusercontent.com/Avithegod2010/TV-Tools/main/docs/screenshots/05-files.png"
+      "https://raw.githubusercontent.com/Avithegod2010/TV-Tools/v2.2.6/docs/screenshots/remote-dpad.jpg",
+      "https://raw.githubusercontent.com/Avithegod2010/TV-Tools/v2.2.6/docs/screenshots/home-connect.jpg",
+      "https://raw.githubusercontent.com/Avithegod2010/TV-Tools/v2.2.6/docs/screenshots/apps.jpg",
+      "https://raw.githubusercontent.com/Avithegod2010/TV-Tools/v2.2.6/docs/screenshots/files.jpg",
+      "https://raw.githubusercontent.com/Avithegod2010/TV-Tools/v2.2.6/docs/screenshots/tweaks.jpg"
     ],
     "releaseKeyword": "apk"
   },
@@ -48788,11 +48785,10 @@
     "author": "thegoatvishy-art",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/thegoatvishy-art/Vish-player/main/assets/Screenshot_20261202-150539_Vish%20Player.png",
-      "https://raw.githubusercontent.com/thegoatvishy-art/Vish-player/main/assets/Screenshot_20261202-150545_Vish%20Player.png",
-      "https://raw.githubusercontent.com/thegoatvishy-art/Vish-player/main/assets/Screenshot_20261202-150557_Vish%20Player.png",
-      "https://raw.githubusercontent.com/thegoatvishy-art/Vish-player/main/assets/Screenshot_20261202-150620_Vish%20Player.png",
-      "https://raw.githubusercontent.com/thegoatvishy-art/Vish-player/main/assets/Screenshot_20261202-150630_Vish%20Player.png"
+      "https://raw.githubusercontent.com/thegoatvishy-art/Vish-player/main/assets/Screenshot_20261208-000711_Vish%20Player.png",
+      "https://raw.githubusercontent.com/thegoatvishy-art/Vish-player/main/assets/Screenshot_20261208-000704_Vish%20Player.png",
+      "https://raw.githubusercontent.com/thegoatvishy-art/Vish-player/main/assets/Screenshot_20261208-000619_Vish%20Player.png",
+      "https://raw.githubusercontent.com/thegoatvishy-art/Vish-player/main/assets/Screenshot_20261208-004604_Vish%20Player.png"
     ],
     "releaseKeyword": "apk"
   },
@@ -51384,7 +51380,8 @@
     "officialSite": "",
     "screenshots": [
       "https://raw.githubusercontent.com/MuthamiM/GetItRight/main/screenshots/screenshot-1.png",
-      "https://raw.githubusercontent.com/MuthamiM/GetItRight/main/screenshots/screenshot-3.png"
+      "https://raw.githubusercontent.com/MuthamiM/GetItRight/main/screenshots/screenshot-3.png",
+      "https://raw.githubusercontent.com/MuthamiM/GetItRight/main/screenshots/screenshot-4.png"
     ],
     "releaseKeyword": "apk"
   },
