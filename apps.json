@@ -51788,30 +51788,5 @@
       "https://raw.githubusercontent.com/Goodwy/RPhone/main/screenshots/3.png"
     ],
     "releaseKeyword": "apk"
-  },
-  {
-    "id": "riff-muriel",
-    "name": "Riff Muriel",
-    "description": "Your desktop music player.\n\nA lightweight desktop music player for Windows, Linux and macOS. Stream from YouTube, YouTube Music and SoundCloud, download for offline listening, and keep a local library — no account, no subscription.\n\nMuriel is based on Riff by rootscripts. ",
-    "icon": "https://raw.githubusercontent.com/cloverscripts/riff-muriel/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-    "version": "Latest",
-    "latestVersion": "Latest",
-    "downloadUrl": "#",
-    "repoUrl": "https://github.com/cloverscripts/riff-muriel.git",
-    "githubRepo": "cloverscripts/riff-muriel",
-    "gitlabRepo": "",
-    "gitlabDomain": "",
-    "packageName": "io.github.cloverscripts.muriel",
-    "category": "Music",
-    "platform": "Android",
-    "size": "Varies",
-    "author": "cloverscripts",
-    "officialSite": "",
-    "screenshots": [
-      "https://raw.githubusercontent.com/aria060/orionstore_screenshots/main/Screenshot_20261206-121919.png",
-      "https://raw.githubusercontent.com/aria060/orionstore_screenshots/main/Screenshot_20261206-122038.png",
-      "https://raw.githubusercontent.com/aria060/orionstore_screenshots/main/Screenshot_20261206-122058.png"
-    ],
-    "releaseKeyword": "apk"
   }
 ]
