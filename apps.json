@@ -52119,5 +52119,57 @@
       "https://raw.githubusercontent.com/fuwanime/fuwastream/main/docs/screenshots/offline.webp"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "graphite-flow",
+    "name": "Graphite Flow",
+    "description": "A free, open-source, offline-first notes app with a refined interface, rich text formatting, folders, tags, checklists, reminders, biometric protection and encrypted backups. No ads, accounts or tracking.",
+    "icon": "https://raw.githubusercontent.com/Webforgelabs-projects/Notes/main/fastlane/metadata/android/en-US/images/icon.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/Webforgelabs-projects/Notes",
+    "githubRepo": "Webforgelabs-projects/Notes",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "app.polya.notes",
+    "category": "Productivity",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "Webforgelabs",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Webforgelabs-projects/Notes/main/fastlane/metadata/android/en-US/images/phoneScreenshots/01-first.png",
+      "https://raw.githubusercontent.com/Webforgelabs-projects/Notes/main/fastlane/metadata/android/en-US/images/phoneScreenshots/02-second.png",
+      "https://raw.githubusercontent.com/Webforgelabs-projects/Notes/main/fastlane/metadata/android/en-US/images/phoneScreenshots/03-third.png",
+      "https://raw.githubusercontent.com/Webforgelabs-projects/Notes/main/fastlane/metadata/android/en-US/images/phoneScreenshots/04-fourth.png"
+    ],
+    "releaseKeyword": "apk"
+  },
+  {
+    "id": "bisnor",
+    "name": "Bisnor",
+    "description": "Open-source Android movie & series client with downloads, smart recommendations, Windows desktop and experimental Tizen TV support.",
+    "icon": "https://raw.githubusercontent.com/nikan48g/bisnor/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/nikan48g/bisnor",
+    "githubRepo": "nikan48g/bisnor",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.hnn.bisnor",
+    "category": "Media",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "nikan48g",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/nikan48g/Bisnor/main/docs/promo/bisnor-card-1.jpg",
+      "https://raw.githubusercontent.com/nikan48g/Bisnor/main/docs/promo/bisnor-card-2.jpg",
+      "https://raw.githubusercontent.com/nikan48g/Bisnor/main/docs/promo/bisnor-card-3.jpg",
+      "https://raw.githubusercontent.com/nikan48g/Bisnor/main/docs/promo/bisnor-card-4.jpg"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
