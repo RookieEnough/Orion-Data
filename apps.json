@@ -52392,32 +52392,6 @@
     "releaseKeyword": "apk"
   },
   {
-    "id": "client",
-    "name": "Client",
-    "description": "Clutterfree F-Droid client, [mirror] https://codeberg.org/droidify/client",
-    "icon": "https://raw.githubusercontent.com/Droid-ify/client/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-    "version": "Latest",
-    "latestVersion": "Latest",
-    "downloadUrl": "#",
-    "repoUrl": "https://github.com/Droid-ify/client",
-    "githubRepo": "Droid-ify/client",
-    "gitlabRepo": "",
-    "gitlabDomain": "",
-    "packageName": "com.looker.droidify",
-    "category": "Privacy",
-    "platform": "Android",
-    "size": "Varies",
-    "author": "Droid-ify",
-    "officialSite": "",
-    "screenshots": [
-      "https://raw.githubusercontent.com/Droid-ify/client/main/metadata/en-US/images/phoneScreenshots/1.png",
-      "https://raw.githubusercontent.com/Droid-ify/client/main/metadata/en-US/images/phoneScreenshots/2.png",
-      "https://raw.githubusercontent.com/Droid-ify/client/main/metadata/en-US/images/phoneScreenshots/3.png",
-      "https://raw.githubusercontent.com/Droid-ify/client/main/metadata/en-US/images/phoneScreenshots/4.png"
-    ],
-    "releaseKeyword": "apk"
-  },
-  {
     "id": "navegador-bro",
     "name": "Navegador Bro",
     "description": "Un navegador que parece un Launcher no es casualidad es algo que todo conoce bien entonces nada de interfaz nueva un Launcher para tus marcadores al estilo Bro pronto mas integrante de la familia Bro llegan ",
