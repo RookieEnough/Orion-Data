@@ -53047,33 +53047,6 @@
     "releaseKeyword": "apk"
   },
   {
-    "id": "ungoogled-maps",
-    "name": "Ungoogled Maps",
-    "description": "Strips ads, tracking & sign-in prompts from Google Maps. Adds offline maps, a customization screen, navigation tweaks, microG support, and works without Play Services. ⁠",
-    "icon": "https://raw.githubusercontent.com/bearinmindcat/morphe-patches/refs/heads/main/docs/icons/pin-ungoogled.png",
-    "version": "Latest",
-    "latestVersion": "Latest",
-    "downloadUrl": "#",
-    "repoUrl": "https://github.com/nullcpy/rvb",
-    "githubRepo": "nullcpy/rvb",
-    "gitlabRepo": "",
-    "gitlabDomain": "",
-    "packageName": "org.ungoogled.android.apps.maps.microg",
-    "category": "Utility",
-    "platform": "Android",
-    "size": "Varies",
-    "author": "bearinmindcat",
-    "officialSite": "",
-    "screenshots": [
-      "https://raw.githubusercontent.com/bearinmindcat/morphe-patches/main/docs/screenshots/com.google.android.apps.maps/1-account-menu.png",
-      "https://raw.githubusercontent.com/bearinmindcat/morphe-patches/main/docs/screenshots/com.google.android.apps.maps/2-customization.png",
-      "https://raw.githubusercontent.com/bearinmindcat/morphe-patches/main/docs/screenshots/com.google.android.apps.maps/3-offline-maps.png",
-      "https://raw.githubusercontent.com/bearinmindcat/morphe-patches/main/docs/screenshots/com.google.android.apps.maps/4-navigation.png",
-      "https://raw.githubusercontent.com/bearinmindcat/morphe-patches/main/docs/screenshots/com.google.android.apps.maps/5-navigation-zoomed-out.png"
-    ],
-    "releaseKeyword": "apk"
-  },
-  {
     "id": "pocket-app-manager",
     "name": "Pocket App Manager",
     "description": "A fast, glassy Android app manager with storage analytics, usage insights, and VirusTotal malware scanning.",
