@@ -40723,36 +40723,6 @@
     "releaseKeyword": "apk"
   },
   {
-    "id": "nox-sound",
-    "name": "Nox Sound",
-    "description": "Nox Sound — Music, crafted for a better listening experience.\nListen. Discover. Enjoy.\n\n• Direct YouTube Music Access: Connect your account to access saved songs, explore recommendations, and sync your personal library.\n\n• Unified Local & Online Playback: Play tracks stored on your device alongside online streams in one place.\n\n• Uninterrupted Background Audio: Keep music running smoothly while multitasking with responsive lock-screen and queue controls.\n\n• Synced Lyrics: Follow every beat with accurate, auto-scrolling lyrics.\n\n• Essential Daily Tools: Built-in sleep timer, download manager, custom playlists,",
-    "icon": "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/app_icon.png",
-    "version": "Latest",
-    "latestVersion": "Latest",
-    "downloadUrl": "#",
-    "repoUrl": "https://github.com/Hance-PDv/Nox_sound",
-    "githubRepo": "Hance-PDv/Nox_sound",
-    "gitlabRepo": "",
-    "gitlabDomain": "",
-    "packageName": "com.lumina.music",
-    "category": "Music",
-    "platform": "Android",
-    "size": "Varies",
-    "author": "Hance-PDv",
-    "officialSite": "https://hance-pdv.github.io/mflow-web/",
-    "screenshots": [
-      "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/1Nox_Sound.png",
-      "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/2Nox_Sound.png",
-      "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/3Nox_Sound.png",
-      "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/4Nox_Sound.png",
-      "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/5Nox_Sound.png",
-      "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/6Nox_Sound.png",
-      "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/7Nox_Sound.png",
-      "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/8Nox_Sound.png"
-    ],
-    "releaseKeyword": "apk"
-  },
-  {
     "id": "tartan",
     "name": "Tartan",
     "description": "Your all-in-one running coach. Tartan plans your training around your week, puts it on your watch and adapts when life gets in the way.\nCoach with Tartan's built-in rules, an AI on your phone, or your own Gemini or Claude key. Free, and your data stays yours.",
