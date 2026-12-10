@@ -52804,5 +52804,29 @@
       "https://raw.githubusercontent.com/Suhareb/Su-Tube/main/docs/screens/Screenshot_20261207-073512~3.jpg"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "author": "weishu",
+    "category": "Utility",
+    "description": "iDroid runs the user space of an unmodified iOS firmware on Android: launchd, SpringBoard and the iOS Home Screen, inside an ordinary app. There is no CPU emulation and no hypervisor: a small program, ikernel, stands in for Apple's XNU kernel, so the firmware's code runs natively on the device's arm64 CPU, with no root.\n\nThe app contains no Apple software. On first run it downloads the firmware parts it needs (iOS 27.2.1 for iPhone 14) from Apple's own servers and prepares them on the device.\n\nRequirements: an arm64 Android device with 8 GB of RAM, 50 GB of free storage and Linux kernel 5.13 or later. Work in progress: expect rough edges and things that do not work yet.",
+    "downloadCount": 0,
+    "downloadUrl": "#",
+    "githubRepo": "tiann/iDroid",
+    "icon": "https://raw.githubusercontent.com/tiann/iDroid/main/assets/idroid-logo.svg",
+    "id": "idroid",
+    "latestVersion": "Latest",
+    "name": "iDroid",
+    "officialSite": "https://idroid.run/",
+    "packageName": "dev.idroid.panel",
+    "platform": "Android",
+    "releaseKeyword": "apk",
+    "repoUrl": "https://github.com/tiann/iDroid",
+    "screenshots": [
+      "https://raw.githubusercontent.com/RookieEnough/Orion-Data/main/assets/screenshots/idroid-home.jpg",
+      "https://raw.githubusercontent.com/RookieEnough/Orion-Data/main/assets/screenshots/idroid-settings.jpg",
+      "https://raw.githubusercontent.com/RookieEnough/Orion-Data/main/assets/screenshots/idroid-boot.jpg"
+    ],
+    "size": "16.0 MB",
+    "version": "v0.2"
   }
 ]
