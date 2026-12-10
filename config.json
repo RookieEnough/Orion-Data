@@ -14,9 +14,9 @@
   "storeDownloadUrl": "https://github.com/RookieEnough/Orion-Store/releases/download/3.5.7/app-release.apk",
   "storeBeta": {
     "enabled": true,
-    "latestVersion": "3.5.8-beta.1",
-    "downloadUrl": "https://github.com/RookieEnough/Orion-Store/releases/download/3.5.8-beta.1/app-release.apk",
-    "notesUrl": "https://github.com/RookieEnough/Orion-Store/releases/tag/3.5.8-beta.1"
+    "latestVersion": "3.5.8-beta.2",
+    "downloadUrl": "https://github.com/RookieEnough/Orion-Store/releases/download/3.5.8-beta.2/app-release.apk",
+    "notesUrl": "https://github.com/RookieEnough/Orion-Store/releases/tag/3.5.8-beta.2"
   },
   "supportEmail": "orionstoredev@gmail.com",
   "easterEggUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
