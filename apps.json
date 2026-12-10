@@ -53072,5 +53072,30 @@
       "https://raw.githubusercontent.com/bearinmindcat/morphe-patches/main/docs/screenshots/com.google.android.apps.maps/5-navigation-zoomed-out.png"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "pocket-app-manager",
+    "name": "Pocket App Manager",
+    "description": "A fast, glassy Android app manager with storage analytics, usage insights, and VirusTotal malware scanning.",
+    "icon": "https://raw.githubusercontent.com/Rayet63/Pocket-app-manager-/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/Rayet63/Pocket-app-manager-",
+    "githubRepo": "Rayet63/Pocket-app-manager-",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "dev.antigem.appmanager",
+    "category": "Utility",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "Rayet63",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/RookieEnough/Orion-Data/main/assets/screenshots/pocket-app-manager-1.jpg",
+      "https://raw.githubusercontent.com/RookieEnough/Orion-Data/main/assets/screenshots/pocket-app-manager-2.jpg",
+      "https://raw.githubusercontent.com/RookieEnough/Orion-Data/main/assets/screenshots/pocket-app-manager-3.jpg"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
