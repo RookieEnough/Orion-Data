@@ -32551,11 +32551,10 @@
     "author": "kaixhdev",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/kaixhdev/lendlog/refs/heads/main/screenshots/screen-home.png",
-      "https://raw.githubusercontent.com/kaixhdev/lendlog/refs/heads/main/screenshots/screen-records.png",
-      "https://raw.githubusercontent.com/kaixhdev/lendlog/refs/heads/main/screenshots/screen-people.png",
-      "https://raw.githubusercontent.com/kaixhdev/lendlog/refs/heads/main/screenshots/screen-analytics.png",
-      "https://raw.githubusercontent.com/kaixhdev/lendlog/refs/heads/main/screenshots/screen-profile.png"
+      "https://github.com/kaixhdev/lendlog/blob/main/screenshots/screen-home.png",
+      "https://github.com/kaixhdev/lendlog/blob/main/screenshots/screen-records.png",
+      "https://github.com/kaixhdev/lendlog/blob/main/screenshots/screen-people.png",
+      "https://github.com/kaixhdev/lendlog/blob/main/screenshots/screen-analytics.png"
     ],
     "releaseKeyword": "apk"
   },
@@ -34632,7 +34631,7 @@
     "id": "ondalune",
     "name": "Ondalune",
     "description": "Music player for Navidrome & Subsonic/OpenSubsonic servers: speed/pitch engine, live reverb, gapless & crossfade, synced lyrics, Material 3 Expressive",
-    "icon": "https://raw.githubusercontent.com/Roggzuay/ondalune/main/docs/icon.png",
+    "icon": "https://raw.githubusercontent.com/Roggzuay/ondalune/refs/heads/main/docs/icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
@@ -36291,7 +36290,7 @@
     "githubRepo": "ehsaanullah0/ehsaanplay",
     "gitlabRepo": "",
     "gitlabDomain": "",
-    "packageName": "apk",
+    "packageName": "com.ehsaan.play",
     "category": "Media",
     "platform": "Android",
     "size": "Varies",
@@ -46740,7 +46739,7 @@
     "githubRepo": "shreyagarwal72/Spectra",
     "gitlabRepo": "",
     "gitlabDomain": "",
-    "packageName": "app.spectra.tweaker",
+    "packageName": "com.spectra.tweaker",
     "category": "Utility",
     "platform": "Android",
     "size": "Varies",
@@ -47606,8 +47605,8 @@
   {
     "id": "iplay",
     "name": "iPlay",
-    "description": "iPlay v9.9.5 — No Track • No Ads • Open-Source Video & Music Player (All Formats), Live & Favourite Indian IPTV (1,600+ channels with swipe-up Similar Channels), Dark Black AMOLED Theme, Clean PiP, Dolby Atmos 7.1 & 4-Digit PIN Private Vault.",
-    "icon": "https://raw.githubusercontent.com/skt019/iPlay/main/icon.png",
+    "description": "iPlay v9.9.6 — No Track • No Ads • Pure Black AMOLED Video & Music Player (All Formats), Live & Favourite Indian IPTV (1,600+ channels with swipe-up Similar Channels), Clean PiP, Dolby Atmos 7.1 & 4-Digit PIN Private Vault.",
+    "icon": "https://raw.githubusercontent.com/skt019/iPlay/main/store-icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
@@ -49455,7 +49454,7 @@
   },
   {
     "id": "hdemirbassmusic",
-    "name": "Hdemirbassmusic",
+    "name": "hdemirbass",
     "description": "A liquid glass music player built with kotlin.",
     "icon": "https://raw.githubusercontent.com/hdemirbass/hdemirbassmusic/main/app/src/main/ic_launcher-playstore.png",
     "version": "Latest",
@@ -51833,7 +51832,7 @@
     "category": "Customization",
     "platform": "Android",
     "size": "Varies",
-    "author": "MD NADIM MAHMUD ",
+    "author": "kotlalipopus",
     "officialSite": "",
     "screenshots": [
       "https://raw.githubusercontent.com/nadimsheikhofficial67-png/N-Keyboard/main/screenshots/01-keyboard-home.jpg",
