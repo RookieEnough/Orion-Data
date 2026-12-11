@@ -53225,5 +53225,86 @@
       "https://raw.githubusercontent.com/cheipstudio-cmyk/cheip-os/main/site/img/mail.webp"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "sonora",
+    "name": "Sonora",
+    "description": "An open-source Android music player built with Kotlin, Jetpack Compose, and Media3 featuring YouTube Music streaming, local audio playback, timed lyrics, music video support, and an editorial Liquid Glass Material 3 interface (GNU GPL v3).",
+    "icon": "https://github.com/user-attachments/assets/93616f72-82e1-4749-b7ba-291b148e1a15",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/vikasthakur78/Sonora",
+    "githubRepo": "vikasthakur78/Sonora",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "apk",
+    "category": "Music",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "vikasthakur78",
+    "officialSite": "",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/79c4d881-d2a7-40cf-8295-8c1ee194d475",
+      "https://github.com/user-attachments/assets/3004d482-cb8d-4c77-a246-1cc12e4d6a26",
+      "https://github.com/user-attachments/assets/bdf9001d-7aa0-44ae-b293-de3afbd892e7",
+      "https://github.com/user-attachments/assets/93616f72-82e1-4749-b7ba-291b148e1a15"
+    ],
+    "releaseKeyword": "apk"
+  },
+  {
+    "id": "faza-player",
+    "name": "FAZA Player",
+    "description": "A modern, privacy-first local video & music player for Android with pro-grade controls, 5-band audio equalizer, timestamp bookmarks, built-in tools, and automatic GitHub updates. © Gooin India Pvt. Ltd. (Dev : Mr. Rajbir Singh)",
+    "icon": "https://raw.githubusercontent.com/GOOININDIA/FAZA-Player/main/Logo.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/GOOININDIA/FAZA-Player.git",
+    "githubRepo": "GOOININDIA/FAZA-Player",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "v1.2-beta",
+    "category": "Music",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "GOOININDIA",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/GOOININDIA/FAZA-Player/main/01_preview.jpg",
+      "https://raw.githubusercontent.com/GOOININDIA/FAZA-Player/main/02_preview.jpg",
+      "https://raw.githubusercontent.com/GOOININDIA/FAZA-Player/main/03_preview.jpg",
+      "https://raw.githubusercontent.com/GOOININDIA/FAZA-Player/main/04_preview.jpg",
+      "https://raw.githubusercontent.com/GOOININDIA/FAZA-Player/main/05_preview.jpg",
+      "https://raw.githubusercontent.com/GOOININDIA/FAZA-Player/main/01_installationguide.jpg",
+      "https://raw.githubusercontent.com/GOOININDIA/FAZA-Player/main/02_installationguide.jpg",
+      "https://raw.githubusercontent.com/GOOININDIA/FAZA-Player/main/03_installationguide.jpg"
+    ],
+    "releaseKeyword": "apk"
+  },
+  {
+    "id": "soundwave",
+    "name": "Soundwave ",
+    "description": "a simple music listening app 🎧",
+    "icon": "https://raw.githubusercontent.com/codewithyogeshh/SoundWave-Feel-The-Music-/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/codewithyogeshh/SoundWave-Feel-The-Music-",
+    "githubRepo": "codewithyogeshh/SoundWave-Feel-The-Music-",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.soundwave.app.soundwave",
+    "category": "Music",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "codewithyogeshh",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/codewithyogeshh/SoundWave-Feel-The-Music-/main/screenshots/home.jpg",
+      "https://raw.githubusercontent.com/codewithyogeshh/SoundWave-Feel-The-Music-/main/screenshots/now-playing.jpg",
+      "https://raw.githubusercontent.com/codewithyogeshh/SoundWave-Feel-The-Music-/main/screenshots/profile.jpg"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
