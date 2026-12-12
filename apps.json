@@ -32551,10 +32551,10 @@
     "author": "kaixhdev",
     "officialSite": "",
     "screenshots": [
-      "https://github.com/kaixhdev/lendlog/blob/main/screenshots/screen-home.png",
-      "https://github.com/kaixhdev/lendlog/blob/main/screenshots/screen-records.png",
-      "https://github.com/kaixhdev/lendlog/blob/main/screenshots/screen-people.png",
-      "https://github.com/kaixhdev/lendlog/blob/main/screenshots/screen-analytics.png"
+      "https://raw.githubusercontent.com/kaixhdev/lendlog/main/screenshots/screen-home.png",
+      "https://raw.githubusercontent.com/kaixhdev/lendlog/main/screenshots/screen-records.png",
+      "https://raw.githubusercontent.com/kaixhdev/lendlog/main/screenshots/screen-people.png",
+      "https://raw.githubusercontent.com/kaixhdev/lendlog/main/screenshots/screen-analytics.png"
     ],
     "releaseKeyword": "apk"
   },
@@ -49501,7 +49501,7 @@
     "id": "lobby",
     "name": "LoBBY",
     "description": "🌐 Different devices. Different ecosystems. One seamless way to share.\n\n📲 Free, offline file sharing between iPhone, Android and PC.\n\n📁 Share photos, videos, documents and more seamlessly across iOS, Android and PC. No internet connection, no cloud uploads, no cables. Just fast, simple file sharing between your devices.\n\n🔄 With nearby device discovery and WebDAV support, LoBBY makes moving files between different ecosystems feel effortless. 🔒 Built with privacy at its core, it's completely free and open source, with no ads, trackers or telemetry. Your devices, your files, your freedom. 🚀",
-    "icon": "https://raw.githubusercontent.com/Code-xed/LoBBY/main/assets/lobby-icon.png",
+    "icon": "https://raw.githubusercontent.com/Code-xed/LoBBY/main/docs/assets/lobby-icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
@@ -49516,10 +49516,10 @@
     "author": "Code-xed",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/Code-xed/LoBBY/main/assets/lobby-screenshot-1.jpg",
-      "https://raw.githubusercontent.com/Code-xed/LoBBY/main/assets/lobby-screenshot-2.jpg",
-      "https://raw.githubusercontent.com/Code-xed/LoBBY/main/assets/lobby-screenshot-3.jpg",
-      "https://raw.githubusercontent.com/Code-xed/LoBBY/main/assets/lobby-screenshot-4.jpg"
+      "https://raw.githubusercontent.com/Code-xed/LoBBY/main/docs/assets/lobby-screenshot-1.jpg",
+      "https://raw.githubusercontent.com/Code-xed/LoBBY/main/docs/assets/lobby-screenshot-2.jpg",
+      "https://raw.githubusercontent.com/Code-xed/LoBBY/main/docs/assets/lobby-screenshot-3.jpg",
+      "https://raw.githubusercontent.com/Code-xed/LoBBY/main/docs/assets/lobby-screenshot-4.jpg"
     ],
     "releaseKeyword": "apk"
   },
@@ -51029,11 +51029,10 @@
     "author": "hammer1900",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/hammer1900/chatsweep/main/docs/images/01-xray.png",
-      "https://raw.githubusercontent.com/hammer1900/chatsweep/main/docs/images/02-deck-video.png",
-      "https://raw.githubusercontent.com/hammer1900/chatsweep/main/docs/images/03-deck-images.png",
-      "https://raw.githubusercontent.com/hammer1900/chatsweep/main/docs/images/04-quarantine.png",
-      "https://raw.githubusercontent.com/hammer1900/chatsweep/main/docs/images/05-settings.png"
+      "https://raw.githubusercontent.com/hammer1900/chatsweep/main/docs/images/01-xray.png?v=2",
+      "https://raw.githubusercontent.com/hammer1900/chatsweep/main/docs/images/02-deck-video.png?v=2",
+      "https://raw.githubusercontent.com/hammer1900/chatsweep/main/docs/images/03-deck-images.png?v=2",
+      "https://raw.githubusercontent.com/hammer1900/chatsweep/main/docs/images/04-quarantine.png?v=2"
     ],
     "releaseKeyword": "apk"
   },
@@ -51779,10 +51778,9 @@
     "author": "kilkproduct",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/kilkproduct/TH-Android-Launcher/main/screenshots/Screenshot_20261206_210858_org_touhou_android_MainActivity.jpg",
-      "https://raw.githubusercontent.com/kilkproduct/TH-Android-Launcher/main/screenshots/Screenshot_20261206_211040_org_touhou_android_Th06GameActivity.jpg",
-      "https://raw.githubusercontent.com/kilkproduct/TH-Android-Launcher/main/screenshots/Screenshot_20261206_211000_org_touhou_android_Th08GameActivity.jpg",
-      "https://raw.githubusercontent.com/kilkproduct/TH-Android-Launcher/main/screenshots/Screenshot_20261206_210911_org_touhou_android_Th08GameActivity.jpg"
+      "https://raw.githubusercontent.com/kilkproduct/TH-Android-Launcher/refs/heads/main/screenshots/Untitled20.png",
+      "https://raw.githubusercontent.com/kilkproduct/TH-Android-Launcher/refs/heads/main/screenshots/Untitled20_20261209042939.png",
+      "https://raw.githubusercontent.com/kilkproduct/TH-Android-Launcher/refs/heads/main/screenshots/Untitled20_20261209043952.png"
     ],
     "releaseKeyword": "apk"
   },
