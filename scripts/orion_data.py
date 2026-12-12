@@ -887,13 +887,34 @@ def determine_arch(name: str) -> str:
     return "Universal"
 
 
+def _flavor_rank(name: str) -> int:
+    """Flavor rank within one architecture, mirrored from the client's flavorRank.
+
+    Alphabetical asset order made `debug` the default download and put fdroid/foss
+    sizes on the card, because d and f sort before r and u. Standard builds win,
+    fdroid/foss flavors follow, debug goes last. Keep in step with
+    CatalogProcessor.flavorRank in Orion-Store or the card size and the picker
+    first entry disagree again.
+    """
+    lowered = str(name or "").lower()
+    tokens = set(re.split(r"[^a-z0-9]+", lowered))
+    if "debug" in tokens:
+        return 3
+    if tokens & {"fdroid", "foss", "libre"} or "f-droid" in lowered:
+        return 2
+    if tokens & {"full", "universal", "release", "standard"}:
+        return 0
+    return 1
+
+
 def best_apk(assets: Sequence[Dict[str, Any]]) -> Optional[Dict[str, Any]]:
     """The single asset the client would show: first after ranking universal, 64-bit, 32-bit, TV."""
     apks = [a for a in assets if _is_apk(a)]
     if not apks:
         return None
     # sorted() is stable, so assets of equal rank keep the order the repo published them in.
-    return sorted(apks, key=lambda a: _ARCH_ORDER.get(determine_arch(a["name"]), 4))[0]
+    return sorted(apks, key=lambda a: (_ARCH_ORDER.get(determine_arch(a["name"]), 4),
+                                       _flavor_rank(a["name"])))[0]
 
 
 def latest_release_for(app: Dict[str, Any],
