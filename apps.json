@@ -54798,5 +54798,86 @@
       "https://raw.githubusercontent.com/HexaGhost-09/2Password/main/Screenshots/1797072942855.jpeg"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "wallwidgy",
+    "name": "Wallwidgy",
+    "description": "A beautiful Android wallpaper app built with Jetpack Compose featuring dynamic Material You styling, Curated wallpapers, favorites management, and customizable user index sources.",
+    "icon": "https://i.imgur.com/rmtReR6.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/not-ayan/Wallwidgy_Android",
+    "githubRepo": "not-ayan/Wallwidgy_Android",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.notayan.wallwidgy",
+    "category": "Customization",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "not-ayan",
+    "officialSite": "",
+    "screenshots": [
+      "https://i.imgur.com/Y5d3xek.jpeg",
+      "https://i.imgur.com/gdgAUec.jpeg",
+      "https://i.imgur.com/1gvHLnH.jpeg"
+    ],
+    "releaseKeyword": "apk"
+  },
+  {
+    "id": "nox-sound",
+    "name": "Nox Sound",
+    "description": "Music, crafted for a better listening experience.\n\nNox Sound brings together music streaming, discovery, and library synchronization in one seamless experience. Sign in with your YouTube Music account to access your music library and sync your favorite songs.\n\nDiscover new music, search for songs and artists, create playlists, and enjoy background playback. Download your favorite tracks for offline listening, manage your local music, and switch between distinctive player layouts.\n\nListen. Discover. Enjoy.",
+    "icon": "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/app_icon.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/Hance-PDv/Nox_sound",
+    "githubRepo": "Hance-PDv/Nox_sound",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "nox.sound.pdv",
+    "category": "Music",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "Hance-PDv",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/1NoxSound.png",
+      "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/2NoxSound.png",
+      "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/3NoxSound.png",
+      "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/4NoxSound.png",
+      "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/5NoxSound.png",
+      "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/6NoxSound.png",
+      "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/7NoxSound.png",
+      "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/8NoxSound.png"
+    ],
+    "releaseKeyword": "apk"
+  },
+  {
+    "id": "solanomusic1-10",
+    "name": "Solanomusic1.10",
+    "description": "Beautifull Player with Themes",
+    "icon": "https://raw.githubusercontent.com/SolanoMaster26/solanomusic1.10/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/SolanoMaster26/solanomusic1.10",
+    "githubRepo": "SolanoMaster26/solanomusic1.10",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.music.solanomusic",
+    "category": "Music",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "SolanoMaster26",
+    "officialSite": "",
+    "screenshots": [
+      "https://i.imgur.com/YDccC8b.jpeg",
+      "https://i.imgur.com/6bpTskA.jpeg",
+      "https://i.imgur.com/ei18JZj.jpeg",
+      "https://i.imgur.com/eh7JifR.jpeg"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
