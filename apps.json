@@ -7097,7 +7097,7 @@
   {
     "id": "com.trudido.app",
     "name": "trudido",
-    "description": "A new app discovered via Obtainium.",
+    "description": "Simple tasks. Secure notes. Made in Europe.",
     "icon": "https://raw.githubusercontent.com/dominikmuellr/trudido/refs/heads/main/assets/icon/2.png",
     "version": "Latest",
     "latestVersion": "Latest",
@@ -31947,7 +31947,7 @@
   },
   {
     "id": "najwa-ai",
-    "name": "Najwa Ai",
+    "name": "Najwa AI",
     "description": "Private AI chat. Run models on your phone, offline, or connect to Ollama, LM Studio, Claude, OpenAI and Hermes Agent. Voice, pictures, memory, a web browser for your AI, GitHub connectors and encrypted sync.",
     "icon": "https://raw.githubusercontent.com/bandar9994/najwa-ai/8f252aca5638033a7daca06174f4759b2923ea14/fastlane/metadata/android/en-US/images/icon.png",
     "version": "Latest",
@@ -32905,7 +32905,7 @@
   },
   {
     "id": "1-download-manager",
-    "name": "1 Download Manager",
+    "name": "Open Download Manager",
     "description": "Native Android download manager with HTTP, YouTube, torrent, pause/resume, and share-link import",
     "icon": "https://raw.githubusercontent.com/RDK456/1-download-manager/main/desktop/browser-extension/chromium/icon128.png",
     "version": "Latest",
@@ -39681,14 +39681,18 @@
     "author": "heyyntn47-jpg",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/heyyntn47-jpg/Flint-player/main/screenshots/01-home.png",
-      "https://raw.githubusercontent.com/heyyntn47-jpg/Flint-player/main/screenshots/02-home-glass.png",
-      "https://raw.githubusercontent.com/heyyntn47-jpg/Flint-player/main/screenshots/05-settings.png",
-      "https://raw.githubusercontent.com/heyyntn47-jpg/Flint-player/main/screenshots/06-appearance.png",
-      "https://raw.githubusercontent.com/heyyntn47-jpg/Flint-player/main/screenshots/07-theme.png",
-      "https://raw.githubusercontent.com/heyyntn47-jpg/Flint-player/main/screenshots/08-sliders.png",
-      "https://raw.githubusercontent.com/heyyntn47-jpg/Flint-player/main/screenshots/09-gestures.png",
-      "https://raw.githubusercontent.com/heyyntn47-jpg/Flint-player/main/screenshots/10-about.png"
+      "https://raw.githubusercontent.com/heyyntn47-jpg/Flint-player/main/screenshots/01-home.jpg",
+      "https://raw.githubusercontent.com/heyyntn47-jpg/Flint-player/main/screenshots/02-music-library.jpg",
+      "https://raw.githubusercontent.com/heyyntn47-jpg/Flint-player/main/screenshots/03-playlist.jpg",
+      "https://raw.githubusercontent.com/heyyntn47-jpg/Flint-player/main/screenshots/04-now-playing.jpg",
+      "https://raw.githubusercontent.com/heyyntn47-jpg/Flint-player/main/screenshots/05-explore.jpg",
+      "https://raw.githubusercontent.com/heyyntn47-jpg/Flint-player/main/screenshots/06-classic-player.jpg",
+      "https://raw.githubusercontent.com/heyyntn47-jpg/Flint-player/main/screenshots/07-glass-player.jpg",
+      "https://raw.githubusercontent.com/heyyntn47-jpg/Flint-player/main/screenshots/08-settings.jpg",
+      "https://raw.githubusercontent.com/heyyntn47-jpg/Flint-player/main/screenshots/09-video-player-settings.jpg",
+      "https://raw.githubusercontent.com/heyyntn47-jpg/Flint-player/main/screenshots/10-seekbar-and-sliders.jpg",
+      "https://raw.githubusercontent.com/heyyntn47-jpg/Flint-player/main/screenshots/11-music-player-settings.jpg",
+      "https://raw.githubusercontent.com/heyyntn47-jpg/Flint-player/main/screenshots/12-about.jpg"
     ],
     "releaseKeyword": "apk"
   },
@@ -42230,7 +42234,7 @@
   {
     "id": "lockclockswitcher",
     "name": "LockClockSwitcher",
-    "description": "LockClockSwitcher is a dedicated utility for Xiaomi HyperOS devices that lets you seamlessly switch and customize lock screen clock styles.",
+    "description": "LockClockSwitcher lets you switch and customise lock-screen clock styles on Xiaomi HyperOS.\n\nOriginal lock-screen tutorial and preview images by SAMSI: https://vm.tiktok.com/ZS95nQncJtk8e-wUAgw/",
     "icon": "https://raw.githubusercontent.com/Pumyk/LockClockSwitcher/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
     "version": "Latest",
     "latestVersion": "Latest",
@@ -50273,7 +50277,7 @@
     "platform": "Android",
     "size": "Varies",
     "author": "rudra-th",
-    "officialSite": "",
+    "officialSite": "https://lockin.surge.sh/",
     "screenshots": [
       "https://raw.githubusercontent.com/rudra-th/lockin/main/docs/screenshots/control.png",
       "https://raw.githubusercontent.com/rudra-th/lockin/main/docs/screenshots/home.png",
@@ -51229,7 +51233,7 @@
     "icon": " https://watchwave.pro/assets/icon-1024.png",
     "version": "Latest",
     "latestVersion": "Latest",
-    "downloadUrl": "https://github.com/theSideQuestNPC/WatchWave/releases/download/v2.2.1/WatchWave-Setup-latest-v2.2.1.exe",
+    "downloadUrl": "https://github.com/theSideQuestNPC/WatchWave/releases/download/v2.2.4.2/WatchWave-Setup-v2.2.4.exe",
     "repoUrl": "",
     "githubRepo": "",
     "gitlabRepo": "",
@@ -51800,7 +51804,7 @@
     "category": "Customization",
     "platform": "Android",
     "size": "Varies",
-    "author": "kotlalipopus",
+    "author": "Md Nadim Mahmud",
     "officialSite": "",
     "screenshots": [
       "https://raw.githubusercontent.com/nadimsheikhofficial67-png/N-Keyboard/main/screenshots/01-keyboard-home.jpg",
@@ -54626,7 +54630,16 @@
     "author": "simbasjungles",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/simbasjungles/free-my-tv/main/.github/preview.webp"
+      "https://raw.githubusercontent.com/simbasjungles/free-my-tv/main/docs/assets/home-day.webp",
+      "https://raw.githubusercontent.com/simbasjungles/free-my-tv/main/docs/assets/before.webp",
+      "https://raw.githubusercontent.com/simbasjungles/free-my-tv/main/docs/assets/day.webp",
+      "https://raw.githubusercontent.com/simbasjungles/free-my-tv/main/docs/assets/night.webp",
+      "https://raw.githubusercontent.com/simbasjungles/free-my-tv/main/docs/assets/nav-poster.webp",
+      "https://raw.githubusercontent.com/simbasjungles/free-my-tv/main/docs/assets/tabs-poster.webp",
+      "https://raw.githubusercontent.com/simbasjungles/free-my-tv/main/docs/assets/drawer-poster.webp",
+      "https://raw.githubusercontent.com/simbasjungles/free-my-tv/main/docs/assets/film-poster.webp",
+      "https://raw.githubusercontent.com/simbasjungles/free-my-tv/main/docs/assets/og.jpg",
+      "https://raw.githubusercontent.com/simbasjungles/free-my-tv/main/docs/assets/og-pt.jpg"
     ],
     "releaseKeyword": "apk"
   },
