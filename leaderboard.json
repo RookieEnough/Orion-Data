@@ -1612,12 +1612,12 @@
   },
   {
     "username": "Tads",
-    "xp": 2900,
-    "level": 58,
+    "xp": 17100,
+    "level": 32,
     "title": "Legend",
-    "class": "Hybrid",
-    "avatar_url": "https://api.dicebear.com/9.x/bottts/svg?seed=Mecha&backgroundColor=c0aede",
-    "last_updated": 1791193156354
+    "class": "Scribe",
+    "avatar_url": "https://api.dicebear.com/9.x/pixel-art/svg?seed=Avery",
+    "last_updated": 1797092576411
   },
   {
     "username": "Peanut",
