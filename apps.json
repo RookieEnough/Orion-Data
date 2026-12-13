@@ -25758,17 +25758,15 @@
     "author": "mattedhairr",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/mattedhairr/YouDO/ce2cba0734b4bcf251acaf0205ff20b48c57069b/docs/screenshots/store/00-banner.jpg",
-      "https://raw.githubusercontent.com/mattedhairr/YouDO/ce2cba0734b4bcf251acaf0205ff20b48c57069b/docs/screenshots/store/01-plan-one-tree.jpg",
-      "https://raw.githubusercontent.com/mattedhairr/YouDO/ce2cba0734b4bcf251acaf0205ff20b48c57069b/docs/screenshots/store/02-plan-today.jpg",
-      "https://raw.githubusercontent.com/mattedhairr/YouDO/ce2cba0734b4bcf251acaf0205ff20b48c57069b/docs/screenshots/store/03-plan-home-screen.jpg",
-      "https://raw.githubusercontent.com/mattedhairr/YouDO/ce2cba0734b4bcf251acaf0205ff20b48c57069b/docs/screenshots/store/04-focus-stars.jpg",
-      "https://raw.githubusercontent.com/mattedhairr/YouDO/ce2cba0734b4bcf251acaf0205ff20b48c57069b/docs/screenshots/store/05-focus-hours.jpg",
-      "https://raw.githubusercontent.com/mattedhairr/YouDO/ce2cba0734b4bcf251acaf0205ff20b48c57069b/docs/screenshots/store/06-together-future.jpg",
-      "https://raw.githubusercontent.com/mattedhairr/YouDO/ce2cba0734b4bcf251acaf0205ff20b48c57069b/docs/screenshots/store/07-together-squad.jpg",
-      "https://raw.githubusercontent.com/mattedhairr/YouDO/ce2cba0734b4bcf251acaf0205ff20b48c57069b/docs/screenshots/store/08-together-share.jpg",
-      "https://raw.githubusercontent.com/mattedhairr/YouDO/ce2cba0734b4bcf251acaf0205ff20b48c57069b/docs/screenshots/store/09-together-exam-room.jpg",
-      "https://raw.githubusercontent.com/mattedhairr/YouDO/ce2cba0734b4bcf251acaf0205ff20b48c57069b/docs/screenshots/store/10-yours-place.jpg"
+      "https://raw.githubusercontent.com/mattedhairr/YouDO/9aaee9b7b07fb3721f33a759b80082c6780616bc/docs/screenshots/store/00-banner.jpg",
+      "https://raw.githubusercontent.com/mattedhairr/YouDO/9aaee9b7b07fb3721f33a759b80082c6780616bc/docs/screenshots/store/01-today.jpg",
+      "https://raw.githubusercontent.com/mattedhairr/YouDO/9aaee9b7b07fb3721f33a759b80082c6780616bc/docs/screenshots/store/02-syllabus-tree.jpg",
+      "https://raw.githubusercontent.com/mattedhairr/YouDO/9aaee9b7b07fb3721f33a759b80082c6780616bc/docs/screenshots/store/03-home-screen.jpg",
+      "https://raw.githubusercontent.com/mattedhairr/YouDO/9aaee9b7b07fb3721f33a759b80082c6780616bc/docs/screenshots/store/04-study-room.jpg",
+      "https://raw.githubusercontent.com/mattedhairr/YouDO/9aaee9b7b07fb3721f33a759b80082c6780616bc/docs/screenshots/store/05-focus-stars.jpg",
+      "https://raw.githubusercontent.com/mattedhairr/YouDO/9aaee9b7b07fb3721f33a759b80082c6780616bc/docs/screenshots/store/06-day-ring.jpg",
+      "https://raw.githubusercontent.com/mattedhairr/YouDO/9aaee9b7b07fb3721f33a759b80082c6780616bc/docs/screenshots/store/07-poster.jpg",
+      "https://raw.githubusercontent.com/mattedhairr/YouDO/9aaee9b7b07fb3721f33a759b80082c6780616bc/docs/screenshots/store/08-scenes.jpg"
     ],
     "releaseKeyword": "apk"
   },
@@ -45542,14 +45540,12 @@
     "author": "grapedjuice",
     "officialSite": "",
     "screenshots": [
-      "https://github.com/grapedjuice.png?size=96",
-      "https://raw.githubusercontent.com/grapedjuice/ytm-rs/main/docs/readme/v2/hero.jpg",
-      "https://raw.githubusercontent.com/grapedjuice/ytm-rs/main/docs/readme/v2/themes-grid.jpg",
-      "https://github.com/Sukooo.png?size=96",
-      "https://github.com/Pelotrio.png?size=96",
-      "https://github.com/Ninso112.png?size=96",
-      "https://github.com/vaultboee.png?size=96",
-      "https://github.com/PTKDrake.png?size=96"
+      "https://grapedjuice.github.io/ytm-rs/img/app/now-playing-800.webp",
+      "https://grapedjuice.github.io/ytm-rs/img/app/jam-770.webp",
+      "https://grapedjuice.github.io/ytm-rs/img/app/transfer-1105.webp",
+      "https://grapedjuice.github.io/ytm-rs/img/app/jp-800.webp",
+      "https://grapedjuice.github.io/ytm-rs/img/app/home-tall-720.webp",
+      "https://grapedjuice.github.io/ytm-rs/img/app/material3-800.webp"
     ],
     "releaseKeyword": "apk"
   },
@@ -49428,7 +49424,7 @@
   },
   {
     "id": "hdemirbassmusic",
-    "name": "hdemirbass",
+    "name": "hdemirbassmusic",
     "description": "A liquid glass music player built with kotlin.",
     "icon": "https://raw.githubusercontent.com/hdemirbass/hdemirbassmusic/main/app/src/main/ic_launcher-playstore.png",
     "version": "Latest",
@@ -54729,7 +54725,7 @@
     "id": "asoft-ios-android",
     "name": "Asoft Ios Android",
     "description": "iOS in an Android app, Thats it :)",
-    "icon": "https://github.com/alpersamur3.png",
+    "icon": "https://asoftware.com.tr/uploads/projects/asoft-ios_1793443328.webp",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
@@ -54843,14 +54839,14 @@
     "author": "Hance-PDv",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/1NoxSound.png",
-      "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/2NoxSound.png",
-      "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/3NoxSound.png",
-      "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/4NoxSound.png",
-      "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/5NoxSound.png",
-      "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/6NoxSound.png",
-      "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/7NoxSound.png",
-      "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/8NoxSound.png"
+      "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/01NoxSound.png",
+      "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/02NoxSound.png",
+      "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/03NoxSound.png",
+      "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/04NoxSound.png",
+      "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/05NoxSound.png",
+      "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/06NoxSound.png",
+      "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/07NoxSound.png",
+      "https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/08NoxSound.png"
     ],
     "releaseKeyword": "apk"
   },
@@ -54873,7 +54869,6 @@
     "author": "SolanoMaster26",
     "officialSite": "",
     "screenshots": [
-      "https://i.imgur.com/YDccC8b.jpeg",
       "https://i.imgur.com/6bpTskA.jpeg",
       "https://i.imgur.com/ei18JZj.jpeg",
       "https://i.imgur.com/eh7JifR.jpeg"
