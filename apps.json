@@ -55248,5 +55248,57 @@
       "https://raw.githubusercontent.com/IamAndelib/Tally-android/main/fastlane/metadata/android/en-US/images/phoneScreenshots/8-income-dark.png"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "finflow",
+    "name": "FinFlow",
+    "description": "FinFlow is an offline-first, open-source Android personal finance companion crafted with Jetpack Compose and Material 3 Expressive.",
+    "icon": "https://raw.githubusercontent.com/rootLocalGhost/FinFlow/main/assets/icon.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/rootLocalGhost/FinFlow.git",
+    "githubRepo": "rootLocalGhost/FinFlow",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.aistudio.finflow.kxmpzq",
+    "category": "Productivity",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "rootLocalGhost",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/rootLocalGhost/FinFlow/8230760d3e855b523576145698cff6630c3292d5/assets/screenshots/home_screen.png",
+      "https://raw.githubusercontent.com/rootLocalGhost/FinFlow/8230760d3e855b523576145698cff6630c3292d5/assets/screenshots/add_finance_screen.png",
+      "https://raw.githubusercontent.com/rootLocalGhost/FinFlow/8230760d3e855b523576145698cff6630c3292d5/assets/screenshots/ledger_screen.png",
+      "https://raw.githubusercontent.com/rootLocalGhost/FinFlow/8230760d3e855b523576145698cff6630c3292d5/assets/screenshots/calculator_screen.png",
+      "https://raw.githubusercontent.com/rootLocalGhost/FinFlow/8230760d3e855b523576145698cff6630c3292d5/assets/screenshots/settings_screen.png"
+    ],
+    "releaseKeyword": "apk"
+  },
+  {
+    "id": "tacet",
+    "name": "Tacet",
+    "description": "Tacet is a rootless, offline-first Android debloater and package manager built with Jetpack Compose and Material 3 Expressive.",
+    "icon": "https://raw.githubusercontent.com/rootLocalGhost/Tacet/main/assets/icon.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/rootLocalGhost/Tacet.git",
+    "githubRepo": "rootLocalGhost/Tacet",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "dev.tacet.debloater",
+    "category": "Utility",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "rootLocalGhost",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/rootLocalGhost/Tacet/66660606b83f9d1b5db2accffb5c2dd5ed2cb259/assets/screenshots/main_screen.png",
+      "https://raw.githubusercontent.com/rootLocalGhost/Tacet/66660606b83f9d1b5db2accffb5c2dd5ed2cb259/assets/screenshots/filters_and_sorting.png",
+      "https://raw.githubusercontent.com/rootLocalGhost/Tacet/66660606b83f9d1b5db2accffb5c2dd5ed2cb259/assets/screenshots/settings_screen.png"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
