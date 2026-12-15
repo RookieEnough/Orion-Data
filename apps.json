@@ -37531,10 +37531,12 @@
     "author": "Silvertax",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/Silvertax/merks/main/docs/screenshots/en-main-dark.png?v=0.9.1",
-      "https://raw.githubusercontent.com/Silvertax/merks/main/docs/screenshots/en-speaking.png?v=0.9.1",
-      "https://raw.githubusercontent.com/Silvertax/merks/main/docs/screenshots/en-photo.png?v=0.9.1",
-      "https://raw.githubusercontent.com/Silvertax/merks/main/docs/screenshots/en-settings-dark.png?v=0.9.1"
+      "https://raw.githubusercontent.com/Silvertax/merks/main/docs/screenshots/en-main-light.png?v=0.18.0",
+      "https://raw.githubusercontent.com/Silvertax/merks/main/docs/screenshots/en-speaking.png?v=0.18.0",
+      "https://raw.githubusercontent.com/Silvertax/merks/main/docs/screenshots/en-details.png?v=0.18.0",
+      "https://raw.githubusercontent.com/Silvertax/merks/main/docs/screenshots/en-typing-dark.png?v=0.18.0",
+      "https://raw.githubusercontent.com/Silvertax/merks/main/docs/screenshots/en-photo.png?v=0.18.0",
+      "https://raw.githubusercontent.com/Silvertax/merks/main/docs/screenshots/en-settings-dark.png?v=0.18.0"
     ],
     "releaseKeyword": "apk"
   },
@@ -46195,11 +46197,11 @@
     "author": "rifadhasan3429",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/rifadhasan3429/Rinox-Player/main/s1.jpg",
-      "https://raw.githubusercontent.com/rifadhasan3429/Rinox-Player/main/s2.jpg",
-      "https://raw.githubusercontent.com/rifadhasan3429/Rinox-Player/main/s3.jpg",
-      "https://raw.githubusercontent.com/rifadhasan3429/Rinox-Player/main/s4.jpg",
-      "https://raw.githubusercontent.com/rifadhasan3429/Rinox-Player/main/s5.jpg"
+      "https://raw.githubusercontent.com/rifadhasan3429/Rinox-Player/main/s1.jpg?v=2",
+      "https://raw.githubusercontent.com/rifadhasan3429/Rinox-Player/main/s2.jpg?v=2",
+      "https://raw.githubusercontent.com/rifadhasan3429/Rinox-Player/main/s3.jpg?v=2",
+      "https://raw.githubusercontent.com/rifadhasan3429/Rinox-Player/main/s4.jpg?v=2",
+      "https://raw.githubusercontent.com/rifadhasan3429/Rinox-Player/main/s5.jpg?v=2"
     ],
     "releaseKeyword": "apk"
   },
