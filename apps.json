@@ -57395,5 +57395,52 @@
       "https://raw.githubusercontent.com/kuuzeeai/gallery-tdlib/main/docs/capturas/5-ajustes.jpg"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "coffee-openappslabs",
+    "name": "Coffee",
+    "description": "Coffee - Keep Your Screen Awake",
+    "icon": "https://raw.githubusercontent.com/OpenAppsLabs/Coffee/master/fastlane/metadata/android/en-US/images/icon.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/OpenAppsLabs/Coffee",
+    "githubRepo": "OpenAppsLabs/Coffee",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.openappslabs.coffee",
+    "category": "Utility",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "OpenAppsLabs",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/OpenAppsLabs/Coffee/master/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+      "https://raw.githubusercontent.com/OpenAppsLabs/Coffee/master/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
+      "https://raw.githubusercontent.com/OpenAppsLabs/Coffee/master/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png",
+      "https://raw.githubusercontent.com/OpenAppsLabs/Coffee/master/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png"
+    ],
+    "releaseKeyword": "apk"
+  },
+  {
+    "id": "mercurygram",
+    "name": "Mercurygram",
+    "description": "Unofficial, FOSS-friendly fork of the original Telegram client for Android",
+    "icon": "https://raw.githubusercontent.com/Mercurygram/Mercurygram/Mercurygram/.github/assets/logo.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/Mercurygram/Mercurygram",
+    "githubRepo": "Mercurygram/Mercurygram",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "it.belloworld.mercurygram",
+    "category": "Utility",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "Mercurygram",
+    "officialSite": "",
+    "screenshots": [],
+    "releaseKeyword": "apk"
   }
 ]
