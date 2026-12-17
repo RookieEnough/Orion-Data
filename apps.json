@@ -11068,7 +11068,7 @@
     "category": "Media",
     "platform": "Android",
     "size": "Varies",
-    "author": "hoo-dles",
+    "author": "Heval99",
     "screenshots": [
       "https://play-lh.googleusercontent.com/kdjEW_3IevAu8Ski-zT12EQFJl3R11cNP7CcbTzOEWNgTx8-Hgg_ELIep7frd7IylA=w1052-h592-rw",
       "https://play-lh.googleusercontent.com/3FX8fSzJ8wv46mBz88RTuYt-bmpUAe-aQUDj8j9oAwEzyvfn4YeKKoqGiL5UNynlALpY7fXpeNNQM0KmafZJ=w1052-h592-rw",
@@ -23586,7 +23586,7 @@
     "category": "Social",
     "platform": "Android",
     "size": "Varies",
-    "author": "adobo",
+    "author": "HushPinterest",
     "officialSite": "",
     "screenshots": [
       "https://play-lh.googleusercontent.com/nkImsXfoJzaznRbGg62J4gE-T2ftcxUzZd9NmqreykzPA3GR9_GS2VZgjXWJz11zZziRwD9msDTnMBCCcOnSPg=w526-h296-rw",
@@ -28949,7 +28949,7 @@
     "icon": "https://raw.githubusercontent.com/Skywave22/Aero-Pad2/main/store/aeropad_logo.png",
     "version": "Latest",
     "latestVersion": "Latest",
-    "downloadUrl": "#",
+    "downloadUrl": "https://github.com/TanveerForge/AeroPad",
     "repoUrl": "https://github.com/Skywave22/Aero-Pad2",
     "githubRepo": "Skywave22/Aero-Pad2",
     "gitlabRepo": "",
@@ -36648,9 +36648,10 @@
     "author": "Silvertax",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/Silvertax/rezi-check/main/docs/screenshots/en-home.png?v=1.6",
-      "https://raw.githubusercontent.com/Silvertax/rezi-check/main/docs/screenshots/en-result.png?v=1.6",
-      "https://raw.githubusercontent.com/Silvertax/rezi-check/main/docs/screenshots/en-result-dark.png?v=1.6"
+      "https://raw.githubusercontent.com/Silvertax/rezi-check/main/docs/screenshots/en-home.png?v=1.7",
+      "https://raw.githubusercontent.com/Silvertax/rezi-check/main/docs/screenshots/en-result.png?v=1.7",
+      "https://raw.githubusercontent.com/Silvertax/rezi-check/main/docs/screenshots/en-result-dark.png?v=1.7",
+      "https://raw.githubusercontent.com/Silvertax/rezi-check/main/docs/screenshots/en-settings-dark.png?v=1.7"
     ],
     "releaseKeyword": "apk"
   },
@@ -46759,7 +46760,7 @@
   },
   {
     "id": "jellyarr",
-    "name": "Jellyarr",
+    "name": "Aurel",
     "description": "Your Android phone as a complete home media server: Jellyfin, Radarr, Sonarr, Prowlarr, Transmission and a Stremio/Nuvio addon, set up and synced from one app.",
     "icon": "https://raw.githubusercontent.com/MedRAM-RAM/Jellyarr/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
     "version": "Latest",
@@ -49403,7 +49404,7 @@
   {
     "id": "unplug",
     "name": "Unplug",
-    "description": "Take back your time. One mindful decision at a time.\n\nYou set 40 minutes of Instagram a day. Unplug holds you to it. When you're out, you get a full-screen lock with two ways for more time: wait, or write. Both are deliberately a bit annoying. That's the feature.\n\nIt also blocks the tab that actually eats your life — Shorts, Reels, Spotlight, Stories — and leaves the rest of the app alone.\n\nEverything stays on your phone. No account, no sign-up, no cloud, no analytics. The only thing it ever sends anywhere is a check for whether a newer version exists.",
+    "description": "Take back your time. One mindful decision at a time.\n\nYou set 40 minutes of Instagram a day. Unplug holds you to it. When you're out, you get a full-screen lock with two ways for more time: wait, or write. Both are deliberately a bit annoying. That's the feature.\n\nIt also blocks the tab that actually eats your life — Shorts, Reels, Spotlight, Stories — and leaves the rest of the app alone.\n\nEverything stays on your phone. No account, no sign-up, no cloud, no analytics. The only thing it ever sends anywhere is a check for whether a newer version exists.\n\nWebsite: https://whattff.github.io/Unplug/",
     "icon": "https://raw.githubusercontent.com/WhatTFF/Unplug/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
     "version": "Latest",
     "latestVersion": "Latest",
@@ -49419,12 +49420,15 @@
     "author": "WhatTFF",
     "officialSite": "https://whattff.github.io/Unplug/",
     "screenshots": [
+      "https://raw.githubusercontent.com/WhatTFF/Unplug/main/docs/screenshots/home-page.jpg",
+      "https://raw.githubusercontent.com/WhatTFF/Unplug/main/docs/screenshots/statistics-page.jpg",
+      "https://raw.githubusercontent.com/WhatTFF/Unplug/main/docs/screenshots/settings-page.jpg",
+      "https://raw.githubusercontent.com/WhatTFF/Unplug/main/docs/screenshots/group-settings-page.jpg",
+      "https://raw.githubusercontent.com/WhatTFF/Unplug/main/docs/screenshots/wait-challange.jpg",
       "https://raw.githubusercontent.com/WhatTFF/Unplug/main/docs/screenshots/lock-screen-countdown.png",
       "https://raw.githubusercontent.com/WhatTFF/Unplug/main/docs/screenshots/lock-screen-options.png",
-      "https://raw.githubusercontent.com/WhatTFF/Unplug/main/docs/screenshots/dashboard.png",
-      "https://raw.githubusercontent.com/WhatTFF/Unplug/main/docs/screenshots/settings.png",
-      "https://raw.githubusercontent.com/WhatTFF/Unplug/main/docs/screenshots/open-gate.png",
       "https://raw.githubusercontent.com/WhatTFF/Unplug/main/docs/screenshots/writing-challenge.png",
+      "https://raw.githubusercontent.com/WhatTFF/Unplug/main/docs/screenshots/open-gate.png",
       "https://raw.githubusercontent.com/WhatTFF/Unplug/main/docs/screenshots/break-reminder.png"
     ],
     "releaseKeyword": "apk"
@@ -50266,7 +50270,7 @@
   {
     "id": "lockin-study",
     "name": "Lockin Study",
-    "description": "A study-first focus app for people who are tired of being cheered at.\\\\n\\\\nPlan recurring blocks and the app keeps the next one in front of you. Start with a 900 ms hold — an intention, not a button — and the phone stays awake while a daily-target meter counts the minutes that actually happened. Stop whenever you like: every minute before the stop stays yours.\\\\n\\\\n• Recurring blocks with days, start and end, overnight included\\\\n• Timer, Pomodoro and Stopwatch, each with its own presets\\\\n• A Gentle hold, or a Room that pins the phone to Lockin and an allowlist\\\\n• Per-day targets that are never rewritten retroactively\\\\n• Five home-screen widgets: today, next block, this week, screen time, exam countdown\\\\n• A 1:1 focus card drawn on the device and shared as a PNG\\\\n• Daily app limits, and study-only YouTube: no Shorts, no feed, no comments\\\\n\\\\nNo feed, no streak shop, no motivational noise. Everything lives on the device; an optional Google account keeps a private copy in sync across your devices through your own Firestore space.\\\\n\\\\nIn beta, off by default: plan alarms that fire while the app is closed, with Start and Skip on the notification.\\\\n\\\\nOpen source (MIT): github.com/rudra-th/Lockin",
+    "description": "A focus timer for people who study on purpose.\n\nPlan recurring blocks, hold to start, and the minutes you actually sit there are counted. Timer, Pomodoro and Stopwatch, five widgets, a shareable focus card, per-day targets, optional app blocking and a kiosk Room, plus screen time with study-only YouTube.\n\nNo account, no ads, no analytics: everything stays on your phone. Signing in with Google only adds a private sync copy.\n\nLockin ships outside Play, so Play Protect may warn. Tap More details, then Install anyway; if that button is missing, turn off Scan apps with Play Protect for this install, then turn it back on.\n\nOpen source, MIT: github.com/rudra-th/Lockin",
     "icon": "https://raw.githubusercontent.com/rudra-th/lockin/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
     "version": "Latest",
     "latestVersion": "Latest",
@@ -51261,7 +51265,7 @@
     "id": "comic-manager",
     "name": "Comic Manager",
     "description": "Offline comic library and reader for Android. Browse covers, organize local libraries, and read CBZ, CBR, 7z, PDF, and image-based EPUB with vertical scrolling and pinch zoom.",
-    "icon": "https://raw.githubusercontent.com/orisakume/comic-manager/main/screenshots/icon.png",
+    "icon": "https://raw.githubusercontent.com/orisakume/comic-manager/431723cc903eb238952c204650f4c92921a1d099/screenshots/icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
@@ -51493,7 +51497,7 @@
     "platform": "Android",
     "size": "Varies",
     "author": "Bansify",
-    "officialSite": "",
+    "officialSite": "http://browser.bansify.com",
     "screenshots": [
       "https://raw.githubusercontent.com/Bansify/browser/main/docs/assets/hero.png",
       "https://raw.githubusercontent.com/Bansify/browser/main/fastlane/metadata/android/en-US/images/icon.png"
@@ -56299,7 +56303,7 @@
   },
   {
     "id": "manager",
-    "name": "Manager",
+    "name": "Reseam Manager",
     "description": "Reseam Manager patches Android apps. Pick an app, choose the patches you want, and Reseam Manager builds a patched copy on your device. On Android it installs it for you. On Linux and Windows it saves the file so you can move it to your phone.",
     "icon": "https://avatars.githubusercontent.com/u/277306083?s=200&v=4",
     "version": "Latest",
@@ -57335,10 +57339,10 @@
     "author": "sl1pstream",
     "officialSite": "",
     "screenshots": [
-      "https://i.imgur.com/btlQ7Tx.jpeg",
-      "https://i.imgur.com/HzWjHH4.jpeg",
-      "https://i.imgur.com/3iJkNya.jpeg",
-      "https://i.imgur.com/t3n8WzC.jpeg"
+      "https://files.catbox.moe/fol4oy.jpg",
+      "https://files.catbox.moe/jevnjj.jpg",
+      "https://files.catbox.moe/5vqh6d.jpg",
+      "https://files.catbox.moe/vimsx1.jpg"
     ],
     "releaseKeyword": "apk"
   },
@@ -57645,7 +57649,7 @@
   {
     "id": "linkgrabber",
     "name": "LinkGrabber",
-    "description": "Link Grabber helps you to grab link quickly from FB,YouTube, Instagram, TikTok while you are watching reels. It is helpful to download reels in batch (in the \"Stream Sniffer\" app).",
+    "description": "Link Grabber lets you quickly collect links from Facebook, YouTube, Instagram, and TikTok while watching reels. Just tap the floating button over a video to save its link, then copy all your links at once and batch-download them in the Stream Sniffer app.\n\nAndroid may flag it as a virus or a sensitive data collector. For your information, this app is completely open source, and we do not collect any users' information.\n\nIf Android somehow flags it, you should temporarily disable the Play Store or any other app that is preventing you from installing it. Then, after installation, re-enable those apps you have disabled. Give the necessary permissions to the app.\n\nStream Sniffer will be coming soon to this store.",
     "icon": "https://raw.githubusercontent.com/ahnafatef10/LinkGrabber/main/icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
