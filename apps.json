@@ -57236,7 +57236,7 @@
     "id": "khattati",
     "name": "خطتي (Khattati)",
     "description": "خطط الرياضيات اليومية والسنوية للصفوف الابتدائية الستة في العراق. ٥٠٣ موضوعات، أمثلة محلولة، وتوزيع الدروس حسب الدوام والعطل. ٤٧ تصميمًا للطباعة ومشاركة PDF دون إنترنت.",
-    "icon": "https://raw.githubusercontent.com/test-iq11/Plan/orion-media/store/2.5.1/icon.png",
+    "icon": "https://raw.githubusercontent.com/test-iq11/Plan/orion-media/store/2.6.0/icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
@@ -57251,12 +57251,12 @@
     "author": "test-iq11",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/test-iq11/Plan/orion-media/store/2.5.1/daily.png",
-      "https://raw.githubusercontent.com/test-iq11/Plan/orion-media/store/2.5.1/annual.png",
-      "https://raw.githubusercontent.com/test-iq11/Plan/orion-media/store/2.5.1/designs.png",
-      "https://raw.githubusercontent.com/test-iq11/Plan/orion-media/store/2.5.1/integers.png",
-      "https://raw.githubusercontent.com/test-iq11/Plan/orion-media/store/2.5.1/schedule.png",
-      "https://raw.githubusercontent.com/test-iq11/Plan/orion-media/store/2.5.1/addition.png"
+      "https://raw.githubusercontent.com/test-iq11/Plan/orion-media/store/2.6.0/daily.png",
+      "https://raw.githubusercontent.com/test-iq11/Plan/orion-media/store/2.6.0/annual.png",
+      "https://raw.githubusercontent.com/test-iq11/Plan/orion-media/store/2.6.0/designs.png",
+      "https://raw.githubusercontent.com/test-iq11/Plan/orion-media/store/2.6.0/integers.png",
+      "https://raw.githubusercontent.com/test-iq11/Plan/orion-media/store/2.6.0/schedule.png",
+      "https://raw.githubusercontent.com/test-iq11/Plan/orion-media/store/2.6.0/addition.png"
     ],
     "releaseKeyword": "apk"
   },
