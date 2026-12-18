@@ -93,7 +93,7 @@ def fetch_conditional(repos: Sequence[str],
         ordered = ordered[:budget]
 
     result = dict(cached)
-    new_etags: Dict[str, str] = {}
+    new_etags: Dict[str, str] = dict(etags)
     status: Dict[str, str] = {}
     aborted = 0
 
