@@ -28961,11 +28961,15 @@
     "author": "Skywave22",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/Skywave22/Aero-Pad2/main/docs/screenshots/01-home.jpg",
-      "https://raw.githubusercontent.com/Skywave22/Aero-Pad2/main/docs/screenshots/02-full-pc-control.jpg",
-      "https://raw.githubusercontent.com/Skywave22/Aero-Pad2/main/docs/screenshots/03-gamepad.jpg",
-      "https://raw.githubusercontent.com/Skywave22/Aero-Pad2/main/docs/screenshots/04-layout-editor.jpg",
-      "https://raw.githubusercontent.com/Skywave22/Aero-Pad2/main/docs/screenshots/05-bluetooth-permissions.jpg"
+      "https://raw.githubusercontent.com/TanveerForge/AeroPad/main/docs/screenshots/feature_graphic_1024x500.png",
+      "https://raw.githubusercontent.com/TanveerForge/AeroPad/main/docs/screenshots/playstore_01_desk_1080x1920.png",
+      "https://raw.githubusercontent.com/TanveerForge/AeroPad/main/docs/screenshots/playstore_02_gamepad_1080x1920.png",
+      "https://raw.githubusercontent.com/TanveerForge/AeroPad/main/docs/screenshots/playstore_03_tvremote_1080x1920.png",
+      "https://raw.githubusercontent.com/TanveerForge/AeroPad/main/docs/screenshots/playstore_04_keyboard_1080x1920.png",
+      "https://raw.githubusercontent.com/TanveerForge/AeroPad/main/docs/screenshots/playstore_05_builder_1080x1920.png",
+      "https://raw.githubusercontent.com/TanveerForge/AeroPad/main/docs/screenshots/playstore_06_play_1080x1920.png",
+      "https://raw.githubusercontent.com/TanveerForge/AeroPad/main/docs/screenshots/playstore_07_prefs_1080x1920.png",
+      "https://raw.githubusercontent.com/TanveerForge/AeroPad/main/docs/screenshots/promo_banner_1200x630.png"
     ],
     "releaseKeyword": "apk"
   },
