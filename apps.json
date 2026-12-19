@@ -58683,5 +58683,33 @@
       "https://codeberg.org/cbouvat/saracroche-android/raw/branch/main/metadata/en-US/images/phoneScreenshots/4.png"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "kashmap",
+    "name": "KashMap",
+    "description": "Expenses, investments and 13 asset classes in one net worth. Works offline.",
+    "icon": "https://raw.githubusercontent.com/sibi5161874/Expense-tracker/refs/heads/ui/ocean-slate-minimal/apps/mobile/assets/icon.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/sibi5161874/Expense-tracker",
+    "githubRepo": "sibi5161874/Expense-tracker",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.kashmap.app",
+    "category": "Productivity",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "Sibi V",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/sibi5161874/Expense-tracker/refs/heads/ui/ocean-slate-minimal/store-assets/google-play/feature-graphic.png",
+      "https://raw.githubusercontent.com/sibi5161874/Expense-tracker/refs/heads/ui/ocean-slate-minimal/store-assets/google-play/01-net-worth.png",
+      "https://raw.githubusercontent.com/sibi5161874/Expense-tracker/refs/heads/ui/ocean-slate-minimal/store-assets/google-play/02-quick-add.png",
+      "https://raw.githubusercontent.com/sibi5161874/Expense-tracker/refs/heads/ui/ocean-slate-minimal/store-assets/google-play/03-spending.png",
+      "https://raw.githubusercontent.com/sibi5161874/Expense-tracker/refs/heads/ui/ocean-slate-minimal/store-assets/google-play/04-assets.png",
+      "https://raw.githubusercontent.com/sibi5161874/Expense-tracker/refs/heads/ui/ocean-slate-minimal/store-assets/google-play/05-reports.png"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
