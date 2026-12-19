@@ -59147,5 +59147,26 @@
       "https://raw.githubusercontent.com/Hk-178/dino-runner-extended-/main/assets/screenshots/screenshot-4.jpg"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "formula-racer",
+    "name": "Formula Racer",
+    "description": "Two laps of the Las Vegas Strip Circuit at night against seven rivals. Single player and works offline. Unofficial Android port of the Mindblown browser game.",
+    "icon": "https://raw.githubusercontent.com/RookieEnough/Orion-Data/main/assets/icons/formula-racer.png",
+    "version": "6",
+    "latestVersion": "6",
+    "downloadUrl": "https://github.com/X0D4N/car/releases/download/v6/FormulaRacer-v6.apk",
+    "repoUrl": "https://github.com/X0D4N/car",
+    "githubRepo": "X0D4N/car",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.formularacer.app",
+    "category": "Games",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "X0D4N",
+    "officialSite": "",
+    "screenshots": [],
+    "releaseKeyword": "apk"
   }
 ]
