@@ -59147,5 +59147,81 @@
       "https://raw.githubusercontent.com/Hk-178/dino-runner-extended-/main/assets/screenshots/screenshot-4.jpg"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "krylo",
+    "name": "Krylo",
+    "description": "Krylo Manager — honest file manager and cleaner for Android. No ads, no tracking. Beta: internet only for GitHub update checks.",
+    "icon": "https://raw.githubusercontent.com/Orkxrate/Krylo/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/Orkxrate/Krylo",
+    "githubRepo": "Orkxrate/Krylo",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "it.spaziolibero.app",
+    "category": "Utility",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "Orkxrate",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Orkxrate/Krylo/main/screenshots/01-home.png",
+      "https://raw.githubusercontent.com/Orkxrate/Krylo/main/screenshots/02-files.png",
+      "https://raw.githubusercontent.com/Orkxrate/Krylo/main/screenshots/03-clean.png"
+    ],
+    "releaseKeyword": "apk"
+  },
+  {
+    "id": "peel",
+    "name": "Peel",
+    "description": "Turn any website into a native-like Android app",
+    "icon": "https://raw.githubusercontent.com/mazzz1y/peel/main/metadata/en-US/images/icon.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/mazzz1y/peel",
+    "githubRepo": "mazzz1y/peel",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "wtf.mazy.peel",
+    "category": "Browsers",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "mazzz1y",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/mazzz1y/peel/main/metadata/en-US/images/phoneScreenshots/1.png",
+      "https://raw.githubusercontent.com/mazzz1y/peel/main/metadata/en-US/images/phoneScreenshots/2.png",
+      "https://raw.githubusercontent.com/mazzz1y/peel/main/metadata/en-US/images/phoneScreenshots/3.png",
+      "https://raw.githubusercontent.com/mazzz1y/peel/main/metadata/en-US/images/phoneScreenshots/4.png"
+    ],
+    "releaseKeyword": "apk"
+  },
+  {
+    "id": "fintrack",
+    "name": "FinTrack",
+    "description": "Effortless personal finance tracking with smart SMS auto-detection and real-time balance sync.",
+    "icon": "https://raw.githubusercontent.com/Amaterasu106/FinTrackApp/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/Amaterasu106/FinTrackApp",
+    "githubRepo": "Amaterasu106/FinTrackApp",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.amaterasu.fintrack",
+    "category": "Utility",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "Amaterasu106",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Amaterasu106/FinTrackApp/main/src/images/Screenshot_20261219-113329.png",
+      "https://raw.githubusercontent.com/Amaterasu106/FinTrackApp/main/src/images/Screenshot_20261219-113338.png",
+      "https://raw.githubusercontent.com/Amaterasu106/FinTrackApp/main/src/images/Screenshot_20261219-113325~2.jpg"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
