@@ -2759,7 +2759,7 @@
     "id": "smarttube",
     "name": "SmartTube",
     "description": "SmartTube is a free and open-source advanced media player for Android TVs and TV boxes. It allows you to play content from various public sources ( adfree youtube ) ",
-    "icon": "https://image2url.com/r2/bucket2/images/1766836823292-646448e1-251e-4163-a9e7-aea5625c4a33.png",
+    "icon": "https://raw.githubusercontent.com/yuliskov/SmartTube/refs/heads/master/images/app_icon_downscaled.png",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "https://smarttubeapp.github.io/",
@@ -2771,10 +2771,19 @@
     "size": "Varies",
     "author": "yuliskov",
     "screenshots": [
-      "https://smarttubeapp.github.io/images/screens/smartyoutubetv_screenshot_01.jpg",
-      "https://smarttubeapp.github.io/images/screens/smartyoutubetv_screenshot_02.jpg",
-      "https://smarttubeapp.github.io/images/screens/smartyoutubetv_screenshot_03.jpg",
-      "https://smarttubeapp.github.io/images/screens/smartyoutubetv_screenshot_04.jpg"
+      "https://raw.githubusercontent.com/yuliskov/SmartTube/master/images/browse_home.png",
+      "https://raw.githubusercontent.com/yuliskov/SmartTube/master/images/browse.png",
+      "https://raw.githubusercontent.com/yuliskov/SmartTube/master/images/browse_subscriptions.png",
+      "https://raw.githubusercontent.com/yuliskov/SmartTube/master/images/browse_history.png",
+      "https://raw.githubusercontent.com/yuliskov/SmartTube/master/images/browse_music.png",
+      "https://raw.githubusercontent.com/yuliskov/SmartTube/master/images/search.png",
+      "https://raw.githubusercontent.com/yuliskov/SmartTube/master/images/search_keyboard.png",
+      "https://raw.githubusercontent.com/yuliskov/SmartTube/master/images/video.png",
+      "https://raw.githubusercontent.com/yuliskov/SmartTube/master/images/video_related.png",
+      "https://raw.githubusercontent.com/yuliskov/SmartTube/master/images/video_options.png",
+      "https://raw.githubusercontent.com/yuliskov/SmartTube/master/images/screen.png",
+      "https://raw.githubusercontent.com/yuliskov/SmartTube/master/images/hash_cleared.png",
+      "https://raw.githubusercontent.com/yuliskov/SmartTube/master/images/hash_cleared_small.png"
     ]
   },
   {
@@ -7810,7 +7819,7 @@
     "id": "nagram",
     "name": "Nagram",
     "description": "Third party Telegram Client with tons of features. \nCheck its repo to see all features.\nALSO for LATEST release , join its telegram channel. ",
-    "icon": "https://raw.githubusercontent.com/NextAlone/Nagram/refs/heads/main/TMessagesProj/src/main/res/mipmap-xxxhdpi/ic_launcher_nagram_blue_round.png",
+    "icon": "https://nagram.app/icons/nagram.png",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
@@ -50290,12 +50299,11 @@
     "author": "rudra-th",
     "officialSite": "https://lockin.surge.sh/",
     "screenshots": [
-      "https://raw.githubusercontent.com/rudra-th/lockin/main/docs/screenshots/control.png",
-      "https://raw.githubusercontent.com/rudra-th/lockin/main/docs/screenshots/home.png",
-      "https://raw.githubusercontent.com/rudra-th/lockin/main/docs/screenshots/schedule.png",
-      "https://raw.githubusercontent.com/rudra-th/lockin/main/docs/screenshots/focus.png",
-      "https://raw.githubusercontent.com/rudra-th/lockin/main/docs/screenshots/settings.png",
-      "https://raw.githubusercontent.com/rudra-th/lockin/main/docs/screenshots/progress.png"
+      "https://raw.githubusercontent.com/rudra-th/Lockin/main/docs/store/shots/01-today.png",
+      "https://raw.githubusercontent.com/rudra-th/Lockin/main/docs/store/shots/02-plan.png",
+      "https://raw.githubusercontent.com/rudra-th/Lockin/main/docs/store/shots/03-focus.png",
+      "https://raw.githubusercontent.com/rudra-th/Lockin/main/docs/store/shots/04-screen-time.png",
+      "https://raw.githubusercontent.com/rudra-th/Lockin/main/docs/store/shots/05-you.png"
     ],
     "releaseKeyword": "apk"
   },
