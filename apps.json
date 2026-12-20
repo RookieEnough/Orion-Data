@@ -59738,5 +59738,32 @@
       "https://github.com/user-attachments/assets/fc2870be-a173-4113-8187-4835bd564842"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "lifeos-mobile",
+    "name": "LifeOS",
+    "description": "An offline-first personal productivity app for Android.",
+    "icon": "https://raw.githubusercontent.com/sahillmeer/LifeOS/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/sahillmeer/LifeOS",
+    "githubRepo": "sahillmeer/LifeOS",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "app.lifeos.mobile",
+    "category": "Productivity",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "sahillmeer",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/sahillmeer/LifeOS/main/screenshots/IMG_20261217_204515.png",
+      "https://raw.githubusercontent.com/sahillmeer/LifeOS/main/screenshots/IMG_20261217_202423.jpg",
+      "https://raw.githubusercontent.com/sahillmeer/LifeOS/main/screenshots/IMG_20261217_202435.jpg",
+      "https://raw.githubusercontent.com/sahillmeer/LifeOS/main/screenshots/IMG_20261217_204534.png",
+      "https://raw.githubusercontent.com/sahillmeer/LifeOS/main/screenshots/IMG_20261217_204553.png"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
