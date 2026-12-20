@@ -59660,5 +59660,27 @@
       "https://raw.githubusercontent.com/WirelessAlien/MovieDB/master/fastlane/metadata/android/en-US/images/phoneScreenshots/Screenshot_7.png"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "up-bhulekh-info",
+    "name": "UP Bhulekh Info",
+    "description": "Uttar Pradesh land records in one unofficial app, in simple Hindi: real-time khatauni (record of rights) search by gata/khasra, khata number or khatedaar name, whole-village khatedaar list with easy-to-read khatauni PDF download (total land in hectare and approx bigha), property registration (registry) index search, revenue court cases (vaad/kharij-dakhil), bhu-naksha cadastral map, khasra, circle rates, officer contacts and an area calculator. Data is fetched live from the official UP government portals (upbhulekh.gov.in, igrsup.gov.in, vaad.up.gov.in, upbhunaksha.gov.in). Khatauni shown is an uncertified extract for information only; get a certified copy from CSC/tehsil for official use. Open-source (MIT).",
+    "icon": "https://raw.githubusercontent.com/Vrbx84/up-bhulekh/main/assets/icon.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/Vrbx84/up-bhulekh",
+    "githubRepo": "Vrbx84/up-bhulekh",
+    "releaseKeyword": "apk",
+    "packageName": "com.upbhulekh.app",
+    "category": "Utility",
+    "platform": "Android",
+    "size": "8.42 MB",
+    "author": "Vrbx84",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Vrbx84/up-bhulekh/main/assets/screenshot-khatauni.jpg",
+      "https://raw.githubusercontent.com/Vrbx84/up-bhulekh/main/assets/screenshot-vaad.jpg",
+      "https://raw.githubusercontent.com/Vrbx84/up-bhulekh/main/assets/screenshot-registry.jpg"
+    ]
   }
 ]
