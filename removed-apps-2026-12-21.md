@@ -1,0 +1,93 @@
+# Orion Store: apps removed in the 2026-12-21 AI slop cleanup
+
+89 apps were removed under the new submission rules. If you are the developer of one of these and believe it was a mistake, ping Rookie in the support channel on Discord.
+
+- **Alpha** (`alpha`) by Akashdeepsahu12
+- **Animetrix** (`animetrix`) by jittervpn
+- **Arrow Escape** (`arrowescape`) by sidhant947
+- **Audiomix** (`audiomix`) by Vernon@audiomix
+- **Aurel** (`jellyarr`) by MedRAM-RAM
+- **Aurel** (`aurel`) by MedRAM
+- **Binary Puzzle** (`binarypuzzle`) by sidhant947
+- **Block Sort** (`blocksort`) by sidhant947
+- **BlockBlast** (`blockblast`) by sidhant947
+- **Brixy** (`brixy`) by sidhant947
+- **Bubble Shooter** (`bubbleshooter`) by sidhant947
+- **Cadence-tasks** (`cadence-tasks`) by bobby-99
+- **Cars Client** (`cars-client`) by YTCrystalMC
+- **Chequeen** (`chequeen`) by sidhant947
+- **ClipCaptions** (`clipcaptions`) by controlclips
+- **Color Stack** (`colorstack`) by sidhant947
+- **Colorbook** (`colorbook`) by sidhant947
+- **Colorgram** (`colorgram`) by sidhant947
+- **cue-lancher** (`cue-launcher`) by jaroslav-sazma
+- **Daily Crossword** (`dailycrossword`) by sidhant947
+- **Daily Number** (`dailynumber`) by sidhant947
+- **Daily Word** (`dailyword`) by sidhant947
+- **Drawer** (`drawer`) by EnderDragonEP
+- **Echo Tiles** (`echotiles`) by sidhant947
+- **Einstein's Riddle** (`einsteinriddle`) by sidhant947
+- **Emberbyte** (`emberbyte`) by Khaledbahaaeldin
+- **EyeBlink** (`eyeblink`) by omersusin
+- **Feather Launcher** (`feather-launcher`) by arcbaseproject
+- **Find Words** (`findwords`) by sidhant947
+- **Frost HD Pure V2** (`frost-hd-pure-v2`) by jxhxn-glitched
+- **Frosted HD Dark 2 IconPack From G1itched** (`frosted-hd-dark-2-iconpack-from-g1itched`) by jxhxn-glitched
+- **Gitswift** (`gitswift`) by shreyagarwal72
+- **Goose** (`goose`) by sidhant947
+- **Hue Sort** (`huesort`) by sidhant947
+- **Hue Spill** (`huespill`) by sidhant947
+- **Jigsaw** (`jigsaw`) by sidhant947
+- **Kakuro** (`kakuro`) by sidhant947
+- **Konnect Tv** (`konnect-tv`) by yashoncode
+- **Learn Math** (`learnmath`) by sidhant947
+- **LegionDock** (`legiondock`) by ttabouch12
+- **Ll Studio** (`ll-studio`) by p2labelstudio
+- **Ludo** (`ludo`) by sidhant947
+- **Mahjong Solitaire** (`mahjong`) by sidhant947
+- **Match3** (`match3`) by sidhant947
+- **Matrix Puzzle** (`matrixpuzzle`) by sidhant947
+- **Merks** (`merks`) by Silvertax
+- **mi. Browser** (`mi-browser`) by jleescy
+- **mi. Budget** (`mi-budget`) by jleescy
+- **mi. Notes** (`mi-notes`) by jleescy
+- **mi. Sports** (`mi-sports`) by jleescy
+- **mi. Weather** (`mi-weather`) by jleescy
+- **Mise** (`mise`) by Asta39
+- **Misty Cube** (`mistycube`) by sidhant947
+- **Mono Calculator** (`mono-calculator`) by yostevenisthegoat
+- **Monohop** (`monohop`) by sidhant947
+- **NetherFlow** (`netherflow`) by volodya-rua
+- **Nonogram** (`nonogram`) by sidhant947
+- **One Line** (`oneline`) by sidhant947
+- **One Pair App** (`one-pair-app`) by ssuvamm
+- **open dock** (`open-dock`) by RDK456
+- **Open Download Manager** (`1-download-manager`) by RDK456
+- **Path** (`path`) by sidhant947
+- **Pipes** (`pipes`) by sidhant947
+- **Prism Tv** (`prism-tv`) by ssuvamm
+- **Puzzle** (`puzzle`) by sidhant947
+- **Queens** (`queens`) by sidhant947
+- **Quran Tajweed Android** (`quran-tajweed-android`) by ksa402
+- **Runny** (`runny`) by sidhant947
+- **Sanketa** (`sanketa`) by ankitjha67
+- **Scoreology** (`scoreology`) by ChickenMyBobbers
+- **Screw Jam** (`screwjam`) by sidhant947
+- **Shikaku** (`shikaku`) by sidhant947
+- **Simbridge** (`simbridge`) by ttabouch12
+- **Slitherlink** (`slitherlink`) by sidhant947
+- **Speech** (`speech`) by rootLocalGhost
+- **SumBuddy** (`sumbuddy`) by akhilux-design
+- **Surf** (`surf`) by cerels
+- **Tacet** (`tacet`) by rootLocalGhost
+- **TachiRedo** (`tachiredo`) by RDK456
+- **Tartan** (`tartan`) by sanjinpepic
+- **Tents** (`tents`) by sidhant947
+- **Triple Match** (`triplematch`) by sidhant947
+- **Trove** (`trove`) by arcbaseproject
+- **Tuikio** (`tuikio`) by ilker-binzet
+- **TuneTable** (`tunetable`) by darkvoidz
+- **Water Sort** (`watersort`) by sidhant947
+- **Zeph Player** (`zeph-player`) by Hyperjoker2511
+- **Zpic Launcher** (`zpic-launcher`) by SAKTHIVEL280
+- **ZYVOR** (`zyvor`) by akhilpal312-debug
