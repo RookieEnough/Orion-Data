@@ -27003,7 +27003,7 @@
     "id": "nagramxf",
     "name": "NagramXF",
     "description": "Nagram XF is a feature-rich fork of Nagram X, bringing together additional enhancements and customization options for Telegram on Android. It incorporates many features from popular Telegram clients and projects, including exteraGram, AyuGram, Cherrygram, and OctoGram.\n\nBuilt with a focus on extending the Telegram experience, Nagram XF provides an alternative client for users who want additional functionality beyond the standard Telegram app.",
-    "icon": "https://raw.githubusercontent.com/Azt36/Orion-Store-assets-repo/refs/heads/main/Nagram%20XF/IMG_20260929_155859_617.jpg",
+    "icon": "https://raw.githubusercontent.com/Keeperorowner/NagramXF/9be49a2c8edb6f662ef8ca9e4a28fe7a62bf5dac/TMessagesProj/src/main/res/mipmap-xxxhdpi/ic_launcher_nxf_duet.png",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
@@ -30102,7 +30102,7 @@
     "id": "rigby-launcher",
     "name": "rigby launcher",
     "description": "free native Linux among us launcher, with many versions",
-    "icon": "https://cdn.discordapp.com/attachments/1401987157517930637/1555864409253879858/cdfa751e-5ca7-4717-8c25-107442b991a6.png?backend=b2&ex=6ad72b25&is=6ad5d9a5&hm=357d97b470e5a1b32791c4913a3849dc46dd324496ab2b6115335c3ed2f23ef0&",
+    "icon": "https://raw.githubusercontent.com/pileton/rigby-launcher/refs/heads/main/packaging/appimage/rigby-launcher.svg",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "https://github.com/pileton/rigby-launcher/releases/tag/release_0.7",
@@ -50354,11 +50354,13 @@
     "author": "theandroidlord",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/theandroidlord/Android-Workspace/main/screenshots/01-home.jpg",
-      "https://raw.githubusercontent.com/theandroidlord/Android-Workspace/main/screenshots/02-drawer.jpg",
-      "https://raw.githubusercontent.com/theandroidlord/Android-Workspace/main/screenshots/03-model-picker.jpg",
-      "https://raw.githubusercontent.com/theandroidlord/Android-Workspace/main/screenshots/04-chat-swarm.jpg",
-      "https://raw.githubusercontent.com/theandroidlord/Android-Workspace/main/screenshots/05-swarm-roster.jpg"
+      "https://raw.githubusercontent.com/theandroidlord/Android-Workspace/main/screenshots/01-chat.jpg",
+      "https://raw.githubusercontent.com/theandroidlord/Android-Workspace/main/screenshots/02-engines.jpg",
+      "https://raw.githubusercontent.com/theandroidlord/Android-Workspace/main/screenshots/03-todo.jpg",
+      "https://raw.githubusercontent.com/theandroidlord/Android-Workspace/main/screenshots/04-terminal.jpg",
+      "https://raw.githubusercontent.com/theandroidlord/Android-Workspace/main/screenshots/05-live-voice.jpg",
+      "https://raw.githubusercontent.com/theandroidlord/Android-Workspace/main/screenshots/06-voice-dock.jpg",
+      "https://raw.githubusercontent.com/theandroidlord/Android-Workspace/main/screenshots/07-ecosystem-pill.jpg"
     ],
     "releaseKeyword": "apk"
   },
@@ -55118,7 +55120,7 @@
     "id": "shuttle",
     "name": "shuttle",
     "description": "A lightweight Android VPN client for OpenVPN, WireGuard and AmneziaWG.",
-    "icon": "https://raw.githubusercontent.com/meishah/shuttle/main/icon.png",
+    "icon": "https://raw.githubusercontent.com/meishah/shuttle/main/shuttle-icon-correct.png",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
@@ -56275,11 +56277,11 @@
     "author": "nemesismr008",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/nemesismr008/JARVIS-AI-Android/main/docs/screenshots/01-hud.jpg",
-      "https://raw.githubusercontent.com/nemesismr008/JARVIS-AI-Android/main/docs/screenshots/02-neural-core.jpg",
-      "https://raw.githubusercontent.com/nemesismr008/JARVIS-AI-Android/main/docs/screenshots/03-voice-engine.jpg",
-      "https://raw.githubusercontent.com/nemesismr008/JARVIS-AI-Android/main/docs/screenshots/04-voice-wake.jpg",
-      "https://raw.githubusercontent.com/nemesismr008/JARVIS-AI-Android/main/docs/screenshots/05-security-maintenance.jpg"
+      "https://raw.githubusercontent.com/nemesismr008/JARVIS-AI-Android/main/docs/screenshots/v9-01-hud.jpg",
+      "https://raw.githubusercontent.com/nemesismr008/JARVIS-AI-Android/main/docs/screenshots/v9-02-neural.jpg",
+      "https://raw.githubusercontent.com/nemesismr008/JARVIS-AI-Android/main/docs/screenshots/v9-03-system.jpg",
+      "https://raw.githubusercontent.com/nemesismr008/JARVIS-AI-Android/main/docs/screenshots/v9-04-voice.jpg",
+      "https://raw.githubusercontent.com/nemesismr008/JARVIS-AI-Android/main/docs/screenshots/v9-05-orb.jpg"
     ],
     "releaseKeyword": "apk"
   },
