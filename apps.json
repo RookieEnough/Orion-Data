@@ -59683,5 +59683,85 @@
       "https://raw.githubusercontent.com/WirelessAlien/MovieDB/master/fastlane/metadata/android/en-US/images/phoneScreenshots/Screenshot_7.png"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "jadwali",
+    "name": "جدولي المدرسي (Jadwali)",
+    "description": "أنشئ جدول المدرسة حسب إتاحة المعلمين، وراجع التعارضات، واطبع الجداول وتقارير النصاب الملوّنة دون إنترنت. Plan and print school timetables and workload reports offline.",
+    "icon": "https://raw.githubusercontent.com/ALI-IQ12/tabel/orion-jadwali-v1.31.16/assets/app_icon/jadwali_icon_06.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/ALI-IQ12/tabel",
+    "githubRepo": "ALI-IQ12/tabel",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "iq.school.timetable",
+    "category": "Education",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "ALI-IQ12",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/ALI-IQ12/tabel/orion-jadwali-v1.31.15/store/v1.31.15/01-home.png",
+      "https://raw.githubusercontent.com/ALI-IQ12/tabel/orion-jadwali-v1.31.15/store/v1.31.15/03-full-model-1.png",
+      "https://raw.githubusercontent.com/ALI-IQ12/tabel/orion-jadwali-v1.31.16/docs/1.31.16/screens/01-week.png",
+      "https://raw.githubusercontent.com/ALI-IQ12/tabel/orion-jadwali-v1.31.16/docs/1.31.16/screens/05-periods.png",
+      "https://raw.githubusercontent.com/ALI-IQ12/tabel/orion-jadwali-v1.31.16/docs/1.31.16/screens/07-mobile.png",
+      "https://raw.githubusercontent.com/ALI-IQ12/tabel/orion-jadwali-v1.31.16/docs/1.31.16/screens/04-search.png",
+      "https://raw.githubusercontent.com/ALI-IQ12/tabel/orion-jadwali-v1.31.16/docs/1.31.16/screens/09-teachers.png"
+    ],
+    "releaseKeyword": "apk"
+  },
+  {
+    "id": "open-headunit",
+    "name": "Open Headunit",
+    "description": "Headunit App for displaying Android Auto and Apple CarPlay ( It works velamaps and YouTube morphe) ",
+    "icon": "https://raw.githubusercontent.com/andreknieriem/open-headunit/refs/heads/main/app/src/main/ic_launcher-playstore.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/andreknieriem/open-headunit?hl=pt-BR",
+    "githubRepo": "andreknieriem/open-headunit?hl=pt-BR",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.andrerinas.headunitrevived",
+    "category": "Utility",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "andreknieriem",
+    "officialSite": "",
+    "screenshots": [
+      "https://github.com/user-attachments/assets/579b7b03-23e0-4eda-a05d-c51d28a72113",
+      "https://github.com/user-attachments/assets/6ed31626-480e-404f-ba7a-753b14230a02",
+      "https://github.com/user-attachments/assets/ce67584e-fcf6-4308-b11a-116780df47f7",
+      "https://github.com/user-attachments/assets/fc2870be-a173-4113-8187-4835bd564842"
+    ],
+    "releaseKeyword": "apk"
+  },
+  {
+    "id": "hin-ria-rpg",
+    "name": "Hinária-RPG ",
+    "description": "An indie RPG game created by a crazy guy who thinks he's a programmer but only makes silly games, that's me lol and also, \"Hinária\" is just one of my projects.",
+    "icon": "https://raw.githubusercontent.com/YokiPJ/Yk/main/hinaria/versions/v12-vilarrubra-real/tools/hinaria_icon_selected_1024.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/YokiPJ/Yk",
+    "githubRepo": "YokiPJ/Yk",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "br.com.hinaria.rpg",
+    "category": "Games",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "YokiPJ",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/YokiPJ/Yk/main/hinaria/studio/scenery/01-vilarrubra.png",
+      "https://raw.githubusercontent.com/YokiPJ/Yk/main/hinaria/studio/scenery/02-ponte-velha.png",
+      "https://raw.githubusercontent.com/YokiPJ/Yk/main/hinaria/studio/scenery/03-clareira.png"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
