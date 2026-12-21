@@ -57787,5 +57787,85 @@
       "https://imagetourl.cloud/zr5v1t4mbzjb.jpg"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "warpscout-android",
+    "name": "Warpscout Android",
+    "description": "🛰️ Independent Android app based on the WarpScout CLI for local Cloudflare WARP endpoint scanning.",
+    "icon": "https://raw.githubusercontent.com/openwarpkit/warpscout-android/android/android/app/src/main/res/drawable-nodpi/warpscout_cloud.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/openwarpkit/warpscout-android",
+    "githubRepo": "openwarpkit/warpscout-android",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "io.github.openwarpkit.warpscout",
+    "category": "Utility",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "openwarpkit",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/openwarpkit/warpscout-android/android/docs/screenshots/dark/scan.png",
+      "https://raw.githubusercontent.com/openwarpkit/warpscout-android/android/docs/screenshots/dark/best-endpoint.png",
+      "https://raw.githubusercontent.com/openwarpkit/warpscout-android/android/docs/screenshots/dark/onboarding.png",
+      "https://raw.githubusercontent.com/openwarpkit/warpscout-android/android/docs/screenshots/dark/progress.png",
+      "https://raw.githubusercontent.com/openwarpkit/warpscout-android/android/docs/screenshots/dark/history.png",
+      "https://raw.githubusercontent.com/openwarpkit/warpscout-android/android/docs/screenshots/dark/tools.png",
+      "https://raw.githubusercontent.com/openwarpkit/warpscout-android/android/docs/screenshots/dark/settings.png"
+    ],
+    "releaseKeyword": "apk"
+  },
+  {
+    "id": "obsidian-music",
+    "name": "Obsidian Music",
+    "description": "🌌 Obsidian Music: A premium, beautifully crafted local music player for Android. Built with Jetpack Compose, ExoPlayer, and stunning modern aesthetics🎧✨",
+    "icon": "https://raw.githubusercontent.com/Varun7009/Obsidian-Music/main/Preview/obsidian.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/Varun7009/Obsidian-Music",
+    "githubRepo": "Varun7009/Obsidian-Music",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.varun.obsidian",
+    "category": "Music",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "Varun7009",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Varun7009/Obsidian-Music/main/Preview/Player.jpg",
+      "https://raw.githubusercontent.com/Varun7009/Obsidian-Music/main/Preview/Lyrics.jpg",
+      "https://raw.githubusercontent.com/Varun7009/Obsidian-Music/main/Preview/Pill.jpg",
+      "https://raw.githubusercontent.com/Varun7009/Obsidian-Music/main/Preview/obsidian.png"
+    ],
+    "releaseKeyword": "apk"
+  },
+  {
+    "id": "com.dubtonic.app.debug",
+    "name": "DubTonic",
+    "description": "Android music player that treats Subsonic, YouTube Music and on-device files as one library.",
+    "icon": "https://raw.githubusercontent.com/atomxkc-drold/DubTonic/main/docs/icon.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/atomxkc-drold/DubTonic",
+    "githubRepo": "atomxkc-drold/DubTonic",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.dubtonic.app.debug",
+    "category": "Music",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "atomxkc-drold",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/atomxkc-drold/DubTonic/main/docs/screens/home-dark-amber.jpg",
+      "https://raw.githubusercontent.com/atomxkc-drold/DubTonic/main/docs/screens/now-playing-dark.jpg",
+      "https://raw.githubusercontent.com/atomxkc-drold/DubTonic/main/docs/screens/home-light-storage.jpg"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
