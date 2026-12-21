@@ -4056,7 +4056,7 @@
     "githubRepo": "",
     "gitlabRepo": "Atharok/BtRemote",
     "gitlabDomain": "gitlab.com",
-    "packageName": "",
+    "packageName": "com.atharok.btremote",
     "category": "Utility",
     "platform": "Android",
     "size": "Varies",
@@ -35483,7 +35483,7 @@
     "id": "ibridge",
     "name": "iBridge",
     "description": "Connect your Android device and iPhone through USB with iBridge — a bridge between two ecosystems. Explore iPhone system information, browse photos and files, manage custom ringtones, handle app installations and backups, and access additional device utilities, all from a modern Material 3 interface. A guided connection wizard makes getting started simple, while dedicated tools bring essential iPhone management features directly to Android.",
-    "icon": "https://raw.githubusercontent.com/adammg-tech/iBridge/refs/heads/master/metadata/icon.png",
+    "icon": "https://raw.githubusercontent.com/adammg-tech/iBridge/refs/heads/master/fastlane/metadata/android/en-US/images/icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "https://github.com/adammg-tech/iBridge",
@@ -53532,9 +53532,9 @@
     "author": "jhaa2k",
     "officialSite": "",
     "screenshots": [
-      "https://i.postimg.cc/C1q6rfrD/IMG-20261213-223600.jpg",
-      "https://i.postimg.cc/XJCD1y1d/IMG-20261213-223524.jpg",
-      "https://i.postimg.cc/qR3ZDCDx/IMG-20261213-223401.jpg"
+      "https://raw.githubusercontent.com/jhaa2k/Typolab/976b4442548a553c73c16278cfb6e97f85a444bd/docs/screenshots/01-editor-layers.png",
+      "https://raw.githubusercontent.com/jhaa2k/Typolab/976b4442548a553c73c16278cfb6e97f85a444bd/docs/screenshots/02-text-presets.png",
+      "https://raw.githubusercontent.com/jhaa2k/Typolab/976b4442548a553c73c16278cfb6e97f85a444bd/docs/screenshots/03-position-nudge.png"
     ],
     "releaseKeyword": "apk"
   },
