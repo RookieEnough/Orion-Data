@@ -57897,5 +57897,33 @@
       "https://raw.githubusercontent.com/9vsv6/Harbor/beta-branch/docs/media/themes.png"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "cars-client",
+    "name": "Cars Client",
+    "description": "Launcher, updater and save manager for the fan-patched Cars: Fast as Lightning on modern Android and Wear OS. Unofficial fan project.",
+    "icon": "https://raw.githubusercontent.com/YTCrystalMC/cars-client/main/grafika/k_kolo.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/YTCrystalMC/cars-client",
+    "githubRepo": "YTCrystalMC/cars-client",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "codebergRepo": "",
+    "packageName": "com.crystalmc.carsclient",
+    "category": "Games",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "YTCrystalMC",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/YTCrystalMC/cars-client/main/screenshots/1_start.png",
+      "https://raw.githubusercontent.com/YTCrystalMC/cars-client/main/screenshots/2_versions.png",
+      "https://raw.githubusercontent.com/YTCrystalMC/cars-client/main/screenshots/3_display.png",
+      "https://raw.githubusercontent.com/YTCrystalMC/cars-client/main/screenshots/4_saves.png",
+      "https://raw.githubusercontent.com/YTCrystalMC/cars-client/main/screenshots/5_appearance.png"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
