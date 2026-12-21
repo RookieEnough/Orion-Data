@@ -14,8 +14,8 @@
   "storeDownloadUrl": "https://github.com/RookieEnough/Orion-Store/releases/download/3.5.8/app-release.apk",
   "storeBeta": {
     "enabled": true,
-    "latestVersion": "3.5.9-beta.1",
-    "downloadUrl": "https://github.com/RookieEnough/Orion-Store/releases/download/3.5.9-beta.1/app-release.apk",
+    "latestVersion": "3.5.9-beta.2",
+    "downloadUrl": "https://github.com/RookieEnough/Orion-Store/releases/download/3.5.9-beta.2/app-release.apk",
     "notesUrl": "https://github.com/RookieEnough/Orion-Store/releases/tag/3.5.9-beta.1"
   },
   "supportEmail": "orionstoredev@gmail.com",
