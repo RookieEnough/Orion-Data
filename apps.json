@@ -57867,5 +57867,35 @@
       "https://raw.githubusercontent.com/atomxkc-drold/DubTonic/main/docs/screens/home-light-storage.jpg"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "harbor-android",
+    "name": "Harbor",
+    "description": "Official community continuation of Harbor's vision",
+    "icon": "https://raw.githubusercontent.com/9vsv6/Harbor/refs/heads/android/src-tauri/icons/128x128.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/9vsv6/Harbor",
+    "githubRepo": "9vsv6/Harbor",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "codebergRepo": "",
+    "packageName": "app.harbor.android",
+    "category": "Media",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "9vsv6",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/9vsv6/Harbor/beta-branch/docs/media/detail.png",
+      "https://raw.githubusercontent.com/9vsv6/Harbor/beta-branch/docs/media/discover.png",
+      "https://raw.githubusercontent.com/9vsv6/Harbor/beta-branch/docs/media/player.png",
+      "https://raw.githubusercontent.com/9vsv6/Harbor/beta-branch/docs/media/live-tv.png",
+      "https://raw.githubusercontent.com/9vsv6/Harbor/beta-branch/docs/media/multiview.png",
+      "https://raw.githubusercontent.com/9vsv6/Harbor/beta-branch/docs/media/together.jpg",
+      "https://raw.githubusercontent.com/9vsv6/Harbor/beta-branch/docs/media/themes.png"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
