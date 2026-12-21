@@ -57620,5 +57620,87 @@
       "https://raw.githubusercontent.com/DeveshTone/Dexor/main/screenshots/compilation_modes.png"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "fluentflow",
+    "name": "FluentFlow",
+    "description": "Fast, offline-first Android voice dictation & text polishing powered by Rust, local Whisper, Gemma/Qwen & Material You (Jetpack Compose)",
+    "icon": "https://github.com/ItzPhantomm/FluentFlow/raw/main/branding/renders/fluentflow-mark.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/ItzPhantomm/FluentFlow.git",
+    "githubRepo": "ItzPhantomm/FluentFlow",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.fluentflow.app",
+    "category": "Utility",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "ItzPhantomm",
+    "officialSite": "",
+    "screenshots": [
+      "https://cdn.discordapp.com/attachments/1584099592079802398/1584195489878909060/Screenshot_2026-12-20-18-36-41-166_com.fluentflow.app.jpg?ex=6b292485&is=6b27d305&hm=2b11f21076635eae723f07f029584d7388c62fb49b03389e2bc9da7486d03904&",
+      "https://cdn.discordapp.com/attachments/1584099592079802398/1584195494995820554/Screenshot_2026-12-20-18-36-36-776_com.fluentflow.app.jpg?ex=6b292486&is=6b27d306&hm=aed00bfaa67dc1aba6539e1da795cf62dbd33bddac3c170080b8d91a935dcd56&",
+      "https://cdn.discordapp.com/attachments/1584099592079802398/1584195500364664995/Screenshot_2026-12-20-18-36-11-305_com.fluentflow.app.jpg?ex=6b292488&is=6b27d308&hm=41b51234aa95b9ab7b5527d8831176c092cd32af02c4d97b1c3fb28aac8005b6&"
+    ],
+    "releaseKeyword": "apk"
+  },
+  {
+    "id": "alcancia-android17",
+    "name": "Alcancia Android17",
+    "description": "App personal de ahorro y alcancía diseñada con Material You (Material Design 3). Define metas, registra depósitos y retiros, y sigue tu progreso de forma sencilla. Incluye funciones opcionales con IA usando tu propia API key de Gemini (BYOK).\nPersonal savings and piggy bank tracker built with Material You (Material Design 3). Set savings goals, log deposits and withdrawals, and track your progress cleanly. Optional AI features support bringing your own Gemini API key (BYOK).",
+    "icon": "https://raw.githubusercontent.com/brayandavidvd-ship-it/Alcancia-android17/main/fastlane/metadata/android/en-US/images/icon.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/brayandavidvd-ship-it/Alcancia-android17",
+    "githubRepo": "brayandavidvd-ship-it/Alcancia-android17",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "io.github.brayandavidvd_ship_it.alcancia",
+    "category": "Utility",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "brayanpixelxo",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/brayandavidvd-ship-it/Alcancia-android17/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+      "https://raw.githubusercontent.com/brayandavidvd-ship-it/Alcancia-android17/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
+      "https://raw.githubusercontent.com/brayandavidvd-ship-it/Alcancia-android17/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png",
+      "https://raw.githubusercontent.com/brayandavidvd-ship-it/Alcancia-android17/main/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png",
+      "https://raw.githubusercontent.com/brayandavidvd-ship-it/Alcancia-android17/main/fastlane/metadata/android/en-US/images/phoneScreenshots/5.png"
+    ],
+    "releaseKeyword": "apk"
+  },
+  {
+    "id": "http-shortcuts",
+    "name": "HTTP Shortcuts",
+    "description": "Android app to create home screen shortcuts that trigger arbitrary HTTP requests and more",
+    "icon": "https://raw.githubusercontent.com/Waboodoo/HTTP-Shortcuts/develop/metadata/en-US/images/icon.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/Waboodoo/HTTP-Shortcuts",
+    "githubRepo": "Waboodoo/HTTP-Shortcuts",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "ch.rmy.android.http_shortcuts.shelltemplate",
+    "category": "Utility",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "Waboodoo",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Waboodoo/HTTP-Shortcuts/develop/metadata/en-US/images/phoneScreenshots/1.png",
+      "https://raw.githubusercontent.com/Waboodoo/HTTP-Shortcuts/develop/metadata/en-US/images/phoneScreenshots/2.png",
+      "https://raw.githubusercontent.com/Waboodoo/HTTP-Shortcuts/develop/metadata/en-US/images/phoneScreenshots/3.png",
+      "https://raw.githubusercontent.com/Waboodoo/HTTP-Shortcuts/develop/metadata/en-US/images/phoneScreenshots/4.png",
+      "https://raw.githubusercontent.com/Waboodoo/HTTP-Shortcuts/develop/metadata/en-US/images/phoneScreenshots/5.png",
+      "https://raw.githubusercontent.com/Waboodoo/HTTP-Shortcuts/develop/metadata/en-US/images/phoneScreenshots/6.png",
+      "https://raw.githubusercontent.com/Waboodoo/HTTP-Shortcuts/develop/metadata/en-US/images/phoneScreenshots/7.png",
+      "https://raw.githubusercontent.com/Waboodoo/HTTP-Shortcuts/develop/metadata/en-US/images/phoneScreenshots/8.png"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
