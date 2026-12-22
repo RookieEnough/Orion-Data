@@ -626,9 +626,14 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         print(f"conditional refresh of {len(gh_repos):,} GitHub repos")
         history, new_etags, status = fetch_conditional(
             gh_repos, history, etags, token, workers=args.workers, limit=args.limit)
+        # Keep ETags for repos this run deferred: writing only the fetched
+        # subset made the rest cold again next run, so the 900-request
+        # budget ping-ponged and the deferred tail never converged.
+        merged_etags = {r: etags[r] for r in gh_repos if r in etags}
+        merged_etags.update(new_etags)
         os.makedirs(os.path.dirname(state_path), exist_ok=True)
         with open(state_path, "w", encoding="utf-8") as handle:
-            json.dump(new_etags, handle, sort_keys=True)
+            json.dump(merged_etags, handle, sort_keys=True)
         changed = [r for r in gh_repos if status.get("200") and r not in etags]
         if args.graphql and token and changed:
             print(f"graphql refresh for {len(changed):,} changed repos")
