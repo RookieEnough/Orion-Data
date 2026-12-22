@@ -58114,5 +58114,85 @@
       "https://raw.githubusercontent.com/imanitrajput/SlateDrive/main/docs/assets/Screenshot_20261221_182535_SlateDrive.jpg"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "bitchord-tv",
+    "name": "BitChord",
+    "description": "BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music",
+    "icon": "https://raw.githubusercontent.com/kushagrasinghx/BitChord/main/app/src/main/ic_launcher-playstore.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/kushagrasinghx/BitChord",
+    "githubRepo": "kushagrasinghx/BitChord",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.music.bitchord.tv",
+    "category": "Music",
+    "platform": "TV",
+    "size": "Varies",
+    "author": "kushagrasinghx",
+    "officialSite": "",
+    "screenshots": [
+      "https://i.ibb.co/bjLqB8KW/screenshot.png",
+      "https://i.ibb.co/tMR9KdjG/screenshot2.png",
+      "https://i.ibb.co/Tx6HQZTk/screenshot3.png"
+    ],
+    "releaseKeyword": "tv"
+  },
+  {
+    "id": "dragon-launcher",
+    "name": "Dragon Launcher",
+    "description": "Fast Gesture based android launcher",
+    "icon": "https://raw.githubusercontent.com/Elnix90/Dragon-Launcher/main/fastlane/metadata/android/en-US/images/icon.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/Elnix90/Dragon-Launcher",
+    "githubRepo": "Elnix90/Dragon-Launcher",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "org.elnix.dragonlauncher",
+    "category": "Customization",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "Elnix90",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Elnix90/Dragon-Launcher/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+      "https://raw.githubusercontent.com/Elnix90/Dragon-Launcher/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
+      "https://raw.githubusercontent.com/Elnix90/Dragon-Launcher/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png",
+      "https://raw.githubusercontent.com/Elnix90/Dragon-Launcher/main/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png",
+      "https://raw.githubusercontent.com/Elnix90/Dragon-Launcher/main/fastlane/metadata/android/en-US/images/phoneScreenshots/5.png",
+      "https://raw.githubusercontent.com/Elnix90/Dragon-Launcher/main/fastlane/metadata/android/en-US/images/phoneScreenshots/6.png",
+      "https://raw.githubusercontent.com/Elnix90/Dragon-Launcher/main/fastlane/metadata/android/en-US/images/phoneScreenshots/7.png",
+      "https://raw.githubusercontent.com/Elnix90/Dragon-Launcher/main/fastlane/metadata/android/en-US/images/phoneScreenshots/8.png"
+    ],
+    "releaseKeyword": "apk"
+  },
+  {
+    "id": "navit",
+    "name": "Navit",
+    "description": "Open-source (GPL v2) modular car-navigation and turn-by-turn routing software for Android and multiple OSes, built around its own LPA* routing engine. Supports OpenStreetMap, Grosser Reiseplaner, and Garmin maps (in progress), vector rendering, POI support, voice directions in 70+ languages, and GPS positioning via device sensors, files/ports, or gpsd.",
+    "icon": "https://raw.githubusercontent.com/navit-gps/navit/trunk/fastlane/metadata/android/en-US/images/icon.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/navit-gps/navit",
+    "githubRepo": "navit-gps/navit",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "org.navitproject.navit",
+    "category": "Utility",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "navit-gps",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/navit-gps/navit/trunk/fastlane/metadata/android/en-US/images/phoneScreenshots/3_en-US.jpeg",
+      "https://raw.githubusercontent.com/navit-gps/navit/trunk/fastlane/metadata/android/en-US/images/phoneScreenshots/4_en-US.jpeg",
+      "https://raw.githubusercontent.com/navit-gps/navit/trunk/fastlane/metadata/android/en-US/images/phoneScreenshots/5_en-US.jpeg"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
