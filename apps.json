@@ -2763,7 +2763,7 @@
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "https://github.com/yuliskov/SmartTube",
-    "repoUrl": "https://smarttubeapp.github.io/",
+    "repoUrl": "https://github.com/yuliskov/SmartTube",
     "githubRepo": "https://github.com/yuliskov/SmartTube",
     "packageName": "",
     "category": "Media",
@@ -7570,7 +7570,7 @@
     "icon": "https://gamenative.app/ic_launcher-playstore.png",
     "version": "Latest",
     "latestVersion": "Latest",
-    "downloadUrl": "#",
+    "downloadUrl": "https://github.com/utkarshdalal/GameNative/releases/",
     "repoUrl": "https://github.com/utkarshdalal/GameNative",
     "githubRepo": "utkarshdalal/GameNative",
     "gitlabRepo": "",
@@ -33317,7 +33317,7 @@
   },
   {
     "id": "continuum-explorer-memories",
-    "name": "Continuum Explorer Memories",
+    "name": "Memories Explorer",
     "description": "Memories Explorer\n\nMultifunctional filemanager, for working with your files or just to play your media!\nWorks with tablets, desktops and phones. UI Adapts to your device screen.\n\nNote: This project was originally forked from troikoss / Continuum Explorer, but now it works as standalone. Old name for this app was Continuum Explorer Memories and new name is Memories Explorer\n\n\nKey Features:\nMultimedia:\n- Video player\n- Picture viewer\n- Audio player\n- PDF Viewer\n\nFile managament:\n- Internal text editor\n- Tabs & Multi-Window: Support for advanced multitasking.\n- Drag-and-Drop: Seamlessly move data between apps and windows.\n- Full Peripheral Support: Native mouse support (including right-click context menus) and standard Windows-style keyboard shortcuts.\n- Responsive Design: A UI that dynamically adapts to any screen or window dimensions.\n- Archive Support: Integrated .zip viewer\n- Network storage managment\n- Game Save Manager\n- Shizuku privilege\n- Termux privilege\n- Formatting tool\n\nThemes:\n- Custom theme packs\n- Customizable tab bar background\n- Customizable UI",
     "icon": "https://github.com/johakovi/Continuum-Explorer-Memories/raw/master/metadata/en-US/icon.png",
     "version": "Latest",
@@ -33334,14 +33334,14 @@
     "author": "johakovi",
     "officialSite": "",
     "screenshots": [
-      "https://github.com/johakovi/Continuum-Explorer-Memories/raw/master/metadata/en-US/images/1.jpg",
-      "https://github.com/johakovi/Continuum-Explorer-Memories/raw/master/metadata/en-US/images/2.jpg",
-      "https://github.com/johakovi/Continuum-Explorer-Memories/raw/master/metadata/en-US/images/3.jpg",
-      "https://github.com/johakovi/Continuum-Explorer-Memories/raw/master/metadata/en-US/images/4.jpg",
-      "https://github.com/johakovi/Continuum-Explorer-Memories/raw/master/metadata/en-US/images/5.jpg",
-      "https://github.com/johakovi/Continuum-Explorer-Memories/raw/master/metadata/en-US/images/6.jpg",
-      "https://github.com/johakovi/Continuum-Explorer-Memories/raw/master/metadata/en-US/images/7.jpg",
-      "https://github.com/johakovi/Continuum-Explorer-Memories/raw/master/metadata/en-US/images/8.jpg"
+      "https://github.com/johakovi/Continuum-Explorer-Memories/raw/master/metadata/com.troikoss.continuum_explorer_memories/en-US/images/phoneScreenshots/1.jpg",
+      "https://github.com/johakovi/Continuum-Explorer-Memories/raw/master/metadata/com.troikoss.continuum_explorer_memories/en-US/images/phoneScreenshots/2.jpg",
+      "https://github.com/johakovi/Continuum-Explorer-Memories/raw/master/metadata/com.troikoss.continuum_explorer_memories/en-US/images/phoneScreenshots/3.jpg",
+      "https://github.com/johakovi/Continuum-Explorer-Memories/raw/master/metadata/com.troikoss.continuum_explorer_memories/en-US/images/phoneScreenshots/4.jpg",
+      "https://github.com/johakovi/Continuum-Explorer-Memories/raw/master/metadata/com.troikoss.continuum_explorer_memories/en-US/images/phoneScreenshots/7.jpg",
+      "https://github.com/johakovi/Continuum-Explorer-Memories/raw/master/metadata/com.troikoss.continuum_explorer_memories/en-US/images/tenInchScreenshots/1.jpg",
+      "https://github.com/johakovi/Continuum-Explorer-Memories/raw/master/metadata/com.troikoss.continuum_explorer_memories/en-US/images/tenInchScreenshots/3.jpg",
+      "https://github.com/johakovi/Continuum-Explorer-Memories/raw/master/metadata/com.troikoss.continuum_explorer_memories/en-US/images/tenInchScreenshots/7.jpg"
     ],
     "releaseKeyword": "apk"
   },
@@ -35932,7 +35932,7 @@
   {
     "id": "ehsaanplay",
     "name": "Ehsaanplay",
-    "description": "NO MORE HUSTLE TO FIND YOUR FAVOURITE MOVIES AND SERIES WHEN SETTING IN FRONT OF THE TV AT WEEKENDS. \n\nWEBAPP- ehsaanplay.ai.studio\n\nEhsaan Play is private Watchlist management app with these features. \n- home page with trending movies/series \n- continue watching for remeber the last episode \n- personal favourite list \n- proper playlist manager\n- full app backup and restore through json files\n- support to sync changes through code pairing \n- a proper settings page with all tweaks and customisation.",
+    "description": "Project move to native kotlin app so visit~ ehsaanullah0/ehsaanplay-native",
     "icon": "https://raw.githubusercontent.com/ehsaanullah0/ehsaanplay/main/public/play-icons/icon-cream.png",
     "version": "Latest",
     "latestVersion": "Latest",
@@ -53344,7 +53344,7 @@
     "icon": "https://raw.githubusercontent.com/abdulw2840/WidgetsHub/main/docs/icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
-    "downloadUrl": "#",
+    "downloadUrl": "https://github.com/abdulw2840/WidgetsHub",
     "repoUrl": "https://github.com/abdulw2840/WidgetsHub.git",
     "githubRepo": "abdulw2840/WidgetsHub",
     "gitlabRepo": "",
@@ -53357,13 +53357,14 @@
     "officialSite": "",
     "screenshots": [
       "https://raw.githubusercontent.com/abdulw2840/WidgetsHub/main/docs/previews/home-setup.jpg",
-      "https://raw.githubusercontent.com/abdulw2840/WidgetsHub/main/docs/previews/quick-toggles.png",
-      "https://raw.githubusercontent.com/abdulw2840/WidgetsHub/main/docs/previews/ringer-mode.jpg",
-      "https://raw.githubusercontent.com/abdulw2840/WidgetsHub/main/docs/previews/weather-pills.jpg",
-      "https://raw.githubusercontent.com/abdulw2840/WidgetsHub/main/docs/previews/weather-forecast.png",
-      "https://raw.githubusercontent.com/abdulw2840/WidgetsHub/main/docs/previews/boost-clean.jpg",
+      "https://raw.githubusercontent.com/abdulw2840/WidgetsHub/main/docs/previews/analog-dark-setup.jpg",
+      "https://raw.githubusercontent.com/abdulw2840/WidgetsHub/main/docs/previews/material-you-green.jpg",
+      "https://raw.githubusercontent.com/abdulw2840/WidgetsHub/main/docs/previews/material-you-amber.jpg",
       "https://raw.githubusercontent.com/abdulw2840/WidgetsHub/main/docs/previews/system-info.jpg",
-      "https://raw.githubusercontent.com/abdulw2840/WidgetsHub/main/docs/previews/focus-timer.jpg"
+      "https://raw.githubusercontent.com/abdulw2840/WidgetsHub/main/docs/previews/boost-clean.jpg",
+      "https://raw.githubusercontent.com/abdulw2840/WidgetsHub/main/docs/previews/settings-weather.jpg",
+      "https://raw.githubusercontent.com/abdulw2840/WidgetsHub/main/docs/previews/settings-boost.jpg",
+      "https://raw.githubusercontent.com/abdulw2840/WidgetsHub/main/docs/previews/settings-system-info.jpg"
     ],
     "releaseKeyword": "apk"
   },
@@ -57945,9 +57946,9 @@
     "author": "toxicisherelilbro-ctrl",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/toxicisherelilbro-ctrl/NovaConvert/main/1-ocr.png",
-      "https://raw.githubusercontent.com/toxicisherelilbro-ctrl/NovaConvert/main/2-arabic-rtl.png",
-      "https://raw.githubusercontent.com/toxicisherelilbro-ctrl/NovaConvert/main/3-home.png"
+      "https://raw.githubusercontent.com/toxicisherelilbro-ctrl/NovaConvert/main/screenshot-home.png",
+      "https://raw.githubusercontent.com/toxicisherelilbro-ctrl/NovaConvert/main/screenshot-tools.png",
+      "https://raw.githubusercontent.com/toxicisherelilbro-ctrl/NovaConvert/main/screenshot-settings.png"
     ],
     "releaseKeyword": "apk"
   },
