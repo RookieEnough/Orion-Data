@@ -50078,12 +50078,14 @@
     "author": "mrbastim",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/mrbastim/StandByMode/v1.3.0/assets/screenshots/digital-timer.png",
-      "https://raw.githubusercontent.com/mrbastim/StandByMode/v1.3.0/assets/screenshots/widgets.png",
-      "https://raw.githubusercontent.com/mrbastim/StandByMode/v1.3.0/assets/screenshots/calendar.png",
-      "https://raw.githubusercontent.com/mrbastim/StandByMode/v1.3.0/assets/screenshots/studio.png",
-      "https://raw.githubusercontent.com/mrbastim/StandByMode/v1.3.0/assets/screenshots/world-clock.png",
-      "https://raw.githubusercontent.com/mrbastim/StandByMode/v1.3.0/assets/screenshots/night-pomodoro.png"
+      "https://raw.githubusercontent.com/mrbastim/StandByMode/main/assets/screenshots/digital-timer.png",
+      "https://raw.githubusercontent.com/mrbastim/StandByMode/main/assets/screenshots/calendar.png",
+      "https://raw.githubusercontent.com/mrbastim/StandByMode/main/assets/screenshots/studio.png",
+      "https://raw.githubusercontent.com/mrbastim/StandByMode/main/assets/screenshots/world-clock.png",
+      "https://raw.githubusercontent.com/mrbastim/StandByMode/main/assets/screenshots/widgets.png",
+      "https://raw.githubusercontent.com/mrbastim/StandByMode/main/assets/screenshots/night-pomodoro.png",
+      "https://raw.githubusercontent.com/mrbastim/StandByMode/main/assets/screenshots/settings-home.png",
+      "https://raw.githubusercontent.com/mrbastim/StandByMode/main/assets/screenshots/protection.png"
     ],
     "releaseKeyword": "apk"
   },
@@ -53110,9 +53112,9 @@
     "author": "meishah",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/meishah/shuttle/main/Screenshots/Screenshot_20261123_171556_Shuttle.jpg",
-      "https://raw.githubusercontent.com/meishah/shuttle/main/Screenshots/Screenshot_20261123_171617_Shuttle.jpg",
-      "https://raw.githubusercontent.com/meishah/shuttle/main/Screenshots/Screenshot_20261123_171626_Shuttle.jpg"
+      "https://raw.githubusercontent.com/meishah/shuttlegate/main/Screenshots/127807_17_skfk.jpg",
+      "https://raw.githubusercontent.com/meishah/shuttlegate/main/Screenshots/127810_18_py12.jpg",
+      "https://raw.githubusercontent.com/meishah/shuttlegate/main/Screenshots/127813_19_4cg6.jpg"
     ],
     "releaseKeyword": "apk"
   },
