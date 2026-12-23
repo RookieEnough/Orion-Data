@@ -58520,5 +58520,31 @@
       "https://raw.githubusercontent.com/LOWENDLAGANI/Openmi-Android/refs/heads/main/Screenshot_2026-12-23-09-53-10-647_com.minetallest.openmi-edit.jpg"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "islet",
+    "name": "Islet",
+    "description": "A living island around the front camera for Android. Material 3 Expressive, built for the Pixel 10.",
+    "icon": "https://raw.githubusercontent.com/RookieEnough/Orion-Data/main/assets/icons/islet.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/apollofredi26/Islet",
+    "githubRepo": "apollofredi26/Islet",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "app.islet",
+    "category": "Customization",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "apollofredi26",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/apollofredi26/Islet/main/docs/images/v0.6/song.png",
+      "https://raw.githubusercontent.com/apollofredi26/Islet/main/docs/images/v0.6/battery.png",
+      "https://raw.githubusercontent.com/apollofredi26/Islet/main/docs/images/v0.6/timing.png",
+      "https://raw.githubusercontent.com/apollofredi26/Islet/main/docs/images/v0.6/updates.png"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
