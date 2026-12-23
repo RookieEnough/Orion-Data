@@ -58683,36 +58683,6 @@
     "releaseKeyword": "apk"
   },
   {
-    "id": "repostore",
-    "name": "RepoStore",
-    "description": "IPTVMine Pro is a premium, versatile, and high-performance Android IPTV application built with modern Android development paradigms. It enables users to stream Live TV, Movies, and TV Shows by integrating standard M3U playlists and advanced Vega-compatible JavaScript/TypeScript provider extensions.",
-    "icon": "https://raw.githubusercontent.com/samyak2403/RepoStore/main/fastlane/metadata/android/en-US/images/icon.png",
-    "version": "Latest",
-    "latestVersion": "Latest",
-    "downloadUrl": "#",
-    "repoUrl": "https://github.com/samyak2403/RepoStore",
-    "githubRepo": "samyak2403/RepoStore",
-    "gitlabRepo": "",
-    "gitlabDomain": "",
-    "packageName": "com.samyak.repostore",
-    "category": "Media",
-    "platform": "Android",
-    "size": "Varies",
-    "author": "samyak2403",
-    "officialSite": "",
-    "screenshots": [
-      "https://raw.githubusercontent.com/samyak2403/RepoStore/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
-      "https://raw.githubusercontent.com/samyak2403/RepoStore/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
-      "https://raw.githubusercontent.com/samyak2403/RepoStore/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png",
-      "https://raw.githubusercontent.com/samyak2403/RepoStore/main/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png",
-      "https://raw.githubusercontent.com/samyak2403/RepoStore/main/fastlane/metadata/android/en-US/images/phoneScreenshots/5.png",
-      "https://raw.githubusercontent.com/samyak2403/RepoStore/main/fastlane/metadata/android/en-US/images/phoneScreenshots/6.png",
-      "https://raw.githubusercontent.com/samyak2403/RepoStore/main/fastlane/metadata/android/en-US/images/phoneScreenshots/7.png",
-      "https://raw.githubusercontent.com/samyak2403/RepoStore/main/fastlane/metadata/android/en-US/images/phoneScreenshots/8.png"
-    ],
-    "releaseKeyword": "apk"
-  },
-  {
     "id": "trailence",
     "name": "Trailence",
     "description": "Free, open-source (Apache-2.0) hiking companion and GPS track manager for Android and Web with no ads or trackers. Record and follow trails with offline maps, live stats (elevation gain, distance, remaining time), and attached photos; organize collections with tags, filters, and comparisons; analyze elevation profiles, waypoints, and estimated walking times; and import, export (GPX), print, or sync your trails across devices.",
