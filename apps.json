@@ -59147,5 +59147,56 @@
       "https://raw.githubusercontent.com/quran/quran_android/main/metadata/en-US/images/phoneScreenshots/7.jpg"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "playstore-adblock",
+    "name": "Playstore Adblock",
+    "description": "LSPosed/Xposed module that removes ads, sponsored apps, and promoted recommendations from the Google Play Store",
+    "icon": "https://raw.githubusercontent.com/hxreborn/playstore-adblock/refs/heads/master/assets/gplay-adblock-logo-v1.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/hxreborn/playstore-adblock",
+    "githubRepo": "hxreborn/playstore-adblock",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "eu.hxreborn.gplayadblock",
+    "category": "Utility",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "hxreborn",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/hxreborn/playstore-adblock/master/assets/before.png",
+      "https://raw.githubusercontent.com/hxreborn/playstore-adblock/master/assets/after.png",
+      "https://raw.githubusercontent.com/hxreborn/playstore-adblock/refs/heads/master/assets/release/v2.0.0.png"
+    ],
+    "releaseKeyword": "apk"
+  },
+  {
+    "id": "root-my-android",
+    "name": "Root My Android ",
+    "description": "​Open-source (MIT) Android companion app from the Root My Android project for device scanning, managing paired devices, encrypted backups, and root/control tools. Pairs with anonymous Mullvad-style accounts (no email or password) and includes a free core tier alongside optional prepaid top-ups.",
+    "icon": "https://raw.githubusercontent.com/nyusternie/rootmyandroid/master/apps/android/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/nyusternie/rootmyandroid",
+    "githubRepo": "nyusternie/rootmyandroid",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.rootmyandroid",
+    "category": "Utility",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "nyusternie",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/nyusternie/rootmyandroid/refs/heads/master/apps/android/metadata/com.rootmyandroid/en-US/phoneScreenshots/01-scan-results.png",
+      "https://raw.githubusercontent.com/nyusternie/rootmyandroid/refs/heads/master/apps/android/metadata/com.rootmyandroid/en-US/phoneScreenshots/05-devices.png",
+      "https://raw.githubusercontent.com/nyusternie/rootmyandroid/refs/heads/master/apps/android/metadata/com.rootmyandroid/en-US/phoneScreenshots/06-backups.png",
+      "https://raw.githubusercontent.com/nyusternie/rootmyandroid/refs/heads/master/apps/android/metadata/com.rootmyandroid/en-US/phoneScreenshots/07-tools-fdroid.png"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
