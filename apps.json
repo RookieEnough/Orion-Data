@@ -25097,16 +25097,14 @@
     "author": "sachinmandawi",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/sachinmandawi/CleanBar/main/screenshots/01_CleanBar_1Tap_Master_Toggle.png",
-      "https://raw.githubusercontent.com/sachinmandawi/CleanBar/main/screenshots/02_CleanBar_Hide_Everything.png",
-      "https://raw.githubusercontent.com/sachinmandawi/CleanBar/main/screenshots/03_CleanBar_Auto_Reapply_On_Unlock.png",
-      "https://raw.githubusercontent.com/sachinmandawi/CleanBar/main/screenshots/04_CleanBar_Schedule_And_Timer.png",
-      "https://raw.githubusercontent.com/sachinmandawi/CleanBar/main/screenshots/05_CleanBar_Quick_Settings_Tile.png",
-      "https://raw.githubusercontent.com/sachinmandawi/CleanBar/main/screenshots/06_CleanBar_Themes_And_Wallpapers.png",
-      "https://raw.githubusercontent.com/sachinmandawi/CleanBar/main/screenshots/07_CleanBar_No_Root_Shizuku.png",
-      "https://raw.githubusercontent.com/sachinmandawi/CleanBar/main/screenshots/08_CleanBar_Diagnostic_Logs.png",
-      "https://raw.githubusercontent.com/sachinmandawi/CleanBar/main/screenshots/09_CleanBar_1Tap_System_Restore.png",
-      "https://raw.githubusercontent.com/sachinmandawi/CleanBar/main/screenshots/10_CleanBar_AMOLED_Dark_Mode.png"
+      "https://github.com/sachinmandawi/CleanBar/raw/main/screenshots/01_CleanBar_Status_Bar_Control.png",
+      "https://github.com/sachinmandawi/CleanBar/raw/main/screenshots/02_CleanBar_Hide_Everything.png",
+      "https://github.com/sachinmandawi/CleanBar/raw/main/screenshots/03_CleanBar_Individual_Icons.png",
+      "https://github.com/sachinmandawi/CleanBar/raw/main/screenshots/04_CleanBar_Per_App_Rules.png",
+      "https://github.com/sachinmandawi/CleanBar/raw/main/screenshots/05_CleanBar_Battery_Spoofing.png",
+      "https://github.com/sachinmandawi/CleanBar/raw/main/screenshots/06_CleanBar_System_Animations.png",
+      "https://github.com/sachinmandawi/CleanBar/raw/main/screenshots/07_CleanBar_Advanced_Settings.png",
+      "https://github.com/sachinmandawi/CleanBar/raw/main/screenshots/08_CleanBar_Color_Themes.png"
     ],
     "releaseKeyword": "apk"
   },
@@ -46011,7 +46009,7 @@
     "id": "vyra",
     "name": "VYRA",
     "description": "Vyra is a thoughtfully designed offline music player built for people who love their music. Enjoy your local music library with a clean interface Smooth playback and a focused in listening experience.",
-    "icon": "https://raw.githubusercontent.com/IconicAashu/VYRA/main/Screenshot/Minimal%20White%20Play%20Music%20Icon.png",
+    "icon": "https://raw.githubusercontent.com/IconicAashu/VYRA/refs/heads/main/Screenshot/Minimal%20White%20Play%20Music%20Icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
@@ -46026,10 +46024,11 @@
     "author": "IconicAashu",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/IconicAashu/VYRA/main/Screenshot/Screenshot_20261127_223011_VYRA.jpg",
-      "https://raw.githubusercontent.com/IconicAashu/VYRA/main/Screenshot/Screenshot_20261127_223037_VYRA.jpg",
-      "https://raw.githubusercontent.com/IconicAashu/VYRA/main/Screenshot/Screenshot_20261127_223114_VYRA.jpg",
-      "https://raw.githubusercontent.com/IconicAashu/VYRA/main/Screenshot/Screenshot_20261127_223155_VYRA.jpg"
+      "https://raw.githubusercontent.com/IconicAashu/VYRA/refs/heads/main/Screenshot/Screenshot_20261223_220158_VYRA.jpg",
+      "https://raw.githubusercontent.com/IconicAashu/VYRA/refs/heads/main/Screenshot/Screenshot_20261223_220247_VYRA.jpg",
+      "https://raw.githubusercontent.com/IconicAashu/VYRA/refs/heads/main/Screenshot/Screenshot_20261223_220259_VYRA.jpg",
+      "https://raw.githubusercontent.com/IconicAashu/VYRA/refs/heads/main/Screenshot/Screenshot_20261223_220305_VYRA.jpg",
+      "https://raw.githubusercontent.com/IconicAashu/VYRA/refs/heads/main/Screenshot/Screenshot_20261223_220309_VYRA.jpg"
     ],
     "releaseKeyword": "apk"
   },
@@ -58274,10 +58273,10 @@
     "author": "ItzPhantomm",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/ItzPhantomm/LazyFlow/main/branding/screenshots/overview.jpg",
-      "https://raw.githubusercontent.com/ItzPhantomm/LazyFlow/main/branding/screenshots/home.jpg",
-      "https://raw.githubusercontent.com/ItzPhantomm/LazyFlow/main/branding/screenshots/scan.jpg",
-      "https://raw.githubusercontent.com/ItzPhantomm/LazyFlow/main/branding/screenshots/settings.jpg"
+      "https://cdn.discordapp.com/attachments/1528309491500716053/1585192863799705610/Screenshot_2026-12-23-12-39-19-874_com.lazyflow.security-edit.jpg?ex=6b2cc566&is=6b2b73e6&hm=8690622c097d5f8c2e6f08fce517dd643379b24f8440963c5535d807ef6ca1a4&",
+      "https://cdn.discordapp.com/attachments/1528309491500716053/1585192851451674805/Screenshot_2026-12-23-12-39-31-859_com.lazyflow.security-edit.jpg?ex=6b2cc563&is=6b2b73e3&hm=c18d671b9e8c9c5eff37bde238225e962e3e9df8c8a28e3290fe1b452eb5be72&",
+      "https://cdn.discordapp.com/attachments/1528309491500716053/1585192844325290014/Screenshot_2026-12-23-12-39-44-546_com.lazyflow.security-edit.jpg?ex=6b2cc561&is=6b2b73e1&hm=7d08dd2a986f5d41ccc930b95f568ec7721bd38ae6a44ea74413b8dca31c4f2a&",
+      "https://cdn.discordapp.com/attachments/1528309491500716053/1585192837056696380/Screenshot_2026-12-23-12-39-57-320_com.lazyflow.security-edit.jpg?ex=6b2cc55f&is=6b2b73df&hm=ae8f077be8d1f543cedce904d3ba994cbf5487eff5edcf69dd4d82fdc140808f&"
     ],
     "releaseKeyword": "apk"
   },
