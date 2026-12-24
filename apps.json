@@ -59147,5 +59147,23 @@
       "https://raw.githubusercontent.com/quran/quran_android/main/metadata/en-US/images/phoneScreenshots/7.jpg"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "keystone-vault",
+    "name": "Keystone",
+    "description": "Fast, offline-first Material 3 Expressive password and 2FA vault with end-to-end encryption, Bitwarden JSON import, and optional Google Drive appDataFolder sync.",
+    "icon": "https://raw.githubusercontent.com/Hamzacreates/KeyStone/main/icon.png",
+    "version": "2.6.0",
+    "latestVersion": "2.6.0",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/Hamzacreates/KeyStone",
+    "githubRepo": "Hamzacreates/KeyStone",
+    "releaseKeyword": "Keystone-",
+    "packageName": "com.hamzacreates.keystone",
+    "category": "Security",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "Hamzacreates",
+    "screenshots": []
   }
 ]
