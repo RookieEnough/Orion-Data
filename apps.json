@@ -28864,7 +28864,7 @@
     "category": "Games",
     "platform": "Android",
     "size": "Varies",
-    "author": "Skywave22",
+    "author": "TanveerForge",
     "officialSite": "",
     "screenshots": [
       "https://raw.githubusercontent.com/TanveerForge/AeroPad/main/docs/screenshots/feature_graphic_1024x500.png",
@@ -40914,7 +40914,7 @@
   },
   {
     "id": "internetradio",
-    "name": "InternetRadio",
+    "name": "Internet Radio",
     "description": "InternetRadio is an open-source internet radio app that lets you discover and listen to radio stations from around the world.\n\nExplore stations by country, language, or genre, save your favorites, and enjoy your preferred broadcasts wherever you go.\n\nFeatures:\n\n- Discover radio stations worldwide.\n- Search by country, language, and tags.\n- Save favorite stations.\n- Keep track of listening history.\n- Record radio streams.\n- Schedule playback.\n- Clean, modern Android interface.\n\nOpen source and powered by the community.",
     "icon": "https://raw.githubusercontent.com/armanmaurya/InternetRadio/main/fastlane/metadata/android/en-US/images/icon.png",
     "version": "Latest",
@@ -50092,7 +50092,7 @@
     "id": "nightjar",
     "name": "Nightjar",
     "description": "Stream your PC games to your phone, handheld or TV. Open source.",
-    "icon": "https://raw.githubusercontent.com/RamazanKara/nightjar/main/fastlane/metadata/android/en-US/images/icon.png",
+    "icon": "https://raw.githubusercontent.com/RamazanKara/nightjar/refs/heads/main/fastlane/metadata/android/en-US/images/icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
