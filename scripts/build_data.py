@@ -623,12 +623,30 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
                     if providers.get(r, ("github", ""))[0] == "github"]
         other = [(r, providers[r][0], providers[r][1]) for r in repos
                  if providers.get(r, ("github", ""))[0] != "github"]
-        print(f"conditional refresh of {len(gh_repos):,} GitHub repos")
+        # Rotate the fetch order each run. The 900-request budget only
+        # covers part of the catalogue, and a fixed sorted order meant the
+        # same head was refreshed every build while the tail (repos late in
+        # the alphabet) never got fetched again, so their new releases
+        # never appeared in the store.
+        cursor_path = os.path.join(args.out, ".state", "fetch-cursor.json")
+        cursor = 0
+        if os.path.exists(cursor_path):
+            try:
+                cursor = int(json.load(open(cursor_path, encoding="utf-8")))
+            except Exception:                              # noqa: BLE001
+                cursor = 0
+        if gh_repos:
+            cursor %= len(gh_repos)
+            gh_repos = gh_repos[cursor:] + gh_repos[:cursor]
+        print(f"conditional refresh of {len(gh_repos):,} GitHub repos (cursor {cursor})")
         history, new_etags, status = fetch_conditional(
             gh_repos, history, etags, token, workers=args.workers, limit=args.limit)
         # Keep ETags for repos this run deferred: writing only the fetched
         # subset made the rest cold again next run, so the 900-request
         # budget ping-ponged and the deferred tail never converged.
+        os.makedirs(os.path.join(args.out, ".state"), exist_ok=True)
+        with open(cursor_path, "w", encoding="utf-8") as handle:
+            json.dump(cursor + 900, handle)
         merged_etags = {r: etags[r] for r in gh_repos if r in etags}
         merged_etags.update(new_etags)
         os.makedirs(os.path.dirname(state_path), exist_ok=True)
