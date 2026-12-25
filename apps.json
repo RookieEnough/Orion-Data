@@ -1061,9 +1061,9 @@
   },
   {
     "id": "microG-re",
-    "name": "MicroG-RE",
+    "name": "MicroG Morphe",
     "description": "A free, open-source implementation of Google Play Services. Required to sign into Google accounts on Morphe apps.",
-    "icon": "https://raw.githubusercontent.com/MorpheApp/MicroG-RE/main/play-services-core/src/main/res/mipmap-xxxhdpi/ic_app.png",
+    "icon": "https://raw.githubusercontent.com/RookieEnough/Orion-Data/main/assets/icons/microg-morphe.png",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
