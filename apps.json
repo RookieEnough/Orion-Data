@@ -14560,7 +14560,7 @@
     "id": "shiori",
     "name": "Shiori",
     "description": "A Beautiful and Feature-rich Wallpaper App with Cross-sharing support, Built in React-native (using the wall haven API) made with ❤",
-    "icon": "https://raw.githubusercontent.com/Brianali-codes/Shiori/master/assets/images/shiori-icon.png",
+    "icon": "https://raw.githubusercontent.com/Brianali-codes/Shiori/refs/heads/master/assets/images/icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
@@ -14575,11 +14575,12 @@
     "author": "brianali-codes",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/Brianali-codes/Shiori/master/assets/images/screenshot1.png",
-      "https://raw.githubusercontent.com/Brianali-codes/Shiori/master/assets/images/screenshot2.png",
-      "https://raw.githubusercontent.com/Brianali-codes/Shiori/master/assets/images/screenshot3.png",
-      "https://raw.githubusercontent.com/Brianali-codes/Shiori/master/assets/images/screenshot4.png",
-      "https://raw.githubusercontent.com/Brianali-codes/Shiori/master/assets/images/screenshot5.png"
+      "https://raw.githubusercontent.com/Brianali-codes/Shiori/refs/heads/master/Screenshots/1.png",
+      "https://raw.githubusercontent.com/Brianali-codes/Shiori/refs/heads/master/Screenshots/2.png",
+      "https://raw.githubusercontent.com/Brianali-codes/Shiori/refs/heads/master/Screenshots/3.png",
+      "https://raw.githubusercontent.com/Brianali-codes/Shiori/refs/heads/master/Screenshots/4.png",
+      "https://raw.githubusercontent.com/Brianali-codes/Shiori/refs/heads/master/Screenshots/5.png",
+      "https://raw.githubusercontent.com/Brianali-codes/Shiori/refs/heads/master/Screenshots/6.png"
     ],
     "releaseKeyword": "apk"
   },
@@ -25097,14 +25098,15 @@
     "author": "sachinmandawi",
     "officialSite": "",
     "screenshots": [
-      "https://github.com/sachinmandawi/CleanBar/raw/main/screenshots/01_CleanBar_Status_Bar_Control.png",
-      "https://github.com/sachinmandawi/CleanBar/raw/main/screenshots/02_CleanBar_Hide_Everything.png",
-      "https://github.com/sachinmandawi/CleanBar/raw/main/screenshots/03_CleanBar_Individual_Icons.png",
-      "https://github.com/sachinmandawi/CleanBar/raw/main/screenshots/04_CleanBar_Per_App_Rules.png",
-      "https://github.com/sachinmandawi/CleanBar/raw/main/screenshots/05_CleanBar_Battery_Spoofing.png",
-      "https://github.com/sachinmandawi/CleanBar/raw/main/screenshots/06_CleanBar_System_Animations.png",
-      "https://github.com/sachinmandawi/CleanBar/raw/main/screenshots/07_CleanBar_Advanced_Settings.png",
-      "https://github.com/sachinmandawi/CleanBar/raw/main/screenshots/08_CleanBar_Color_Themes.png"
+      "https://raw.githubusercontent.com/sachinmandawi/CleanBar/main/screenshots/01_CleanBar_Status_Bar_Visible.png",
+      "https://raw.githubusercontent.com/sachinmandawi/CleanBar/main/screenshots/02_CleanBar_Hide_Everything.png",
+      "https://raw.githubusercontent.com/sachinmandawi/CleanBar/main/screenshots/03_CleanBar_Individual_Icons.png",
+      "https://raw.githubusercontent.com/sachinmandawi/CleanBar/main/screenshots/04_CleanBar_Per_App_Rules.png",
+      "https://raw.githubusercontent.com/sachinmandawi/CleanBar/main/screenshots/05_CleanBar_Battery_Spoofing.png",
+      "https://raw.githubusercontent.com/sachinmandawi/CleanBar/main/screenshots/06_CleanBar_System_Animations.png",
+      "https://raw.githubusercontent.com/sachinmandawi/CleanBar/main/screenshots/07_CleanBar_Settings.png",
+      "https://raw.githubusercontent.com/sachinmandawi/CleanBar/main/screenshots/08_CleanBar_Restore_Defaults.png",
+      "https://raw.githubusercontent.com/sachinmandawi/CleanBar/main/screenshots/09_CleanBar_Color_Themes.png"
     ],
     "releaseKeyword": "apk"
   },
