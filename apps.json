@@ -59593,5 +59593,30 @@
       "https://raw.githubusercontent.com/sumitkumartiwari19-sudo/OG-Music-Player/main/screenshots/player2.jpg"
     ],
     "releaseKeyword": "apk"
+  },
+{
+    "id": "afrotap",
+    "name": "AfroTap",
+    "description": "Native Android rhythm game. Tap, hold and swipe tiles to the beat of Afrobeats and your own songs, fill the fever bar for a shield, earn stars and medals, and race friends online in ranked matches and live rooms.",
+    "icon": "https://raw.githubusercontent.com/aburosinzu/afrotap/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/aburosinzu/afrotap",
+    "githubRepo": "aburosinzu/afrotap",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.afrotap.app",
+    "category": "Games",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "Aburosinzu",
+    "officialSite": "https://aburosinzu.github.io/afrotap/",
+    "screenshots": [
+      "https://raw.githubusercontent.com/aburosinzu/afrotap/main/docs/assets/shot-home.jpg",
+      "https://raw.githubusercontent.com/aburosinzu/afrotap/main/docs/assets/shot-missions.jpg",
+      "https://raw.githubusercontent.com/aburosinzu/afrotap/main/docs/assets/shot-online.jpg"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
