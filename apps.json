@@ -1069,7 +1069,7 @@
     "downloadUrl": "#",
     "repoUrl": "https://github.com/MorpheApp/MicroG-RE",
     "githubRepo": "MorpheApp/MicroG-RE",
-    "releaseKeyword": "-icon-",
+    "releaseKeyword": "7.6.2-icon",
     "packageName": "app.revanced.android.gms",
     "category": "Utility",
     "platform": "Android",
