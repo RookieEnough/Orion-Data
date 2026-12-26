@@ -4,6 +4,22 @@
 
 Orion Data centralizes the metadata, configuration, and package artifacts that power the Orion Store. It is designed to be consumed programmatically by client applications and automated tooling, with a clear separation between configuration, build automation, and distributable assets. Every manifest is version-controlled, schema-consistent, and intended to be read directly at runtime.
 
+## A note on copying this work
+
+This catalog, its schema, shard layout, descriptions and curation are the
+result of months of work by one person. They are copyrighted and licensed
+under GPL-3.0, which means you may reuse them only with clear attribution
+to Orion Store / Orion-Data preserved in your README and NOTICE. See
+[NOTICE.md](NOTICE.md).
+
+Building on Orion is welcome. Hiding that you built on Orion is not.
+Copying the catalog, schema or descriptions and quietly removing the credit,
+in your repo or in your posts promoting your project, breaches the license,
+terminates your rights under GPL-3.0 section 8, and will be met with a DMCA
+takedown. Credit the source like an honest developer, or do the work
+yourself.
+
+
 ## Table of Contents
 
 1. [Overview](#overview)
