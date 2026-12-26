@@ -59914,5 +59914,30 @@
       "https://i.ibb.co/HTRQ3NNP/Screenshot-20261225-221953-Toolz.jpg"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "spowlo",
+    "name": "Spowlo",
+    "description": "A Spotify songs downloader for Android made with Jetpack Compose, Material You and the spotDL Python library",
+    "icon": "https://raw.githubusercontent.com/Eutalix/Spowlo/main/app/src/main/ic_launcher-playstore.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/Eutalix/Spowlo/",
+    "githubRepo": "Eutalix/Spowlo",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.bobbyesp.spowlo",
+    "category": "Utility",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "Eutalix",
+    "officialSite": "",
+    "screenshots": [
+      "https://user-images.githubusercontent.com/60316747/219976933-f0d72d37-2202-4eed-a152-50e3f346f322.jpg",
+      "https://user-images.githubusercontent.com/60316747/219976935-01b6457e-8793-463c-8c31-0b2557b636c2.jpg",
+      "https://user-images.githubusercontent.com/60316747/219976936-6bf56e67-8763-47cf-af8b-ce56ece4caa2.jpg"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
