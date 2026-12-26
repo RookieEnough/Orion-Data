@@ -2887,5 +2887,14 @@
     "class": "Warrior",
     "avatar_url": "https://api.dicebear.com/9.x/big-ears/svg?seed=Avery",
     "last_updated": 1798203351692
+  },
+  {
+    "username": "MrKunal",
+    "xp": 380,
+    "level": 5,
+    "title": "Rookie",
+    "class": "Warrior",
+    "avatar_url": "https://api.dicebear.com/9.x/pixel-art/svg?seed=Kimberly",
+    "last_updated": 1798313378949
   }
 ]
