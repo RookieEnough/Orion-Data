@@ -1063,7 +1063,7 @@
     "id": "microG-re",
     "name": "MicroG Morphe",
     "description": "A free, open-source implementation of Google Play Services. Required to sign into Google accounts on Morphe apps.",
-    "icon": "https://raw.githubusercontent.com/RookieEnough/Orion-Data/main/assets/icons/microg-morphe.png",
+    "icon": "https://raw.githubusercontent.com/Azt36/Orion-Store-assets-repo/refs/heads/main/Morphe%20MicroG/IMG-20261226-WA0000.jpg",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
@@ -1075,7 +1075,24 @@
     "platform": "Android",
     "size": "Varies",
     "author": "MorpheApp",
-    "screenshots": []
+    "screenshots": [
+      "https://raw.githubusercontent.com/Azt36/Orion-Store-assets-repo/main/Morphe%20MicroG/Screenshot_20261226_013610.jpg",
+      "https://raw.githubusercontent.com/Azt36/Orion-Store-assets-repo/main/Morphe%20MicroG/Screenshot_20261226_013616.jpg",
+      "https://raw.githubusercontent.com/Azt36/Orion-Store-assets-repo/main/Morphe%20MicroG/Screenshot_20261226_013621.jpg",
+      "https://raw.githubusercontent.com/Azt36/Orion-Store-assets-repo/main/Morphe%20MicroG/Screenshot_2026_1226_012920.jpg",
+      "https://raw.githubusercontent.com/Azt36/Orion-Store-assets-repo/main/Morphe%20MicroG/Screenshot_20261226_012929.jpg",
+      "https://raw.githubusercontent.com/Azt36/Orion-Store-assets-repo/main/Morphe%20MicroG/IMG_20261226_013111.jpg",
+      "https://raw.githubusercontent.com/Azt36/Orion-Store-assets-repo/main/Morphe%20MicroG/Screenshot_20261226_013141.jpg",
+      "https://raw.githubusercontent.com/Azt36/Orion-Store-assets-repo/main/Morphe%20MicroG/Screenshot_20261226_013217.jpg",
+      "https://raw.githubusercontent.com/Azt36/Orion-Store-assets-repo/main/Morphe%20MicroG/Screenshot_20261226_013223.jpg",
+      "https://raw.githubusercontent.com/Azt36/Orion-Store-assets-repo/main/Morphe%20MicroG/Screenshot_20261226_013230.jpg",
+      "https://raw.githubusercontent.com/Azt36/Orion-Store-assets-repo/main/Morphe%20MicroG/Screenshot_2026_1226_013249.jpg",
+      "https://raw.githubusercontent.com/Azt36/Orion-Store-assets-repo/main/Morphe%20MicroG/Screenshot_20261226_013255.jpg",
+      "https://raw.githubusercontent.com/Azt36/Orion-Store-assets-repo/main/Morphe%20MicroG/Screenshot_2026_1226_013322.jpg",
+      "https://raw.githubusercontent.com/Azt36/Orion-Store-assets-repo/main/Morphe%20MicroG/IMG_20261226_013431.jpg",
+      "https://raw.githubusercontent.com/Azt36/Orion-Store-assets-repo/main/Morphe%20MicroG/Screenshot_20261226_013545.jpg",
+      "https://raw.githubusercontent.com/Azt36/Orion-Store-assets-repo/main/Morphe%20MicroG/Screenshot_20261226_013556.jpg"
+    ]
   },
   {
     "id": "twitter-revanced",
@@ -47587,9 +47604,11 @@
     "author": "priyanshu2306",
     "officialSite": "",
     "screenshots": [
-      "https://github.com/user-attachments/assets/a9546b8d-70ac-4c2d-a252-ea103c94060a",
-      "https://github.com/user-attachments/assets/52185983-8ad7-4134-973a-6ed4cabcf36a",
-      "https://github.com/user-attachments/assets/a3fecc29-920a-41d0-b1e6-805996af5149"
+      "https://github.com/user-attachments/assets/89ab99fd-369e-4499-bc55-21ea971ac393",
+      "https://github.com/user-attachments/assets/53c3cbfa-fc52-4553-a6a4-e4ee2858bbe6",
+      "https://github.com/user-attachments/assets/68dacfe7-ed03-4484-9629-819e8ebae1b5",
+      "https://github.com/user-attachments/assets/b91669e8-6245-48b7-8042-912a6833cb9a",
+      "https://github.com/user-attachments/assets/41fda622-d773-4ec5-bd6c-96be0baa8713"
     ],
     "releaseKeyword": "apk"
   },
@@ -53647,7 +53666,7 @@
   },
   {
     "id": "pikamusic",
-    "name": "PikaMusic",
+    "name": "pikamusic",
     "description": "Pika Music - Open-source Android music player by Saurav Verse",
     "icon": "https://raw.githubusercontent.com/sauravverse1-ship-it/PikaMusic/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
     "version": "Latest",
