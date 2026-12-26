@@ -4,9 +4,9 @@
   "maintenanceMessage": "Servers are currently under maintenance. Please check back in a little while.\n\nFrom Orion updates and Morphe builds to submission approvals and customer support. I handle it all on my own. If you really enjoy my work, please consider making a donation. It will truly help Orion improve!",
   "announcement": "Recently, Spotify gave DMCA Takedown notice to Revanced Team regarding a certain patch which is Unlock Premium, so don't expect any working mod for Spotify.",
   "notice": {
-    "id": "notice214",
-    "title": "A small apology",
-    "message": "Sorry about the daily updates lately. I rebuilt Orion's data backend, and now the app needs a few updates to settle on top of it. You might see some visual bugs for a bit, I'm fixing them as fast as I can. It will be stable and better very soon. Sorry for the inconvenience.",
+    "id": "notice215",
+    "title": "A little break, I'll be back soon",
+    "message": "I've been sick the past few days with heavy headaches and fever, so updates, issue fixes and approvals may be delayed a little. Thank you for being part of the Orion journey, and for every donation that keeps it going. It truly means the world. I'll be back soon.",
     "show": true
   },
   "latestStoreVersion": "3.5.8",
