@@ -55311,7 +55311,7 @@
   {
     "id": "expend",
     "name": "Expend",
-    "description": "Personal spend & friend tabs, simplified — Material 3 Expressive expense & group IOU app with native Android APK & GitHub Releases auto-updater",
+    "description": "Personal spend & friend tabs, simplified — Material 3 Expressive expense & group IOU app with UPI QR receipts, multi-payer, 5 split modes, 100+ currencies, opt-in free live shared groups & desktop PWA.",
     "icon": "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
     "version": "Latest",
     "latestVersion": "Latest",
@@ -55325,16 +55325,20 @@
     "platform": "Android",
     "size": "Varies",
     "author": "ManasSoni-2009",
-    "officialSite": "",
+    "officialSite": "https://expend-ef2a8.web.app",
     "screenshots": [
-      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/pulse-dark.png",
-      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/pulse-light-rose.png",
-      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/quicklog-friend-paid.png",
-      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/ledger-dark.png",
-      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/people-dark.png",
-      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/onboarding-split.png",
-      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/circle-simplify.png",
-      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/friend-drawer.png"
+      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/pulse-dark.png?v=2",
+      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/pulse-light-rose.png?v=2",
+      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/quicklog-friend-paid.png?v=2",
+      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/people-dark.png?v=2",
+      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/circle-simplify.png?v=2",
+      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/group-live-sync.png?v=2",
+      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/friend-drawer.png?v=2",
+      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/ledger-dark.png?v=2",
+      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/onboarding-split.png?v=2",
+      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/v2-update-tour.png?v=2",
+      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/preferences-cloud.png?v=2",
+      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/desktop-3pane.png?v=2"
     ],
     "releaseKeyword": "apk"
   },
