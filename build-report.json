@@ -1,0 +1,75 @@
+{
+ "apps": 2234,
+ "categories": {
+  "Anime": 49,
+  "Browsers": 39,
+  "Customization": 129,
+  "Development": 79,
+  "Education": 39,
+  "Educational": 1,
+  "Games": 56,
+  "Health": 45,
+  "Media": 306,
+  "Music": 210,
+  "Privacy": 97,
+  "Productivity": 231,
+  "Reading": 81,
+  "Social": 86,
+  "Streaming": 1,
+  "TV": 1,
+  "Tools": 1,
+  "Utilities": 1,
+  "Utility": 780,
+  "media": 1,
+  "music": 1
+ },
+ "generated_at": "2026-12-26T14:22:56Z",
+ "legacy_mirror": {},
+ "notes": [
+  "2,013 of 2,234 apps had their placeholder version replaced by the live tag from the release data",
+  "1,848 of 2,234 apps carry a downloadCount summed from their repo's release assets"
+ ],
+ "repos": 1917,
+ "schema": 3,
+ "tiers": {
+  "0 catalog": {
+   "files": 256,
+   "largest_bytes": 4040,
+   "largest_path": "catalog/9f.bin",
+   "total_bytes": 441616
+  },
+  "1 versions": {
+   "files": 256,
+   "largest_bytes": 492,
+   "largest_path": "versions/9f.bin",
+   "total_bytes": 48932
+  },
+  "2 detail": {
+   "files": 2194,
+   "largest_bytes": 3561,
+   "largest_path": "detail/e1/eb.json",
+   "total_bytes": 1841833
+  },
+  "3 releases": {
+   "files": 1979,
+   "largest_bytes": 193173,
+   "largest_path": "releases/f9/81.json",
+   "total_bytes": 8117636
+  },
+  "apps.json (resolved)": {
+   "files": 1,
+   "largest_bytes": 2950485,
+   "largest_path": "apps.json",
+   "total_bytes": 2950485
+  },
+  "stars": {
+   "files": 1,
+   "largest_bytes": 0,
+   "largest_path": "",
+   "total_bytes": 55662
+  }
+ },
+ "warnings": [
+  "107 app(s) have a releaseKeyword that matches no asset in any of their releases, so the client cannot build a download link for them: Bussu-morphe='bussu', alarmo-morphe='alarmo', android-tv-desktop-toolkit='apk', archivekey='apk', ascii-aesthetic-new-tab='apk', aurora='apk', avocards-revanced='avocards', cake-revanced='cake', calistree-revanced='calistree', camscanner-revanced='camscanner', capcut-morphe='capcut-arm64-v8a', chargeprice-revanced='chargeprice', chocolatey='cli', clamwin='setup', crex-morphe='crex', ..."
+ ]
+}
