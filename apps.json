@@ -18695,7 +18695,7 @@
     "id": "flux",
     "name": "Flux",
     "description": "Flux is a modern and elegant video player designed to transform your local files into an immersive library.",
-    "icon": "https://raw.githubusercontent.com/the-mskd-dev/Flux/refs/heads/main/fastlane/metadata/android/en-US/icon.png",
+    "icon": "https://raw.githubusercontent.com/the-mskd-dev/Flux/refs/heads/main/app/src/main/ic_launcher-playstore.png",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
@@ -53683,9 +53683,15 @@
     "author": "sauravverse1-ship-it",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/sauravverse1-ship-it/PikaMusic/main/screenshots/HomeUI.png",
-      "https://raw.githubusercontent.com/sauravverse1-ship-it/PikaMusic/main/screenshots/AlbumUI.png",
-      "https://raw.githubusercontent.com/sauravverse1-ship-it/PikaMusic/main/screenshots/PlayingUI.png"
+      "https://raw.githubusercontent.com/sauravverse1-ship-it/PikaMusic/main/screenshots/01-home.jpg",
+      "https://raw.githubusercontent.com/sauravverse1-ship-it/PikaMusic/main/screenshots/02-player-lyrics.jpg",
+      "https://raw.githubusercontent.com/sauravverse1-ship-it/PikaMusic/main/screenshots/03-library.jpg",
+      "https://raw.githubusercontent.com/sauravverse1-ship-it/PikaMusic/main/screenshots/04-settings.jpg",
+      "https://raw.githubusercontent.com/sauravverse1-ship-it/PikaMusic/main/screenshots/05-themes.jpg",
+      "https://raw.githubusercontent.com/sauravverse1-ship-it/PikaMusic/main/screenshots/06-dj.jpg",
+      "https://raw.githubusercontent.com/sauravverse1-ship-it/PikaMusic/main/screenshots/07-effects.jpg",
+      "https://raw.githubusercontent.com/sauravverse1-ship-it/PikaMusic/main/screenshots/08-explore-search.jpg",
+      "https://raw.githubusercontent.com/sauravverse1-ship-it/PikaMusic/main/screenshots/09-download.jpg"
     ],
     "releaseKeyword": "apk"
   },
@@ -55443,9 +55449,9 @@
     "author": "ahnafatef10",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/ahnafatef10/LinkGrabber/main/Home%20page.jpg",
-      "https://raw.githubusercontent.com/ahnafatef10/LinkGrabber/main/Grabbing%20link.jpg",
-      "https://raw.githubusercontent.com/ahnafatef10/LinkGrabber/main/Saved.jpg"
+      "https://raw.githubusercontent.com/ahnafatef10/LinkGrabber/main/link_grabber_1.png",
+      "https://raw.githubusercontent.com/ahnafatef10/LinkGrabber/main/link_grabber_2.png",
+      "https://raw.githubusercontent.com/ahnafatef10/LinkGrabber/main/link_grabber_3.png"
     ],
     "releaseKeyword": "apk"
   },
@@ -56044,9 +56050,8 @@
     "author": "ngocthanhgl",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/ngocthanhgl/film-camera/master/docs/screenshots/camera.jpg",
-      "https://raw.githubusercontent.com/ngocthanhgl/film-camera/master/docs/screenshots/roll.jpg",
-      "https://raw.githubusercontent.com/ngocthanhgl/film-camera/master/docs/screenshots/redevelop.jpg"
+      "https://raw.githubusercontent.com/ngocthanhgl/film-camera/refs/heads/master/docs/screenshots/c200-spektra.jpg",
+      "https://raw.githubusercontent.com/ngocthanhgl/film-camera/refs/heads/master/docs/screenshots/classic-chrome-digital.jpg"
     ],
     "releaseKeyword": "apk"
   },
@@ -57885,9 +57890,14 @@
     "author": "atomxkc-drold",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/atomxkc-drold/DubTonic/main/docs/screens/home-dark-amber.jpg",
       "https://raw.githubusercontent.com/atomxkc-drold/DubTonic/main/docs/screens/now-playing-dark.jpg",
-      "https://raw.githubusercontent.com/atomxkc-drold/DubTonic/main/docs/screens/home-light-storage.jpg"
+      "https://raw.githubusercontent.com/atomxkc-drold/DubTonic/main/docs/screens/now-playing-light.jpg",
+      "https://raw.githubusercontent.com/atomxkc-drold/DubTonic/main/docs/screens/home-storage.jpg",
+      "https://raw.githubusercontent.com/atomxkc-drold/DubTonic/main/docs/screens/library-local.jpg",
+      "https://raw.githubusercontent.com/atomxkc-drold/DubTonic/main/docs/screens/library-songs.jpg",
+      "https://raw.githubusercontent.com/atomxkc-drold/DubTonic/main/docs/screens/youtube-home.jpg",
+      "https://raw.githubusercontent.com/atomxkc-drold/DubTonic/main/docs/screens/youtube-new.jpg",
+      "https://raw.githubusercontent.com/atomxkc-drold/DubTonic/main/docs/screens/home-shelves.jpg"
     ],
     "releaseKeyword": "apk"
   },
