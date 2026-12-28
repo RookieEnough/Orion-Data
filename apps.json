@@ -60408,32 +60408,6 @@
     "releaseKeyword": "apk"
   },
   {
-    "id": "rapers-socials",
-    "name": "Rapers Socials",
-    "description": "🎤🔥 RAPPERS SOCIALS — La Red Social Oficial de la Cultura Hip-Hop (Open Source)\\n\\nConéctate con MCs, freestylers, beatmakers, graffiteros y fans de habla hispana, EE. UU. y todo el mundo en un solo lugar, sin anuncios ni rastreadores.\\n\\n🚀 ¿Qué puedes hacer dentro?\\n• 🎨 Muros 1-Clic Personalizables: Elige tema urbano al instante, sube portada en foto, GIF o video, arma tu galería con privacidad (Público, Solo amigos, Privado u Oculto) y comparte tu Ficha Personal si quieres darte a conocer.\\n• 📡 Cypher Social en Vivo: Transmite en directo por video/audio (WebRTC), arma entrevistas en vivo dando el micrófono y cámara a invitados, chatea en tiempo real y graba el live para publicarlo directo a Reels o al Feed Global.\\n• 🎬 Historias & Reels: Graba desde tu cámara o sube videos/fotos, recibe comentarios, edita y controla quién los ve.\\n• 📻 Reproductor Boombox en Segundo Plano: Sube tus beats al muro o busca música integrada en YouTube y Spotify sin cortar la reproducción mientras navegas.\\n• 💬 Chat Cypher (Privado, Global y Grupal): Envía notas de voz desde tu micrófono, fotos/videos en vivo, usa fuentes personalizadas y edita o elimina tus mensajes al instante.\\n• 📰 Noticias Hip-Hop Automáticas + Páginas & Grupos: Entérate de lo último del rap latino, gringo y mundial y crea tu crew.\\n\\n🔓 100% Código Abierto (Licencia MIT) • Sin Google Play Services • Gratis.",
-    "icon": "https://raw.githubusercontent.com/nestoranzola481-cyber/Rapers-Socials/main/fastlane/metadata/android/en-US/images/icon.png",
-    "version": "Latest",
-    "latestVersion": "Latest",
-    "downloadUrl": "#",
-    "repoUrl": "https://github.com/nestoranzola481-cyber/Rapers-Socials",
-    "githubRepo": "nestoranzola481-cyber/Rapers-Socials",
-    "gitlabRepo": "",
-    "gitlabDomain": "",
-    "packageName": "com.rapperssocials.app",
-    "category": "Media",
-    "platform": "Android",
-    "size": "Varies",
-    "author": "nestoranzola481-cyber",
-    "officialSite": "",
-    "screenshots": [
-      "https://raw.githubusercontent.com/nestoranzola481-cyber/Rapers-Socials/main/fastlane/metadata/android/en-US/images/phoneScreenshots/01_feed_global.png",
-      "https://raw.githubusercontent.com/nestoranzola481-cyber/Rapers-Socials/main/fastlane/metadata/android/en-US/images/phoneScreenshots/02_perfil_mc.png",
-      "https://raw.githubusercontent.com/nestoranzola481-cyber/Rapers-Socials/main/fastlane/metadata/android/en-US/images/phoneScreenshots/03_cypher_live.png",
-      "https://raw.githubusercontent.com/nestoranzola481-cyber/Rapers-Socials/main/fastlane/metadata/android/en-US/images/phoneScreenshots/04_chat_cypher.png"
-    ],
-    "releaseKeyword": "apk"
-  },
-  {
     "id": "solenne",
     "name": "Solenne",
     "description": "Turn any Android phone into a Stream Deck, Apple StandBy clock, live synced-lyrics display & PC telemetry panel for Windows 11. Local-first, 5.8 MB Rust daemon, 0% idle CPU.",
@@ -60653,34 +60627,6 @@
       "https://raw.githubusercontent.com/scabarix/ApkDrop-microG-Installer/master/docs/preview.webp",
       "https://raw.githubusercontent.com/scabarix/ApkDrop-microG-Installer/master/docs/preview-settings.webp",
       "https://raw.githubusercontent.com/scabarix/ApkDrop-microG-Installer/master/docs/preview-details.webp"
-    ],
-    "releaseKeyword": "apk"
-  },
-  {
-    "id": "revanced-manager",
-    "name": "Revanced Manager",
-    "description": "💊 Application to use ReVanced on Android ",
-    "icon": "https://raw.githubusercontent.com/ReVanced/revanced-manager/main/assets/revanced-logo/revanced-logo.svg",
-    "version": "Latest",
-    "latestVersion": "Latest",
-    "downloadUrl": "#",
-    "repoUrl": "https://github.com/ReVanced/revanced-manager",
-    "githubRepo": "ReVanced/revanced-manager",
-    "gitlabRepo": "",
-    "gitlabDomain": "",
-    "packageName": "app.revanced.manager.flutter",
-    "category": "Utility",
-    "platform": "Android",
-    "size": "Varies",
-    "author": "ReVanced",
-    "officialSite": "",
-    "screenshots": [
-      "https://i.ibb.co/9wV3HGF/Git-Hub-Mark-Light.png",
-      "https://user-images.githubusercontent.com/13122796/178032563-d4e084b7-244e-4358-af50-26bde6dd4996.png",
-      "https://user-images.githubusercontent.com/13122796/178032351-9d9d5619-8ef7-470a-9eec-2744ece54553.png",
-      "https://user-images.githubusercontent.com/13122796/178032213-faf25ab8-0bc3-4a94-a730-b524c96df124.png",
-      "https://user-images.githubusercontent.com/93124920/270108715-d80743fa-b330-4809-b1e6-79fbdc60d09c.png",
-      "https://user-images.githubusercontent.com/13122796/178032714-c51c7492-0666-44ac-99c2-f003a695ab50.png"
     ],
     "releaseKeyword": "apk"
   },
