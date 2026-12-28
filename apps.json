@@ -61090,5 +61090,32 @@
       "https://raw.githubusercontent.com/rRemix/APlayer/compose/fastlane/metadata/android/en-US/images/phoneScreenshots/08.jpg"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "ibis-paint-morphe",
+    "name": "Ibis Paint Morphe",
+    "description": "ibisPaint X drawing app patched with Morphe: Prime features unlocked. Arm64 only.",
+    "icon": "https://play-lh.googleusercontent.com/Jc_gKnGxM5p4_FuWQ_v2k6HlMaCcExeIDt--PkcWrLj_VQ2OyMPhDaycC1s9wG3yOwjviVA4M1go0O-foAx0=s512",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://gitlab.com/Grininja/community-builds",
+    "githubRepo": "",
+    "gitlabRepo": "Grininja/community-builds",
+    "gitlabDomain": "",
+    "packageName": "jp.ne.ibis.ibispaintx.app",
+    "category": "Media",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "Morphe",
+    "officialSite": "",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/1VmwcTXf0GBW-C8YMQINxI-MQWdIAlhXWkCVQ1lLZTIPWyg-UkB5IY1uL_GKV5uRGj6_9L_hGQoYpNyL5LlHZ0Q=w526-h296-rw",
+      "https://play-lh.googleusercontent.com/1ykLwPhWJP_1CRoEfeVsV7sRN6YQV28Vm0fUIT3FuWinAfiJJPZLtgmm3o3yGu00klbLoWUKL13BFTSKPAgBP00=w526-h296-rw",
+      "https://play-lh.googleusercontent.com/2f7ZHB8ZIAH_aIYvWtOOw6IJEL_y-K1gBjMVjiVHy350qh8o3SgpEx2y5xOSS1LeRV838xWS8QQpgFSqHBzcNg=w526-h296-rw",
+      "https://play-lh.googleusercontent.com/52oC3ZJvG6rubJ84QhDAkCfX3YUOEDj2KlkbyOuWOo3iXA6M5GkQdLfANrwGrnFis1z-9lTrxfzoV5TxCNKw2ZU=w526-h296-rw",
+      "https://play-lh.googleusercontent.com/5WDru2NicinE_Xy1dm_YFiRVQ7UHWXmfsfVyDTK8OX6Bi7KtFoEw-sSWTQN6gldNpyT0NdFaBx9Sq4FSMABYtQ=w526-h296-rw"
+    ],
+    "releaseKeyword": "ibispaint-arm64-v8a"
   }
 ]
