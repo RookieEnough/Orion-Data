@@ -60709,5 +60709,31 @@
       "https://raw.githubusercontent.com/geoffreymainadigital/OldTweetDeck-Android/main/docs/screenshots/about.png"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "nabbo",
+    "name": "Nabbo",
+    "description": "Nabbo v0.2.4 Beta — free open-source video & audio downloader for Android. Grab any video. Keep it forever.",
+    "icon": "https://raw.githubusercontent.com/saha-likhon/Nabbo/main/fastlane/metadata/android/en-US/images/icon.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/saha-likhon/Nabbo",
+    "githubRepo": "saha-likhon/Nabbo",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.sahalikhon.nabbo",
+    "category": "Utility",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "saha-likhon",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/saha-likhon/Nabbo/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+      "https://raw.githubusercontent.com/saha-likhon/Nabbo/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
+      "https://raw.githubusercontent.com/saha-likhon/Nabbo/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png",
+      "https://raw.githubusercontent.com/saha-likhon/Nabbo/main/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
