@@ -24044,7 +24044,7 @@
     "icon": "https://f-droid.org/repo/com.celzero.bravedns/en-US/icon_1LYCbwQOGxYH9GDQZoFTraB2-nClFIEhkveS67mTONQ=.png",
     "version": "Latest",
     "latestVersion": "Latest",
-    "downloadUrl": "#",
+    "downloadUrl": "https://rethinkdns.com/",
     "repoUrl": "https://github.com/celzero/rethink-app",
     "githubRepo": "celzero/rethink-app",
     "gitlabRepo": "",
@@ -28126,7 +28126,7 @@
     "id": "usage-limit-viewer-mobile",
     "name": "Usage Limit Viewer Mobile",
     "description": "Know whats left, see what resets next.\nCodex, Claude, Antigravity, Grok, Kimi, Devin and Meta Muse - on your Phone and Home Screen.\nFully local and Open Source ",
-    "icon": "https://raw.githubusercontent.com/ZepiGit/Usage-Limit-Viewer-Mobile/main/docs%2F01-terracotta%2Fapp-icon.png",
+    "icon": "https://raw.githubusercontent.com/ZepiGit/Usage-Limit-Viewer-Mobile/main/docs/media/brand/app-icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
@@ -28141,13 +28141,10 @@
     "author": "ZepiGit",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/ZepiGit/Usage-Limit-Viewer-Mobile/main/docs%2F01-terracotta%2Fdevices.png",
-      "https://raw.githubusercontent.com/ZepiGit/Usage-Limit-Viewer-Mobile/main/docs%2F01-terracotta%2Frings-multiaccount.png",
-      "https://raw.githubusercontent.com/ZepiGit/Usage-Limit-Viewer-Mobile/main/docs%2F01-terracotta%2Fsummary-scopes.png",
-      "https://raw.githubusercontent.com/ZepiGit/Usage-Limit-Viewer-Mobile/main/docs%2F01-terracotta%2Fwidget-account-rings.png",
-      "https://raw.githubusercontent.com/ZepiGit/Usage-Limit-Viewer-Mobile/main/docs%2F01-terracotta%2Fwidget-mini-rings.png",
-      "https://raw.githubusercontent.com/ZepiGit/Usage-Limit-Viewer-Mobile/main/docs%2F01-terracotta%2Fwidget-usage-bars.png",
-      "https://raw.githubusercontent.com/ZepiGit/Usage-Limit-Viewer-Mobile/main/docs%2F01-terracotta%2Fwidgets-gallery.png"
+      "https://raw.githubusercontent.com/ZepiGit/Usage-Limit-Viewer-Mobile/main/docs/images/readme/01-hero-dark.png",
+      "https://raw.githubusercontent.com/ZepiGit/Usage-Limit-Viewer-Mobile/main/docs/images/readme/06-notifications-dark.png",
+      "https://raw.githubusercontent.com/ZepiGit/Usage-Limit-Viewer-Mobile/main/docs/images/readme/08-widgets-dark.png",
+      "https://raw.githubusercontent.com/ZepiGit/Usage-Limit-Viewer-Mobile/main/docs/images/readme/12-claude-moods-dark.png"
     ],
     "releaseKeyword": "apk"
   },
@@ -28582,7 +28579,7 @@
   {
     "id": "intertune",
     "name": "InterTune",
-    "description": "Material 3 music player for YouTube Music and your local files, in one queue. Recommendations that learn how you listen, song recognition, a home screen widget and spatial audio. No ads, no tracking.",
+    "description": "Free, open-source YouTube Music client for Android: recommendations that learn on your phone, casting, word-by-word lyrics, your own files in the same queue, and Android Auto. No ads, no tracking.",
     "icon": "https://raw.githubusercontent.com/ItzSkyeYT/InterTune/visionos-fix/fastlane/metadata/android/en-US/images/icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
@@ -40560,7 +40557,7 @@
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
-    "repoUrl": "https://github.com/Bkhangg/DenRecorder",
+    "repoUrl": "https://github.com/Bkhangg/DenRecorder-APK",
     "githubRepo": "Bkhangg/DenRecorder",
     "gitlabRepo": "",
     "gitlabDomain": "",
@@ -44830,7 +44827,7 @@
   },
   {
     "id": "ytm-rs",
-    "name": "Ytm Rs",
+    "name": "Aeri",
     "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
     "icon": "https://raw.githubusercontent.com/grapedjuice/ytm-rs/main/assets/icon/icon.png",
     "version": "Latest",
@@ -44847,12 +44844,9 @@
     "author": "grapedjuice",
     "officialSite": "",
     "screenshots": [
-      "https://grapedjuice.github.io/ytm-rs/img/app/now-playing-800.webp",
-      "https://grapedjuice.github.io/ytm-rs/img/app/jam-770.webp",
-      "https://grapedjuice.github.io/ytm-rs/img/app/transfer-1105.webp",
-      "https://grapedjuice.github.io/ytm-rs/img/app/jp-800.webp",
-      "https://grapedjuice.github.io/ytm-rs/img/app/home-tall-720.webp",
-      "https://grapedjuice.github.io/ytm-rs/img/app/material3-800.webp"
+      "https://raw.githubusercontent.com/grapedjuice/ytm-rs/main/docs/readme/v3/hero.webp",
+      "https://raw.githubusercontent.com/grapedjuice/ytm-rs/main/docs/readme/v3/themes-grid.webp",
+      "https://raw.githubusercontent.com/grapedjuice/ytm-rs/main/docs/readme/v3/features.webp"
     ],
     "releaseKeyword": "apk"
   },
@@ -47542,7 +47536,7 @@
   {
     "id": "expense-tracker",
     "name": "Expense Tracker",
-    "description": "Android personal finance & expense tracker app with multiple wallets, custom categories, donut chart insights, and secure local storage",
+    "description": "100% offline Android personal finance & expense tracker with nested wallets, transfers, monthly budgets, recurring rules, 6-month analytics, multi-currency support, AMOLED theme, JSON/CSV backup & restore, and biometric app lock.",
     "icon": "https://raw.githubusercontent.com/priyanshu2306/Expense_tracker/master/app/src/main/ic_launcher-playstore.png",
     "version": "Latest",
     "latestVersion": "Latest",
@@ -49565,7 +49559,7 @@
     "id": "euthopiar",
     "name": "Euthopiar",
     "description": "🎬 Euthopiar — a free, open-source Netflix-style Android app for streaming movies, TV series & anime. Built with Kotlin + Jetpack Compose, supports Nuvio plugins.",
-    "icon": "https://raw.githubusercontent.com/TheARCreactorGUY/Euthopiar/main/app/src/main/ic_launcher-playstore.png",
+    "icon": "https://raw.githubusercontent.com/TheARCreactorGUY/Euthopiar/main/screenshots/logo.jpg",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
@@ -49628,7 +49622,7 @@
     "gitlabRepo": "",
     "gitlabDomain": "",
     "packageName": "net.aliasvault.app",
-    "category": "Productivity",
+    "category": "Privacy",
     "platform": "Android",
     "size": "Varies",
     "author": "aliasvault",
@@ -49688,11 +49682,13 @@
     "author": "DhruvilGovani",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/DhruvilGovani/Glimpse/main/assets/home.png",
-      "https://raw.githubusercontent.com/DhruvilGovani/Glimpse/main/assets/browse.png",
-      "https://raw.githubusercontent.com/DhruvilGovani/Glimpse/main/assets/player_cover.png",
-      "https://raw.githubusercontent.com/DhruvilGovani/Glimpse/main/assets/lyrics_glow.png",
-      "https://raw.githubusercontent.com/DhruvilGovani/Glimpse/main/assets/video_player.png"
+      "https://raw.githubusercontent.com/DhruvilGovani/Glimpse/main/assets/screenshots/home-default.png",
+      "https://raw.githubusercontent.com/DhruvilGovani/Glimpse/main/assets/screenshots/browse.png",
+      "https://raw.githubusercontent.com/DhruvilGovani/Glimpse/main/assets/screenshots/pdf-viewer.png",
+      "https://raw.githubusercontent.com/DhruvilGovani/Glimpse/main/assets/screenshots/text-viewer.png",
+      "https://raw.githubusercontent.com/DhruvilGovani/Glimpse/main/assets/screenshots/music-player.png",
+      "https://raw.githubusercontent.com/DhruvilGovani/Glimpse/main/assets/screenshots/music-lyrics.png",
+      "https://raw.githubusercontent.com/DhruvilGovani/Glimpse/main/assets/screenshots/video-player.png"
     ],
     "releaseKeyword": "apk"
   },
@@ -53070,7 +53066,7 @@
   {
     "id": "shuttle",
     "name": "ShuttleGate",
-    "description": "A lightweight Android VPN client for OpenVPN, WireGuard and AmneziaWG.",
+    "description": "A lightweight Android VPN client for OpenVPN, WireGuard, AmneziaWG and IKEv2.",
     "icon": "https://raw.githubusercontent.com/meishah/shuttle/main/shuttle-icon-correct.png",
     "version": "Latest",
     "latestVersion": "Latest",
@@ -53627,7 +53623,7 @@
   },
   {
     "id": "pikamusic",
-    "name": "pikamusic",
+    "name": "Pika Music",
     "description": "Pika Music - Open-source Android music player by Saurav Verse",
     "icon": "https://raw.githubusercontent.com/sauravverse1-ship-it/PikaMusic/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
     "version": "Latest",
@@ -55262,7 +55258,7 @@
     "gitlabRepo": "",
     "gitlabDomain": "",
     "packageName": "com.mh4u.native",
-    "category": "Media",
+    "category": "Games",
     "platform": "Android",
     "size": "Varies",
     "author": "khorne-hub",
@@ -55398,7 +55394,7 @@
   {
     "id": "linkgrabber",
     "name": "LinkGrabber",
-    "description": "Link Grabber lets you quickly collect links from Facebook, YouTube, Instagram, and TikTok while watching reels. Just tap the floating button over a video to save its link, then copy all your links at once and batch-download them in the Stream Sniffer app.\n\nAndroid may flag it as a virus or a sensitive data collector. For your information, this app is completely open source, and we do not collect any users' information.\n\nIf Android somehow flags it, you should temporarily disable the Play Store or any other app that is preventing you from installing it. Then, after installation, re-enable those apps you have disabled. Give the necessary permissions to the app.\n\nStream Sniffer will be coming soon to this store.",
+    "description": "Link Grabber is an Android browser that collects reel and video links from Facebook, Instagram, TikTok and YouTube. Just open a profile or playlist and tap Run: it scrolls through the page, gathers the links. You can copy them all or save them as a TXT or CSV file.",
     "icon": "https://raw.githubusercontent.com/ahnafatef10/LinkGrabber/main/icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
@@ -56716,7 +56712,7 @@
     "category": "Media",
     "platform": "Android",
     "size": "Varies",
-    "author": "Dhruvil Govani",
+    "author": "DhruvilGovani",
     "officialSite": "",
     "screenshots": [
       "https://raw.githubusercontent.com/DhruvilGovani/Moments/main/assets/timeline-light.jpg",
@@ -59532,7 +59528,7 @@
   {
     "id": "k-share",
     "name": "K Share",
-    "description": "Fast, offline file transfer between Android phones and Wear OS watches",
+    "description": "Fast, offline, encrypted file transfer between Android phones, Wear OS watches, and any browser.",
     "icon": "https://raw.githubusercontent.com/kazikate/K-Share/main/fastlane/metadata/android/en-US/images/icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
@@ -59630,7 +59626,7 @@
     "gitlabRepo": "",
     "gitlabDomain": "",
     "packageName": "com.fahadali.lumora",
-    "category": "Utility",
+    "category": "Media",
     "platform": "Android",
     "size": "Varies",
     "author": "fahadalijaved",
@@ -59687,7 +59683,7 @@
     "githubRepo": "rynlorixw/Tomeki",
     "gitlabRepo": "",
     "gitlabDomain": "",
-    "packageName": "com.tomeki.reader",
+    "packageName": "com.tomeki.reader.debug",
     "category": "Anime",
     "platform": "Android",
     "size": "Varies",
@@ -59695,11 +59691,12 @@
     "officialSite": "",
     "screenshots": [
       "https://raw.githubusercontent.com/rynlorixw/Tomeki/Tomeki/docs/readme/screens/android-library.png",
+      "https://raw.githubusercontent.com/rynlorixw/Tomeki/Tomeki/docs/readme/screens/android-status.png",
       "https://raw.githubusercontent.com/rynlorixw/Tomeki/Tomeki/docs/readme/screens/android-reader.png",
-      "https://raw.githubusercontent.com/rynlorixw/Tomeki/Tomeki/docs/readme/screens/android-discover.png",
       "https://raw.githubusercontent.com/rynlorixw/Tomeki/Tomeki/docs/readme/screens/android-palette.png",
       "https://raw.githubusercontent.com/rynlorixw/Tomeki/Tomeki/docs/readme/screens/windows-grid.png",
-      "https://raw.githubusercontent.com/rynlorixw/Tomeki/Tomeki/docs/readme/screens/windows-list.png"
+      "https://raw.githubusercontent.com/rynlorixw/Tomeki/Tomeki/docs/readme/screens/windows-list.png",
+      "https://raw.githubusercontent.com/rynlorixw/Tomeki/Tomeki/docs/readme/screens/windows-settings.png"
     ],
     "releaseKeyword": "apk"
   },
@@ -59944,7 +59941,7 @@
   {
     "id": "cswalls",
     "name": "Cswalls",
-    "description": "A revived virsion of telewalls with deep level features and better ui ux improvements.",
+    "description": "A revived version of telewalls with deep customisation and feature to add public channel as many and no need to make a private channel.\n\n@cswalls has 600+ 4k wallpapers free at your homepage \n\ngo and check it out..",
     "icon": "https://raw.githubusercontent.com/ehsaanullah0/cswalls/main/app/cropped_circle_image.png",
     "version": "Latest",
     "latestVersion": "Latest",
