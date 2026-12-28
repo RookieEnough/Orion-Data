@@ -21308,7 +21308,7 @@
     "id": "newpipe-material",
     "name": "WizeStream",
     "description": "Material 3-focused independent fork of NewPipe for Android, with dynamic themes, visual polish, signed releases, and preserved NewPipe behavior.",
-    "icon": "https://raw.githubusercontent.com/wizdom13/NewPipe_Material/9d322938a33fe86d2d9b405f8f576ec53c4ea734/.idea/icon.svg",
+    "icon": "https://raw.githubusercontent.com/wizdom13/WizeStream/refs/heads/pipe/fastlane/metadata/android/en-US/images/icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
@@ -53524,9 +53524,16 @@
     "author": "jhaa2k",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/jhaa2k/Typolab/976b4442548a553c73c16278cfb6e97f85a444bd/docs/screenshots/01-editor-layers.png",
-      "https://raw.githubusercontent.com/jhaa2k/Typolab/976b4442548a553c73c16278cfb6e97f85a444bd/docs/screenshots/02-text-presets.png",
-      "https://raw.githubusercontent.com/jhaa2k/Typolab/976b4442548a553c73c16278cfb6e97f85a444bd/docs/screenshots/03-position-nudge.png"
+      "https://raw.githubusercontent.com/jhaa2k/Typolab/f63c82f5c6f2339f102f3f732443d6cac20f720d/docs/store-screenshots/01-editor.png",
+      "https://raw.githubusercontent.com/jhaa2k/Typolab/f63c82f5c6f2339f102f3f732443d6cac20f720d/docs/store-screenshots/02-typography.png",
+      "https://raw.githubusercontent.com/jhaa2k/Typolab/f63c82f5c6f2339f102f3f732443d6cac20f720d/docs/store-screenshots/03-text-presets.png",
+      "https://raw.githubusercontent.com/jhaa2k/Typolab/f63c82f5c6f2339f102f3f732443d6cac20f720d/docs/store-screenshots/04-layers.png",
+      "https://raw.githubusercontent.com/jhaa2k/Typolab/f63c82f5c6f2339f102f3f732443d6cac20f720d/docs/store-screenshots/05-precision.png",
+      "https://raw.githubusercontent.com/jhaa2k/Typolab/f63c82f5c6f2339f102f3f732443d6cac20f720d/docs/store-screenshots/06-vector-shapes.png",
+      "https://raw.githubusercontent.com/jhaa2k/Typolab/f63c82f5c6f2339f102f3f732443d6cac20f720d/docs/store-screenshots/07-color-and-style.png",
+      "https://raw.githubusercontent.com/jhaa2k/Typolab/f63c82f5c6f2339f102f3f732443d6cac20f720d/docs/store-screenshots/08-effects.png",
+      "https://raw.githubusercontent.com/jhaa2k/Typolab/f63c82f5c6f2339f102f3f732443d6cac20f720d/docs/store-screenshots/09-canvas.png",
+      "https://raw.githubusercontent.com/jhaa2k/Typolab/f63c82f5c6f2339f102f3f732443d6cac20f720d/docs/store-screenshots/10-export.png"
     ],
     "releaseKeyword": "apk"
   },
@@ -54858,7 +54865,7 @@
     "id": "bravepipe",
     "name": "BravePipe",
     "description": "A libre lightweight streaming front-end for Android.\nDue to restrictive project policy, the NewPipeTeam refuses to add platforms that they find offensive. This fork (BravePipe) will not be as restrictive. As long as the platforms work in the spirit of free speech, they could be integrated.\n\nNevertheless, platforms that promote pornography or other degrading things will NOT be included here.",
-    "icon": "https://raw.githubusercontent.com/bravepipeproject/BravePipe/dev/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "icon": "https://raw.githubusercontent.com/bravepipeproject/BravePipe/refs/heads/dev/app/src/brave/res/mipmap-xxxhdpi/ic_launcher.png",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
@@ -55024,7 +55031,7 @@
     "id": "khattati",
     "name": "خطتي (Khattati)",
     "description": "خطط الرياضيات اليومية والسنوية للصفوف الابتدائية الستة في العراق. ٥٠٣ موضوعات، أمثلة محلولة، وتوزيع الدروس حسب الدوام والعطل. ٤٧ تصميمًا للطباعة ومشاركة PDF دون إنترنت.",
-    "icon": "https://raw.githubusercontent.com/ALI-IQ12/Plan/orion-media/store/2.6.0/icon.png",
+    "icon": "https://raw.githubusercontent.com/ALI-IQ12/Plan/e751d2817bde96d7f965fac2bf4b229b884a6b5c/store/3.1.1/icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
@@ -55039,12 +55046,12 @@
     "author": "ALI-IQ12",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/ALI-IQ12/Plan/orion-media/store/2.6.0/daily.png",
-      "https://raw.githubusercontent.com/ALI-IQ12/Plan/orion-media/store/2.6.0/annual.png",
-      "https://raw.githubusercontent.com/ALI-IQ12/Plan/orion-media/store/2.6.0/designs.png",
-      "https://raw.githubusercontent.com/ALI-IQ12/Plan/orion-media/store/2.6.0/integers.png",
-      "https://raw.githubusercontent.com/ALI-IQ12/Plan/orion-media/store/2.6.0/schedule.png",
-      "https://raw.githubusercontent.com/ALI-IQ12/Plan/orion-media/store/2.6.0/addition.png"
+      "https://raw.githubusercontent.com/ALI-IQ12/Plan/e751d2817bde96d7f965fac2bf4b229b884a6b5c/store/3.1.1/01-daily.png",
+      "https://raw.githubusercontent.com/ALI-IQ12/Plan/e751d2817bde96d7f965fac2bf4b229b884a6b5c/store/3.1.1/02-annual.png",
+      "https://raw.githubusercontent.com/ALI-IQ12/Plan/e751d2817bde96d7f965fac2bf4b229b884a6b5c/store/3.1.1/03-paper.png",
+      "https://raw.githubusercontent.com/ALI-IQ12/Plan/e751d2817bde96d7f965fac2bf4b229b884a6b5c/store/3.1.1/04-designs.png",
+      "https://raw.githubusercontent.com/ALI-IQ12/Plan/e751d2817bde96d7f965fac2bf4b229b884a6b5c/store/3.1.1/05-calendar.png",
+      "https://raw.githubusercontent.com/ALI-IQ12/Plan/e751d2817bde96d7f965fac2bf4b229b884a6b5c/store/3.1.1/06-editor.png"
     ],
     "releaseKeyword": "apk"
   },
@@ -55333,14 +55340,18 @@
     "author": "ManasSoni-2009",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/pulse-dark.png",
-      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/pulse-light-rose.png",
-      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/quicklog-friend-paid.png",
-      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/ledger-dark.png",
-      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/people-dark.png",
-      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/onboarding-split.png",
-      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/circle-simplify.png",
-      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/friend-drawer.png"
+      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/pulse-dark.png?v=2",
+      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/pulse-light-rose.png?v=2",
+      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/quicklog-friend-paid.png?v=2",
+      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/people-dark.png?v=2",
+      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/circle-simplify.png?v=2",
+      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/group-live-sync.png?v=2",
+      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/friend-drawer.png?v=2",
+      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/ledger-dark.png?v=2",
+      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/onboarding-split.png?v=2",
+      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/v2-update-tour.png?v=2",
+      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/preferences-cloud.png?v=2",
+      "https://raw.githubusercontent.com/ManasSoni-2009/expend/main/docs/screenshots/desktop-3pane.png?v=2"
     ],
     "releaseKeyword": "apk"
   },
