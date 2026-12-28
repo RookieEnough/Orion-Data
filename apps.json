@@ -6569,31 +6569,6 @@
     "releaseKeyword": "apk"
   },
   {
-    "id": "flicky",
-    "name": "Flicky",
-    "description": " FDroid Client for mainly wide screen / TV friendly. ",
-    "icon": "https://f-droid.org/repo/app.flicky/en-US/icon_0Hcayr9Y_0c8BO9dwoKVc2kD4MUwzKA4gs41JkMfFjc=.png",
-    "version": "Latest",
-    "latestVersion": "Latest",
-    "downloadUrl": "https://github.com/mlm-games/flicky",
-    "repoUrl": "https://github.com/mlm-games/flicky",
-    "githubRepo": "mlm-games/flicky",
-    "gitlabRepo": "",
-    "gitlabDomain": "",
-    "packageName": "",
-    "category": "Utility",
-    "platform": "TV",
-    "size": "Varies",
-    "author": "mlm-games",
-    "officialSite": "https://github.com/mlm-games/flicky",
-    "screenshots": [
-      "https://f-droid.org/repo/app.flicky/en-US/tvScreenshots/Screenshot_20250816_134943.png",
-      "https://f-droid.org/repo/app.flicky/en-US/tvScreenshots/Screenshot_20250816_135001.png",
-      "https://f-droid.org/repo/app.flicky/en-US/tvScreenshots/Screenshot_20250816_135021.png",
-      "https://f-droid.org/repo/app.flicky/en-US/tvScreenshots/Screenshot_20250816_135316.png"
-    ]
-  },
-  {
     "id": "whatsappcleaner",
     "name": "WhatsAppCleaner",
     "description": "Cleaner for WhatsApp - Clean WhatsApp's Redundant Media Files from Storage.",
@@ -21899,27 +21874,6 @@
       "https://raw.githubusercontent.com/mgitlabs/Gesture-Launcher/refs/heads/main/assets/Screenshot_20260611-052305.png",
       "https://raw.githubusercontent.com/mgitlabs/Gesture-Launcher/refs/heads/main/assets/Screenshot_20260611-052316.png"
     ],
-    "releaseKeyword": "apk"
-  },
-  {
-    "id": "accrescent",
-    "name": "Accrescent",
-    "description": "A novel Android app store focused on security, privacy, and usability",
-    "icon": "https://raw.githubusercontent.com/accrescent/accrescent/main/.icon-round.png",
-    "version": "Latest",
-    "latestVersion": "Latest",
-    "downloadUrl": "#",
-    "repoUrl": "https://github.com/accrescent/accrescent",
-    "githubRepo": "accrescent/accrescent",
-    "gitlabRepo": "",
-    "gitlabDomain": "",
-    "packageName": "app.accrescent.client",
-    "category": "Utility",
-    "platform": "Android",
-    "size": "Varies",
-    "author": "accrescent",
-    "officialSite": "",
-    "screenshots": [],
     "releaseKeyword": "apk"
   },
   {
