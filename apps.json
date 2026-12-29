@@ -64213,5 +64213,34 @@
       "https://raw.githubusercontent.com/Amaterasu106/blend/main/screenshots/ai-stage.png"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "zenfront",
+    "name": "ZenFront",
+    "description": "Zenfront — a calmer Android launcher. Zen Orb, moods, and a home screen that breathes. Tester builds in Releases.",
+    "icon": "https://raw.githubusercontent.com/souffrontj/ZENFRONT-/main/icon.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/souffrontj/ZENFRONT-",
+    "githubRepo": "souffrontj/ZENFRONT-",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.sffrlabs.zenfront",
+    "category": "Customization",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "souffrontj",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/souffrontj/ZENFRONT-/main/screenshots/01_home_1080x1920.jpg",
+      "https://raw.githubusercontent.com/souffrontj/ZENFRONT-/main/screenshots/02_today_1080x1920.jpg",
+      "https://raw.githubusercontent.com/souffrontj/ZENFRONT-/main/screenshots/03_feed_1080x1920.jpg",
+      "https://raw.githubusercontent.com/souffrontj/ZENFRONT-/main/screenshots/04_search_1080x1920.jpg",
+      "https://raw.githubusercontent.com/souffrontj/ZENFRONT-/main/screenshots/09_space_1080x1920.jpg",
+      "https://raw.githubusercontent.com/souffrontj/ZENFRONT-/main/screenshots/10_drawer_1080x1920.jpg",
+      "https://raw.githubusercontent.com/souffrontj/ZENFRONT-/main/screenshots/06_freeform_1080x1920.jpg"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
