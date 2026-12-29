@@ -1061,7 +1061,7 @@
   },
   {
     "id": "microG-re",
-    "name": "MicroG Morphe",
+    "name": "Morphe MicroG",
     "description": "A free, open-source implementation of Google Play Services. Required to sign into Google accounts on Morphe apps.",
     "icon": "https://raw.githubusercontent.com/Azt36/Orion-Store-assets-repo/refs/heads/main/Morphe%20MicroG/IMG-20261226-WA0000.jpg",
     "version": "Latest",
@@ -22461,32 +22461,33 @@
   {
     "id": "thor",
     "name": "Thor",
-    "description": "Thor - Android App Manager and App Installer utility. Freeze, manage and install apps -Root, Shizuku and Dhizuku supported. ",
-    "icon": "https://raw.githubusercontent.com/trinadhthatakula/Thor/master/app/src/main/thor_drawn-playstore.png",
+    "description": "Thor - Android App Manager and App Installer utility",
+    "icon": "https://gitlab.com/uploads/-/system/project/avatar/85475293/icon.png?v=1798480010",
     "version": "Latest",
     "latestVersion": "Latest",
-    "downloadUrl": "#",
-    "repoUrl": "https://github.com/trinadhthatakula/Thor",
-    "githubRepo": "trinadhthatakula/Thor",
-    "gitlabRepo": "",
-    "gitlabDomain": "",
+    "downloadUrl": "",
+    "repoUrl": "https://gitlab.com/thor-app/Thor",
+    "githubRepo": "",
+    "gitlabRepo": "thor-app/Thor",
+    "gitlabDomain": "gitlab.com",
     "packageName": "com.valhalla.thor",
     "category": "Utility",
     "platform": "Android",
     "size": "Varies",
-    "author": "trinadhthatakula",
+    "author": "thor-app",
     "officialSite": "",
     "screenshots": [
       "https://apt.izzysoft.de/fdroid/repo/com.valhalla.thor/en-US/phoneScreenshots/0.png",
       "https://apt.izzysoft.de/fdroid/repo/com.valhalla.thor/en-US/phoneScreenshots/1.png",
+      "https://apt.izzysoft.de/fdroid/repo/com.valhalla.thor/en-US/phoneScreenshots/2.png",
       "https://apt.izzysoft.de/fdroid/repo/com.valhalla.thor/en-US/phoneScreenshots/3.png",
       "https://apt.izzysoft.de/fdroid/repo/com.valhalla.thor/en-US/phoneScreenshots/4.png",
       "https://apt.izzysoft.de/fdroid/repo/com.valhalla.thor/en-US/phoneScreenshots/5.png",
       "https://apt.izzysoft.de/fdroid/repo/com.valhalla.thor/en-US/phoneScreenshots/6.png",
-      "https://apt.izzysoft.de/fdroid/repo/com.valhalla.thor/en-US/phoneScreenshots/7.png",
-      "https://raw.githubusercontent.com/trinadhthatakula/Thor/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/0.png"
+      "https://apt.izzysoft.de/fdroid/repo/com.valhalla.thor/en-US/phoneScreenshots/7.png"
     ],
-    "releaseKeyword": "apk"
+    "releaseKeyword": "apk",
+    "codebergRepo": ""
   },
   {
     "id": "roxum-ide",
@@ -40553,7 +40554,7 @@
     "id": "denrecorder",
     "name": "DenRecorder",
     "description": "DenRecorder - a small, fast screen recorder for Android (native MediaCodec, no ads, EN/VI)",
-    "icon": "https://raw.githubusercontent.com/Bkhangg/DenRecorder/main/docs/icon.png",
+    "icon": "https://raw.githubusercontent.com/Bkhangg/DenRecorder-APK/main/docs/icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
@@ -45976,7 +45977,7 @@
     "id": "vyra",
     "name": "VYRA",
     "description": "Vyra is a thoughtfully designed offline music player built for people who love their music. Enjoy your local music library with a clean interface Smooth playback and a focused in listening experience.",
-    "icon": "https://raw.githubusercontent.com/IconicAashu/VYRA/refs/heads/main/Screenshot/Minimal%20White%20Play%20Music%20Icon.png",
+    "icon": "https://raw.githubusercontent.com/IconicAashu/VYRA/refs/heads/main/assets/branding/vyra_icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
@@ -45991,11 +45992,10 @@
     "author": "IconicAashu",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/IconicAashu/VYRA/refs/heads/main/Screenshot/Screenshot_20261223_220158_VYRA.jpg",
-      "https://raw.githubusercontent.com/IconicAashu/VYRA/refs/heads/main/Screenshot/Screenshot_20261223_220247_VYRA.jpg",
-      "https://raw.githubusercontent.com/IconicAashu/VYRA/refs/heads/main/Screenshot/Screenshot_20261223_220259_VYRA.jpg",
-      "https://raw.githubusercontent.com/IconicAashu/VYRA/refs/heads/main/Screenshot/Screenshot_20261223_220305_VYRA.jpg",
-      "https://raw.githubusercontent.com/IconicAashu/VYRA/refs/heads/main/Screenshot/Screenshot_20261223_220309_VYRA.jpg"
+      "https://raw.githubusercontent.com/IconicAashu/VYRA/refs/heads/main/Screenshot/player.jpg",
+      "https://raw.githubusercontent.com/IconicAashu/VYRA/refs/heads/main/Screenshot/home.jpg",
+      "https://raw.githubusercontent.com/IconicAashu/VYRA/refs/heads/main/Screenshot/songs.jpg",
+      "https://raw.githubusercontent.com/IconicAashu/VYRA/refs/heads/main/Screenshot/library.jpg"
     ],
     "releaseKeyword": "apk"
   },
@@ -59528,7 +59528,7 @@
   {
     "id": "k-share",
     "name": "K Share",
-    "description": "Fast, offline, encrypted file transfer between Android phones, Wear OS watches, and any browser.",
+    "description": "Fast, offline, encrypted file transfer between Android phones, Android TV, Wear OS watches, Windows, Linux, and any browser.",
     "icon": "https://raw.githubusercontent.com/kazikate/K-Share/main/fastlane/metadata/android/en-US/images/icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
