@@ -64242,5 +64242,88 @@
       "https://raw.githubusercontent.com/souffrontj/ZENFRONT-/main/screenshots/06_freeform_1080x1920.jpg"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "lite-wallpaper",
+    "name": "lite wallpaper",
+    "description": "Zero-copy native Windows x64 live wallpaper, desktop tools & widget engine built with pure Rust, Direct3D 11, Direct2D, and Media Foundation",
+    "icon": "https://raw.githubusercontent.com/HM-dev3/lite-wallpaper/main/logo.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "https://github.com/HM-dev3/lite-wallpaper",
+    "repoUrl": "",
+    "githubRepo": "",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "",
+    "category": "Utility",
+    "platform": "PC",
+    "size": "Varies",
+    "author": "HM-dev3",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/HM-dev3/lite-wallpaper/main/docs/images/hero-banner.png",
+      "https://raw.githubusercontent.com/HM-dev3/lite-wallpaper/main/docs/images/real-island-modes.png",
+      "https://raw.githubusercontent.com/HM-dev3/lite-wallpaper/main/docs/images/real-lockscreen.png"
+    ],
+    "releaseKeyword": "apk"
+  },
+  {
+    "id": "porter",
+    "name": "Porter",
+    "description": "ADB access for your apps. A minimal, maintained Shizuku fork.",
+    "icon": "https://opengraph.githubassets.com/cbfdc8126e0d1008e00be251c7a41e9352d96582d5f4bd5adc8929e7144a206a/d4rken-org/porter",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/d4rken-org/porter",
+    "githubRepo": "d4rken-org/porter",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "moe.shizuku.privileged.api",
+    "category": "Utility",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "d4rken-org",
+    "officialSite": "",
+    "screenshots": [
+      "https://github.com/d4rken-org/porter/raw/main/fastlane/metadata/android/en-US/images/phoneScreenshots/6_apps_dark.png",
+      "https://github.com/d4rken-org/porter/raw/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1_home_running.png",
+      "https://github.com/d4rken-org/porter/raw/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2_apps.png",
+      "https://github.com/d4rken-org/porter/raw/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3_home_compatibility.png",
+      "https://github.com/d4rken-org/porter/raw/main/fastlane/metadata/android/en-US/images/phoneScreenshots/4_home_setup.png",
+      "https://github.com/d4rken-org/porter/raw/main/fastlane/metadata/android/en-US/images/phoneScreenshots/5_settings.png"
+    ],
+    "releaseKeyword": "apk"
+  },
+  {
+    "id": "openmanager",
+    "name": "OpenManager",
+    "description": "Dual-panel Android file manager & reverse engineering suite (MT Manager alternative). DEX/Smali & HEX editor, Apktool, AntiSplit, ARSC/AXML editor, Shizuku & Root.",
+    "icon": "https://raw.githubusercontent.com/uamo11/OpenManager/main/fastlane/metadata/android/en-US/images/icon.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/uamo11/OpenManager",
+    "githubRepo": "uamo11/OpenManager",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.y.om",
+    "category": "Utility",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "uamo11",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/uamo11/OpenManager/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+      "https://raw.githubusercontent.com/uamo11/OpenManager/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
+      "https://raw.githubusercontent.com/uamo11/OpenManager/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png",
+      "https://raw.githubusercontent.com/uamo11/OpenManager/main/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png",
+      "https://raw.githubusercontent.com/uamo11/OpenManager/main/fastlane/metadata/android/en-US/images/phoneScreenshots/5.png",
+      "https://raw.githubusercontent.com/uamo11/OpenManager/main/fastlane/metadata/android/en-US/images/phoneScreenshots/6.png",
+      "https://raw.githubusercontent.com/uamo11/OpenManager/main/fastlane/metadata/android/en-US/images/phoneScreenshots/7.png",
+      "https://raw.githubusercontent.com/uamo11/OpenManager/main/fastlane/metadata/android/en-US/images/phoneScreenshots/8.png"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
