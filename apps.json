@@ -64135,5 +64135,83 @@
       "https://raw.githubusercontent.com/mmmmmmbbcvb-eng/Dial/main/docs/screenshots/customize.jpg"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "dotsgrain",
+    "name": "Dotsgrain",
+    "description": "DotsGrain — Flutter dot-matrix camera, film-grain photo editor & export studio with 14 artistic frames and 4 dot styles",
+    "icon": "https://raw.githubusercontent.com/rillsussy/dotsgrain/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/rillsussy/dotsgrain",
+    "githubRepo": "rillsussy/dotsgrain",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.dotgrain.dotgrain",
+    "category": "Media",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "rillsussy",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/rillsussy/dotsgrain/main/docs/screenshots/01-hero.png",
+      "https://raw.githubusercontent.com/rillsussy/dotsgrain/main/docs/screenshots/02-frames.png",
+      "https://raw.githubusercontent.com/rillsussy/dotsgrain/main/docs/screenshots/03-dot-styles.png",
+      "https://raw.githubusercontent.com/rillsussy/dotsgrain/main/docs/screenshots/04-fine-tune.png",
+      "https://raw.githubusercontent.com/rillsussy/dotsgrain/main/docs/screenshots/05-export-ready.png"
+    ],
+    "releaseKeyword": "apk"
+  },
+  {
+    "id": "stream-sniffer",
+    "name": "Stream Sniffer",
+    "description": "Stream Sniffer helps you download videos from Facebook, YouTube, TikTok, Instagram and more using yt-dlp. Choose your quality. Got a pile of videos you want to save? Paste their links into Batch do...",
+    "icon": "https://raw.githubusercontent.com/ahnafatef10/StreamSniffer/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/ahnafatef10/StreamSniffer",
+    "githubRepo": "ahnafatef10/StreamSniffer",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "io.github.ahnafatef10.streamsniffer",
+    "category": "Utility",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "ahnafatef10",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/ahnafatef10/StreamSniffer/main/screenshot_1.jpg",
+      "https://raw.githubusercontent.com/ahnafatef10/StreamSniffer/main/screenshot_2.jpg",
+      "https://raw.githubusercontent.com/ahnafatef10/StreamSniffer/main/screenshot_3.jpg",
+      "https://raw.githubusercontent.com/ahnafatef10/StreamSniffer/main/screenshot_4.jpg"
+    ],
+    "releaseKeyword": "apk"
+  },
+  {
+    "id": "blend",
+    "name": "Blend",
+    "description": "BLEND — Pure OLED edge-blended quick switcher, Circle Dial, and AI side overlay for Android (Kotlin + Jetpack Compose)",
+    "icon": "https://raw.githubusercontent.com/Amaterasu106/blend/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/Amaterasu106/blend",
+    "githubRepo": "Amaterasu106/blend",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.blend.app",
+    "category": "Utility",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "Amaterasu106",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Amaterasu106/blend/main/screenshots/sound-mode.png",
+      "https://raw.githubusercontent.com/Amaterasu106/blend/main/screenshots/app-drawer.png",
+      "https://raw.githubusercontent.com/Amaterasu106/blend/main/screenshots/ai-stage.png"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
