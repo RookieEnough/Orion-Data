@@ -33992,32 +33992,6 @@
     "releaseKeyword": "apk"
   },
   {
-    "id": "media-kolfat",
-    "name": "MEDIA KOLFAT ",
-    "description": "MEDIA KOLFAT makes it easier to discover, browse and organize your personal photos and videos. It focuses on predictable, local-first workflows, EXIF/date-based organization, duplicate detection and a dark desktop interface, without subscriptions, advertising or mandatory cloud uploads.",
-    "icon": "https://raw.githubusercontent.com/1n50mn14c933k/MEDIA_KOLFAT/main/assets/media-kolfat-logo.png",
-    "version": "Latest",
-    "latestVersion": "Latest",
-    "downloadUrl": "https://github.com/1n50mn14c933k/MEDIA_KOLFAT/releases/download/v2.0.0/MEDIA_KOLFAT_2.0.0_Setup.exe",
-    "repoUrl": "",
-    "githubRepo": "",
-    "gitlabRepo": "",
-    "gitlabDomain": "",
-    "packageName": "",
-    "category": "Media",
-    "platform": "PC",
-    "size": "Varies",
-    "author": "1N50MN14C933K",
-    "officialSite": "",
-    "screenshots": [
-      "https://kolfat.app/assets/media-kolfat-2-guide/screenshots/01-01-first-launch-guided.png",
-      "https://kolfat.app/assets/media-kolfat-2-guide/screenshots/01-02-performance-check-complete.png",
-      "https://kolfat.app/assets/media-kolfat-2-guide/screenshots/01-03-welcome-source-choices.png",
-      "https://kolfat.app/assets/media-kolfat-2-guide/screenshots/01-04-about-version.png"
-    ],
-    "releaseKeyword": "apk"
-  },
-  {
     "id": "blackdex-re",
     "name": "BlackDex RE",
     "description": "BlackDex is an Android unpack(dexdump) tool, it supports Android 5.0~12 and need not rely to any environment. BlackDex can run on any Android mobile phone or emulator, you can unpack APK File in several seconds.",
