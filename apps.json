@@ -60437,8 +60437,8 @@
   {
     "id": "eenigmapdf",
     "name": "EEnigmaPDF",
-    "description": "📄 Edita cualquier PDF, divide, comprime, firma, numera — todo local. 🔒 Sin spyware. Sin anuncios. Sin permisos raros. 🆓 Gratis. Para siempre.",
-    "icon": "https://raw.githubusercontent.com/EEnigma06/EEnigmaPDF/94ab263fec1dc5a8e89f312b2baf35fb5801906c/app/src/main/res/drawable-hdpi/ic_my_icon_eenigmapdf.png",
+    "description": "Suite profesional de edición PDF 100% local para Android con motor híbrido Rust (WebAssembly) + Kotlin + PdfRenderer, Modo Arquitecto, Escáner estilo Lens con OCR sin conexión, Modo Studio Pro e Impresión Wi-Fi. Gratis, sin anuncios y sin nube.",
+    "icon": "https://raw.githubusercontent.com/EEnigma06/EEnigmaPDF/main/app/src/main/res/drawable-xxxhdpi/ic_my_icon_eenigmapdf.png",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
@@ -60453,14 +60453,14 @@
     "author": "EEnigma06",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/EEnigma06/EEnigmaPDF/main/Screenshot01.jpg",
-      "https://raw.githubusercontent.com/EEnigma06/EEnigmaPDF/main/Screenshot02.jpg",
-      "https://raw.githubusercontent.com/EEnigma06/EEnigmaPDF/main/Screenshot03.jpg",
-      "https://raw.githubusercontent.com/EEnigma06/EEnigmaPDF/main/Screenshot04.jpg",
-      "https://raw.githubusercontent.com/EEnigma06/EEnigmaPDF/main/Screenshot05.jpg",
-      "https://raw.githubusercontent.com/EEnigma06/EEnigmaPDF/main/Screenshot06.jpg",
-      "https://raw.githubusercontent.com/EEnigma06/EEnigmaPDF/main/Screenshot07.jpg",
-      "https://raw.githubusercontent.com/EEnigma06/EEnigmaPDF/main/Screenshot08.jpg"
+      "https://raw.githubusercontent.com/EEnigma06/EEnigmaPDF/main/Cap01.jpg",
+      "https://raw.githubusercontent.com/EEnigma06/EEnigmaPDF/main/Cap02.jpg",
+      "https://raw.githubusercontent.com/EEnigma06/EEnigmaPDF/main/Cap03.jpg",
+      "https://raw.githubusercontent.com/EEnigma06/EEnigmaPDF/main/Cap04.jpg",
+      "https://raw.githubusercontent.com/EEnigma06/EEnigmaPDF/main/Cap05.jpg",
+      "https://raw.githubusercontent.com/EEnigma06/EEnigmaPDF/main/Cap06.jpg",
+      "https://raw.githubusercontent.com/EEnigma06/EEnigmaPDF/main/Cap07.jpg",
+      "https://raw.githubusercontent.com/EEnigma06/EEnigmaPDF/main/Cap08.jpg"
     ],
     "releaseKeyword": "apk"
   },
