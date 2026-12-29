@@ -53625,7 +53625,7 @@
     "id": "pikamusic",
     "name": "Pika Music",
     "description": "Pika Music - Open-source Android music player by Saurav Verse",
-    "icon": "https://raw.githubusercontent.com/sauravverse1-ship-it/PikaMusic/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "icon": "https://raw.githubusercontent.com/sauravverse1-ship-it/PikaMusic/main/icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
