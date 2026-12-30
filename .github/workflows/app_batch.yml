@@ -1,0 +1,582 @@
+name: Process Apps (Submissions + Updates Batch)
+
+# One runner, both tasks (Sarthak 2026-12-31):
+# 1. Approved "App Submission" issues add NEW apps to apps.json.
+# 2. Approved "App Update" issues merge field changes into EXISTING apps.
+# Both need the approved label; title decides which half handles an issue.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  batch-process-apps:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+
+      - name: Fetch Approved App Submissions
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue list --state open --label "approved" --search "in:title App Submission" --json number,title,body,url > issues1.json
+          gh issue list --state open --label "Approved" --search "in:title App Submission" --json number,title,body,url > issues2.json
+          jq -s 'add | unique_by(.number)' issues1.json issues2.json > app_issues.json
+
+      - name: Process Issues
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            try {
+              const issues = JSON.parse(fs.readFileSync('app_issues.json', 'utf8'));
+              if (issues.length === 0) {
+                console.log("No approved app submission issues found.");
+                return;
+              }
+              let currentApps = [];
+              try { currentApps = JSON.parse(fs.readFileSync('apps.json', 'utf8')); } catch (e) { console.log("apps.json not found, starting new."); }
+              let addedCount = 0;
+              let addedNames = [];
+              let processedIssues = [];
+              issues.forEach(issue => {
+                const issueBody = issue.body;
+                let jsonStr = "";
+                const jsonMatch = issueBody.match(/```(?:json)?([\s\S]*?)```/);
+                if (jsonMatch) { jsonStr = jsonMatch[1].trim(); } else {
+                    const start = issueBody.indexOf('[');
+                    const end = issueBody.lastIndexOf(']');
+                    if (start !== -1 && end !== -1) { jsonStr = issueBody.substring(start, end + 1).trim(); }
+                }
+                if (!jsonStr) { console.log(`Issue #${issue.number}: No JSON payload found.`); return; }
+                try {
+                    const newApps = JSON.parse(jsonStr);
+                    if (!Array.isArray(newApps)) throw new Error("JSON is not an array.");
+                    newApps.forEach(app => {
+                       // Same repo listed for a second platform (a TV build next to the phone build): give it a platform suffix instead of dropping it for sharing the ID
+                       const platformOf = x => String(x.platform || 'Android').toLowerCase();
+                       const sameRepoOtherPlatform = currentApps.some(a => a.id === app.id && platformOf(a) !== platformOf(app) &&
+                           ((app.githubRepo && a.githubRepo && a.githubRepo.toLowerCase() === app.githubRepo.toLowerCase()) ||
+                            (app.repoUrl && a.repoUrl && a.repoUrl.toLowerCase() === app.repoUrl.toLowerCase())));
+                       if (sameRepoOtherPlatform) app.id = `${app.id}-${platformOf(app)}`;
+                       const exists = currentApps.some(a => {
+                           const idMatch = a.id === app.id;
+                           // The same repo can be listed once per platform (a phone build and a TV build), so repo and URL only clash within one platform.
+                           const samePlatform = String(a.platform || 'Android').toLowerCase() === String(app.platform || 'Android').toLowerCase();
+                           const repoMatch = samePlatform && (app.githubRepo && app.githubRepo.trim() !== "" && a.githubRepo && a.githubRepo.toLowerCase() === app.githubRepo.toLowerCase());
+                           const urlMatch = samePlatform && (app.repoUrl && app.repoUrl.trim() !== "" && a.repoUrl && a.repoUrl.toLowerCase() === app.repoUrl.toLowerCase());
+                           return idMatch || repoMatch || urlMatch;
+                       });
+                       if (!exists) {
+                           const cleanApp = {
+                               id: app.id, name: app.name, description: app.description || "No description provided",
+                               icon: app.icon || "default", version: "Latest", latestVersion: "Latest",
+                               downloadUrl: app.downloadUrl || "#", repoUrl: app.repoUrl || "",
+                               githubRepo: app.githubRepo || "", gitlabRepo: app.gitlabRepo || "",
+                               gitlabDomain: app.gitlabDomain || "", packageName: app.packageName || "",
+                               category: app.category || 'Utility', platform: app.platform || 'Android',
+                               size: app.size || "Varies", author: app.author || "Unknown",
+                               officialSite: app.officialSite || "", screenshots: Array.isArray(app.screenshots) ? app.screenshots : []
+                           };
+                           if(app.releaseKeyword) cleanApp.releaseKeyword = app.releaseKeyword;
+                           currentApps.push(cleanApp);
+                           addedCount++; addedNames.push(app.name);
+                       }
+                    });
+                    processedIssues.push({ number: issue.number, url: issue.url });
+                } catch (e) {
+                    console.error(`Issue #${issue.number}: Parse error - ${e.message}`);
+                }
+              });
+              if (addedCount > 0) {
+                 fs.writeFileSync('apps.json', JSON.stringify(currentApps, null, 2));
+                 console.log(`Successfully added ${addedCount} unique apps.`);
+                 fs.writeFileSync('added_apps.txt', addedNames.join(', '));
+              } else { fs.writeFileSync('added_apps.txt', ''); }
+              fs.writeFileSync('processed_submissions.json', JSON.stringify(processedIssues));
+            } catch (e) { core.setFailed(e.message); }
+
+      - name: Commit & Push Changes
+        run: |
+          git config --global user.name "Orion Bot"
+          git config --global user.email "bot@orion.store"
+          
+          if [ -f added_apps.txt ] && [ -s added_apps.txt ]; then
+            git add apps.json
+            git commit -m "feat: Batch add approved apps"
+            git push
+          else
+            echo "No changes to commit."
+          fi
+
+      - name: Close Processed Issues
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -f processed_submissions.json ]; then
+            for num in $(jq -r '.[].number' processed_submissions.json); do
+              gh issue close "$num" --comment "✅ Submission Approved! The apps have been added to the store in the latest batch processing."
+            done
+          fi
+
+      - name: Notify Discord of Success
+        uses: actions/github-script@v7
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+        with:
+          script: |
+            const fs = require('fs');
+            const webhookUrl = process.env.DISCORD_WEBHOOK;
+            if (!webhookUrl) return;
+            
+            let addedApps = "";
+            let processedIssues = [];
+            try { addedApps = fs.readFileSync('added_apps.txt', 'utf8'); } catch(e) {}
+            try { processedIssues = JSON.parse(fs.readFileSync('processed_submissions.json', 'utf8')); } catch(e) {}
+            
+            if (!addedApps || processedIssues.length === 0) return;
+            
+            const issueLinks = processedIssues.map(i => `[#${i.number}](${i.url})`).join(', ');
+            
+            const payload = {
+              username: "Orion Store Bot",
+              avatar_url: "https://raw.githubusercontent.com/RookieEnough/Orion-Data/main/assets/orion_logo_512.png",
+              embeds: [{
+                  title: `✅ Batch Apps Successfully Added`,
+                  description: `Processed issues: ${issueLinks}\n\nThe following apps are now live in the store:\n**${addedApps}**`,
+                  color: 5763719,
+                  footer: { text: "Orion Store Automation" },
+                  timestamp: new Date().toISOString()
+              }]
+            };
+            await fetch(webhookUrl, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
+
+      - name: Fetch Approved App Updates
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue list --state open --label "approved" --search "in:title App Update" --json number,title,body,url > issues1.json
+          gh issue list --state open --label "Approved" --search "in:title App Update" --json number,title,body,url > issues2.json
+          jq -s 'add | unique_by(.number)' issues1.json issues2.json > update_issues.json
+
+      - name: Fetch Latest Approved JSON From Comments
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node <<'NODE'
+          const fs = require('fs');
+          const { execSync } = require('child_process');
+
+          const issues = JSON.parse(
+            fs.readFileSync('update_issues.json', 'utf8')
+          );
+
+          const output = [];
+
+          for (const issue of issues) {
+            let sourceBody = issue.body || '';
+            let source = 'issue body';
+
+            try {
+              const commentsRaw = execSync(
+                `gh api --paginate repos/\${GITHUB_REPOSITORY}/issues/${issue.number}/comments --jq '.[] | {body: .body, created_at: .created_at}'`,
+                { encoding: 'utf8' }
+              );
+
+              const comments = commentsRaw
+                .trim()
+                .split('\n')
+                .filter(Boolean)
+                .map(line => JSON.parse(line));
+
+              // Check comments from newest to oldest.
+              for (let i = comments.length - 1; i >= 0; i--) {
+                const body = comments[i].body || '';
+
+                const match = body.match(
+                  /```(?:json)?\s*([\s\S]*?)```/i
+                );
+
+                if (!match) continue;
+
+                try {
+                  const parsed = JSON.parse(match[1].trim());
+
+                  if (Array.isArray(parsed) || typeof parsed === 'object') {
+                    sourceBody = body;
+                    source = 'latest JSON comment';
+                    break;
+                  }
+                } catch (_) {
+                  // Ignore invalid JSON comments.
+                }
+              }
+            } catch (e) {
+              console.log(
+                `Could not fetch comments for #${issue.number}: ${e.message}`
+              );
+            }
+
+            output.push({
+              ...issue,
+              body: sourceBody,
+              jsonSource: source
+            });
+
+            console.log(
+              `Issue #${issue.number}: using ${source}`
+            );
+          }
+
+          fs.writeFileSync(
+            'update_issues.json',
+            JSON.stringify(output, null, 2)
+          );
+          NODE
+
+      - name: Process Issues
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+
+            function extractJson(body) {
+              if (!body) return null;
+
+              // Prefer fenced JSON blocks.
+              const matches = [
+                ...body.matchAll(/```(?:json)?\s*([\s\S]*?)```/gi)
+              ];
+
+              for (const match of matches) {
+                try {
+                  return JSON.parse(match[1].trim());
+                } catch (_) {}
+              }
+
+              // Fallback to a raw JSON array.
+              const start = body.indexOf('[');
+              const end = body.lastIndexOf(']');
+
+              if (start !== -1 && end !== -1 && end > start) {
+                try {
+                  return JSON.parse(
+                    body.substring(start, end + 1).trim()
+                  );
+                } catch (_) {}
+              }
+
+              // Fallback to a raw JSON object.
+              const objectStart = body.indexOf('{');
+              const objectEnd = body.lastIndexOf('}');
+
+              if (
+                objectStart !== -1 &&
+                objectEnd !== -1 &&
+                objectEnd > objectStart
+              ) {
+                try {
+                  return JSON.parse(
+                    body.substring(objectStart, objectEnd + 1).trim()
+                  );
+                } catch (_) {}
+              }
+
+              return null;
+            }
+
+            function isImageUrl(value) {
+              if (!value || typeof value !== 'string') return false;
+
+              const url = value.toLowerCase().trim();
+
+              return (
+                url.includes('raw.githubusercontent.com/') ||
+                url.includes('githubusercontent.com/') ||
+                url.includes('i.ibb.co/') ||
+                url.includes('imgur.com/') ||
+                /\.(png|jpg|jpeg|webp|gif|svg)(\?.*)?$/.test(url)
+              );
+            }
+
+            function isRepositoryUrl(value) {
+              if (!value || typeof value !== 'string') return false;
+
+              const url = value.trim().toLowerCase();
+
+              return (
+                /^https?:\/\/github\.com\/[^/]+\/[^/]+\/?$/.test(url) ||
+                /^https?:\/\/gitlab\.com\/[^/]+\/[^/]+\/?$/.test(url)
+              );
+            }
+
+            try {
+              const issues = JSON.parse(
+                fs.readFileSync('update_issues.json', 'utf8')
+              );
+
+              if (issues.length === 0) {
+                console.log("No approved app update issues found.");
+                return;
+              }
+
+              let currentApps = [];
+
+              try {
+                currentApps = JSON.parse(
+                  fs.readFileSync('apps.json', 'utf8')
+                );
+              } catch (e) {
+                console.log("apps.json not found.");
+                return;
+              }
+
+              let updatedCount = 0;
+              let updatedNames = [];
+              let processedIssues = [];
+
+              issues.forEach(issue => {
+                const parsed = extractJson(issue.body);
+
+                if (!parsed) {
+                  console.log(
+                    `Issue #${issue.number}: No valid JSON payload found.`
+                  );
+                  return;
+                }
+
+                let updateData = Array.isArray(parsed)
+                  ? parsed
+                  : [parsed];
+
+                updateData.forEach(app => {
+
+                  /*
+                   * Safety correction:
+                   *
+                   * If repoUrl contains an obvious image URL and icon
+                   * contains a repository URL, the two fields were
+                   * accidentally reversed. Correct them before saving.
+                   */
+                  if (
+                    isImageUrl(app.repoUrl) &&
+                    isRepositoryUrl(app.icon)
+                  ) {
+                    console.log(
+                      `Issue #${issue.number}: Detected swapped icon/repoUrl. Correcting.`
+                    );
+
+                    const oldRepoUrl = app.repoUrl;
+                    app.repoUrl = app.icon;
+                    app.icon = oldRepoUrl;
+                  }
+
+                  const existingIndex = currentApps.findIndex(a => {
+                    const idMatch =
+                      a.id &&
+                      app.id &&
+                      a.id.toLowerCase() === app.id.toLowerCase();
+
+                    const repoMatch =
+                      app.githubRepo &&
+                      app.githubRepo.trim() !== "" &&
+                      a.githubRepo &&
+                      a.githubRepo.toLowerCase() ===
+                        app.githubRepo.toLowerCase();
+
+                    const urlMatch =
+                      app.repoUrl &&
+                      app.repoUrl.trim() !== "" &&
+                      a.repoUrl &&
+                      a.repoUrl.toLowerCase() ===
+                        app.repoUrl.toLowerCase();
+
+                    return idMatch || repoMatch || urlMatch;
+                  });
+
+                  if (existingIndex > -1) {
+
+                    /*
+                     * Never allow a malformed update to replace a valid
+                     * repository URL with an image URL.
+                     */
+                    if (
+                      isImageUrl(app.repoUrl) &&
+                      !isImageUrl(currentApps[existingIndex].repoUrl)
+                    ) {
+                      console.log(
+                        `Issue #${issue.number}: Keeping existing repoUrl because incoming repoUrl is an image URL.`
+                      );
+
+                      delete app.repoUrl;
+                    }
+
+                    /*
+                     * Never allow a repository URL to replace the icon.
+                     */
+                    if (
+                      isRepositoryUrl(app.icon) &&
+                      isImageUrl(currentApps[existingIndex].icon)
+                    ) {
+                      console.log(
+                        `Issue #${issue.number}: Keeping existing icon because incoming icon is a repository URL.`
+                      );
+
+                      delete app.icon;
+                    }
+
+                    currentApps[existingIndex] = {
+                      ...currentApps[existingIndex],
+                      ...app
+                    };
+
+                    updatedCount++;
+
+                    updatedNames.push(
+                      app.name ||
+                      currentApps[existingIndex].name
+                    );
+                  } else {
+                    console.log(
+                      `Issue #${issue.number}: App not found in apps.json: ${app.name || app.id}`
+                    );
+                  }
+                });
+
+                processedIssues.push({
+                  number: issue.number,
+                  url: issue.url
+                });
+              });
+
+              if (updatedCount > 0) {
+                fs.writeFileSync(
+                  'apps.json',
+                  JSON.stringify(currentApps, null, 2)
+                );
+
+                console.log(
+                  `Successfully updated ${updatedCount} apps.`
+                );
+
+                fs.writeFileSync(
+                  'updated_apps.txt',
+                  updatedNames.join(', ')
+                );
+              } else {
+                fs.writeFileSync(
+                  'updated_apps.txt',
+                  ''
+                );
+              }
+
+              fs.writeFileSync(
+                'processed_issues.json',
+                JSON.stringify(processedIssues, null, 2)
+              );
+
+            } catch (e) {
+              core.setFailed(e.message);
+            }
+
+      - name: Commit & Push Changes
+        run: |
+          git config --global user.name "Orion Bot"
+          git config --global user.email "bot@orion.store"
+
+          if [ -f updated_apps.txt ] && [ -s updated_apps.txt ]; then
+            git add apps.json
+            git commit -m "fix: Batch update existing apps"
+            git push
+          else
+            echo "No changes to commit."
+          fi
+
+      - name: Close Processed Issues
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -f processed_issues.json ]; then
+            for num in $(jq -r '.[].number' processed_issues.json); do
+              gh issue close "$num" \
+                --comment "✅ Submission Approved! The app data has been successfully updated in the latest batch processing."
+            done
+          fi
+
+      - name: Notify Discord of Success
+        uses: actions/github-script@v7
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+        with:
+          script: |
+            const fs = require('fs');
+
+            const webhookUrl = process.env.DISCORD_WEBHOOK;
+
+            if (!webhookUrl) return;
+
+            let updatedApps = "";
+            let processedIssues = [];
+
+            try {
+              updatedApps = fs.readFileSync(
+                'updated_apps.txt',
+                'utf8'
+              );
+            } catch(e) {}
+
+            try {
+              processedIssues = JSON.parse(
+                fs.readFileSync(
+                  'processed_issues.json',
+                  'utf8'
+                )
+              );
+            } catch(e) {}
+
+            if (
+              !updatedApps ||
+              processedIssues.length === 0
+            ) return;
+
+            const issueLinks = processedIssues
+              .map(i => `[#${i.number}](${i.url})`)
+              .join(', ');
+
+            const payload = {
+              username: "Orion Store Bot",
+              avatar_url: "https://raw.githubusercontent.com/RookieEnough/Orion-Data/main/assets/orion_logo_512.png",
+              embeds: [{
+                title: `✅ Batch Apps Successfully Updated`,
+                description:
+                  `Processed issues: ${issueLinks}\n\n` +
+                  `The following apps have been updated in the store:\n` +
+                  `**${updatedApps}**`,
+                color: 5763719,
+                footer: {
+                  text: "Orion Store Automation"
+                },
+                timestamp: new Date().toISOString()
+              }]
+            };
+
+            await fetch(
+              webhookUrl,
+              {
+                method: 'POST',
+                headers: {
+                  'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(payload)
+              }
+            );
