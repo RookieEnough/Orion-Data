@@ -64917,5 +64917,30 @@
       "https://raw.githubusercontent.com/WindySha/WinDroid/main/assets/calculator.jpg"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "glass-sky",
+    "name": "Glass Sky",
+    "description": "A beautiful premium Android weather application built with Kotlin and Jetpack Compose.",
+    "icon": "https://raw.githubusercontent.com/IconicAashu/Glass-Sky/refs/heads/main/Weather%20App%20Icon.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/IconicAashu/Glass-Sky",
+    "githubRepo": "IconicAashu/Glass-Sky",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com. IconicAashu. glasssky",
+    "category": "Utility",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "IconicAashu",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/IconicAashu/Glass-Sky/refs/heads/main/Screenshot_20261224_204756_Glass%20Sky.jpg",
+      "https://raw.githubusercontent.com/IconicAashu/Glass-Sky/refs/heads/main/Screenshot_20261224_204756_Glass%20Sky.jpg",
+      "https://raw.githubusercontent.com/IconicAashu/Glass-Sky/refs/heads/main/Screenshot_20261224_204756_Glass%20Sky.jpg"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
