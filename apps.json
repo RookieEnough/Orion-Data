@@ -64554,9 +64554,14 @@
     "author": "magalhaesjq2011-star",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/magalhaesjq2011-star/Soundfox/main/Screenshot_20261225-113455.png",
-      "https://raw.githubusercontent.com/magalhaesjq2011-star/Soundfox/main/Screenshot_20261225-113513.png",
-      "https://raw.githubusercontent.com/magalhaesjq2011-star/Soundfox/main/Screenshot_20261225-113509.png"
+      "https://raw.githubusercontent.com/magalhaesjq2011-star/Soundfox/main/01-home.png",
+      "https://raw.githubusercontent.com/magalhaesjq2011-star/Soundfox/main/02-player.png",
+      "https://raw.githubusercontent.com/magalhaesjq2011-star/Soundfox/main/03-letras.png",
+      "https://raw.githubusercontent.com/magalhaesjq2011-star/Soundfox/main/04-playlists.png",
+      "https://raw.githubusercontent.com/magalhaesjq2011-star/Soundfox/main/05-palco.png",
+      "https://raw.githubusercontent.com/magalhaesjq2011-star/Soundfox/main/06-equalizador.png",
+      "https://raw.githubusercontent.com/magalhaesjq2011-star/Soundfox/main/07-fila.png",
+      "https://raw.githubusercontent.com/magalhaesjq2011-star/Soundfox/main/08-recap.png"
     ],
     "releaseKeyword": "apk"
   },
@@ -65057,7 +65062,7 @@
     "icon": "https://raw.githubusercontent.com/Itsbxi/lainbox/main/assets/icons/purple.png",
     "version": "Latest",
     "latestVersion": "Latest",
-    "downloadUrl": "#",
+    "downloadUrl": "https://github.com/Itsbxi/lainbox",
     "repoUrl": "https://github.com/Itsbxi/lainbox",
     "githubRepo": "Itsbxi/lainbox",
     "gitlabRepo": "",
