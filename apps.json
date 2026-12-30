@@ -2884,7 +2884,7 @@
     "icon": "https://appteka.store/icon/1e9a81c983eb7b703c499a22119fc646c1ce4500.png?e=1797465600&s=nnJes_DPeS6qXZYr90EQ6Q",
     "version": "Latest",
     "latestVersion": "Latest",
-    "downloadUrl": "github.com/streamflix-reborn/streamflix",
+    "downloadUrl": "https://git.gay/streamflix-reborn2/streamflix",
     "repoUrl": "https://github.com/streamflix-reborn/streamflix",
     "githubRepo": "streamflix-reborn/streamflix",
     "gitlabRepo": "",
@@ -40488,9 +40488,11 @@
     "author": "Bkhangg",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/Bkhangg/DenRecorder/main/docs/screenshots/record.jpg",
-      "https://raw.githubusercontent.com/Bkhangg/DenRecorder/main/docs/screenshots/recordings.jpg",
-      "https://raw.githubusercontent.com/Bkhangg/DenRecorder/main/docs/screenshots/settings.jpg"
+      "https://github.com/Bkhangg/DenRecorder-APK/blob/main/docs/screenshots/home-light.jpg",
+      "https://github.com/Bkhangg/DenRecorder-APK/blob/main/docs/screenshots/recordings.jpg",
+      "https://github.com/Bkhangg/DenRecorder-APK/blob/main/docs/screenshots/settings-capture.jpg",
+      "https://github.com/Bkhangg/DenRecorder-APK/blob/main/docs/screenshots/settings-light.jpg",
+      "https://github.com/Bkhangg/DenRecorder-APK/blob/main/docs/screenshots/settings-shizuku.jpg"
     ],
     "releaseKeyword": "apk"
   },
@@ -54672,9 +54674,9 @@
   },
   {
     "id": "warden",
-    "name": "Warden",
+    "name": "Warden: Firewall & VPN",
     "description": "A free, open-source firewall for Android that needs no root.",
-    "icon": "https://github.com/sammyZi.png",
+    "icon": "https://raw.githubusercontent.com/sammyZi/warden/f7569ef9f9e0b4fab77af34670ad7e837c630c3b/play-store/images/icon-512.png",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
@@ -54689,14 +54691,14 @@
     "author": "sammyZi",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/sammyZi/warden/main/docs/screenshots/home.jpg",
-      "https://raw.githubusercontent.com/sammyZi/warden/main/docs/screenshots/apps.jpg",
-      "https://raw.githubusercontent.com/sammyZi/warden/main/docs/screenshots/detail.jpg",
-      "https://raw.githubusercontent.com/sammyZi/warden/main/docs/screenshots/map.jpg",
-      "https://raw.githubusercontent.com/sammyZi/warden/main/docs/screenshots/log.jpg",
-      "https://raw.githubusercontent.com/sammyZi/warden/main/docs/screenshots/data.jpg",
-      "https://raw.githubusercontent.com/sammyZi/warden/main/docs/screenshots/vpn.jpg",
-      "https://raw.githubusercontent.com/sammyZi/warden/main/docs/screenshots/blocklists.jpg"
+      "https://raw.githubusercontent.com/sammyZi/warden/f7569ef9f9e0b4fab77af34670ad7e837c630c3b/play-store/images/1-see-where-apps-go.png",
+      "https://raw.githubusercontent.com/sammyZi/warden/f7569ef9f9e0b4fab77af34670ad7e837c630c3b/play-store/images/2-block-apps.png",
+      "https://raw.githubusercontent.com/sammyZi/warden/f7569ef9f9e0b4fab77af34670ad7e837c630c3b/play-store/images/3-live-log.png",
+      "https://raw.githubusercontent.com/sammyZi/warden/f7569ef9f9e0b4fab77af34670ad7e837c630c3b/play-store/images/4-map.png",
+      "https://raw.githubusercontent.com/sammyZi/warden/f7569ef9f9e0b4fab77af34670ad7e837c630c3b/play-store/images/5-privacy-grade.png",
+      "https://raw.githubusercontent.com/sammyZi/warden/f7569ef9f9e0b4fab77af34670ad7e837c630c3b/play-store/images/6-data-usage.png",
+      "https://raw.githubusercontent.com/sammyZi/warden/f7569ef9f9e0b4fab77af34670ad7e837c630c3b/play-store/images/7-vpn-tor.png",
+      "https://raw.githubusercontent.com/sammyZi/warden/f7569ef9f9e0b4fab77af34670ad7e837c630c3b/play-store/images/8-lockdown.png"
     ],
     "releaseKeyword": "apk"
   },
@@ -63633,7 +63635,7 @@
     "gitlabDomain": "",
     "packageName": "com.vasim.moviebox",
     "category": "Media",
-    "platform": "Android",
+    "platform": "TV",
     "size": "Varies",
     "author": "MrGodFavourite",
     "officialSite": "",
