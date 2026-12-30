@@ -9,9 +9,9 @@
     "message": "I've been sick the past few days with heavy headaches and fever, so updates, issue fixes and approvals may be delayed a little. Thank you for being part of the Orion journey, and for every donation that keeps it going. It truly means the world. I'll be back soon.",
     "show": true
   },
-  "latestStoreVersion": "3.5.8",
+  "latestStoreVersion": "3.5.9",
   "minStoreVersion": "2.0.0",
-  "storeDownloadUrl": "https://github.com/RookieEnough/Orion-Store/releases/download/3.5.8/app-release.apk",
+  "storeDownloadUrl": "https://github.com/RookieEnough/Orion-Store/releases/download/3.5.9/app-release.apk",
   "storeBeta": {
     "enabled": true,
     "latestVersion": "3.5.9-beta.3",
