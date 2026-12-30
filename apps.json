@@ -64588,5 +64588,30 @@
       "https://raw.githubusercontent.com/riyadmondol2006/AppSet/main/fastlane/metadata/android/en-US/images/phoneScreenshots/6_dark.png"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "recall",
+    "name": "Recall",
+    "description": "Recall is a sleek Calculator designed with ergonomics and modern aesthetics in mind. It pairs everyday calculation needs with thoughtful design: Effortless History & Memory | Tactile & Expressive Personalization | Ergonomic One-Handed Mode",
+    "icon": "https://raw.githubusercontent.com/samiuddinxtab/Recall/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/samiuddinxtab/Recall",
+    "githubRepo": "samiuddinxtab/Recall",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.aistudio.basiccalc.qvxrmk",
+    "category": "Utility",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "samiuddinxtab",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/samiuddinxtab/Recall/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+      "https://raw.githubusercontent.com/samiuddinxtab/Recall/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
+      "https://raw.githubusercontent.com/samiuddinxtab/Recall/main/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
