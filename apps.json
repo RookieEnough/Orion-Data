@@ -62747,7 +62747,7 @@
     "id": "ente-locker",
     "name": "Ente Locker",
     "description": "💚 End-to-end encrypted cloud for everything.",
-    "icon": "https://github.com/ente.png",
+    "icon": "https://raw.githubusercontent.com/ente/ente/refs/heads/main/mobile/apps/locker/assets/launcher-icons/icon-ios-default.png",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
@@ -63032,11 +63032,11 @@
     "author": "peppicry",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/peppicry/Spectra/main/docs/screenshots/home.png",
-      "https://raw.githubusercontent.com/peppicry/Spectra/main/docs/screenshots/profiles.png",
-      "https://raw.githubusercontent.com/peppicry/Spectra/main/docs/screenshots/lab.png",
-      "https://raw.githubusercontent.com/peppicry/Spectra/main/docs/screenshots/appearance.png",
-      "https://raw.githubusercontent.com/peppicry/Spectra/main/docs/screenshots/hsl.png"
+      "https://raw.githubusercontent.com/peppicry/Spectra/a020a09b7252e21ffe6e5b92e09f1515c02cd4f3/docs/screenshots/home.png",
+      "https://raw.githubusercontent.com/peppicry/Spectra/a020a09b7252e21ffe6e5b92e09f1515c02cd4f3/docs/screenshots/profiles.png",
+      "https://raw.githubusercontent.com/peppicry/Spectra/a020a09b7252e21ffe6e5b92e09f1515c02cd4f3/docs/screenshots/lab.png",
+      "https://raw.githubusercontent.com/peppicry/Spectra/a020a09b7252e21ffe6e5b92e09f1515c02cd4f3/docs/screenshots/appearance.png",
+      "https://raw.githubusercontent.com/peppicry/Spectra/a020a09b7252e21ffe6e5b92e09f1515c02cd4f3/docs/screenshots/hsl.png"
     ],
     "releaseKeyword": "apk"
   },
@@ -63712,7 +63712,7 @@
     "id": "fujitone",
     "name": "Fujitone",
     "description": "Standalone Apple Music client for Android (AGPL-3.0)",
-    "icon": "https://raw.githubusercontent.com/ggottes/Fujitone/main/app/src/main/ic_launcher-playstore.png",
+    "icon": "https://raw.githubusercontent.com/ggottes/Fujitone/refs/heads/main/Logo.png",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
@@ -63819,7 +63819,7 @@
     "id": "luvio",
     "name": "Luvio",
     "description": " YouTube Music client for Android, with tidal & qobuz sources",
-    "icon": "https://raw.githubusercontent.com/Argonstone-dev/Luvio/main/app/src/main/ic_launcher-playstore.png",
+    "icon": "https://raw.githubusercontent.com/Argonstone-dev/Luvio/refs/heads/main/app/src/main/res/mipmap-xxxhdpi/ic_liquid_glass_foreground.png",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
