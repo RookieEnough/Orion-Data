@@ -45913,10 +45913,11 @@
     "author": "IconicAashu",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/IconicAashu/VYRA/refs/heads/main/Screenshot/player.jpg",
       "https://raw.githubusercontent.com/IconicAashu/VYRA/refs/heads/main/Screenshot/home.jpg",
       "https://raw.githubusercontent.com/IconicAashu/VYRA/refs/heads/main/Screenshot/songs.jpg",
-      "https://raw.githubusercontent.com/IconicAashu/VYRA/refs/heads/main/Screenshot/library.jpg"
+      "https://raw.githubusercontent.com/IconicAashu/VYRA/refs/heads/main/Screenshot/library.jpg",
+      "https://raw.githubusercontent.com/IconicAashu/VYRA/refs/heads/main/Screenshot/immersive-player.jpg",
+      "https://raw.githubusercontent.com/IconicAashu/VYRA/refs/heads/main/Screenshot/classic-player.jpg"
     ],
     "releaseKeyword": "apk"
   },
@@ -52987,7 +52988,7 @@
   {
     "id": "shuttle",
     "name": "ShuttleGate",
-    "description": "A lightweight Android VPN client for OpenVPN, WireGuard, AmneziaWG and IKEv2.",
+    "description": "A lightweight, open-source Android VPN client — bring your own configs, or connect with Aether. Supports Aether, sing-box, WireGuard, AmneziaWG, OpenVPN and IKEv2.",
     "icon": "https://raw.githubusercontent.com/meishah/shuttle/main/shuttle-icon-correct.png",
     "version": "Latest",
     "latestVersion": "Latest",
