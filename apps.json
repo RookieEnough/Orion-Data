@@ -66254,5 +66254,30 @@
       "https://raw.githubusercontent.com/sammyZi/pdf-tools/master/store-screenshots/play/06-settings.png"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "shizushot",
+    "name": "ShizuShot",
+    "description": "Bypass FLAG_SECURE for screenshots and screen recording without root using Shizuku or Shizuku+. Includes full and partial capture shapes, system and mic audio recording, floating quick bar, custom gestures, built-in gallery viewer, and 20 languages.",
+    "icon": "https://raw.githubusercontent.com/Y8765/ShizuShot/main/fastlane/metadata/android/en-US/images/icon.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/Y8765/ShizuShot",
+    "githubRepo": "Y8765/ShizuShot",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.shizushot.app",
+    "category": "Utility",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "Y8765",
+    "officialSite": "https://github.com/Y8765/ShizuShot",
+    "screenshots": [
+      "https://raw.githubusercontent.com/Y8765/ShizuShot/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
+      "https://raw.githubusercontent.com/Y8765/ShizuShot/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
+      "https://raw.githubusercontent.com/Y8765/ShizuShot/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
