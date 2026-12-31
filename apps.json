@@ -66525,5 +66525,34 @@
       "https://raw.githubusercontent.com/m00sfett/KeepADB/master/fastlane/metadata/android/en-US/images/phoneScreenshots/7.png"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "callfreeze",
+    "name": "CallFreeze",
+    "description": "Block cellular calls while keeping 4G/5G mobile data alive — no Airplane Mode. Powered by Shizuku & Root with exact restore snapshots.",
+    "icon": "https://raw.githubusercontent.com/sachinmandawi/CallFreeze/main/android-app/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/sachinmandawi/CallFreeze.git",
+    "githubRepo": "sachinmandawi/CallFreeze",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.callfreeze.app",
+    "category": "Privacy",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "sachinmandawi",
+    "officialSite": "",
+    "screenshots": [
+      "https://raw.githubusercontent.com/sachinmandawi/CallFreeze/main/screenshots/01_CallFreeze_Freeze_Calls_Keep_Data.png",
+      "https://raw.githubusercontent.com/sachinmandawi/CallFreeze/main/screenshots/02_CallFreeze_Calls_Frozen_5G_Alive.png",
+      "https://raw.githubusercontent.com/sachinmandawi/CallFreeze/main/screenshots/03_CallFreeze_Smart_Auto_Freeze.png",
+      "https://raw.githubusercontent.com/sachinmandawi/CallFreeze/main/screenshots/04_CallFreeze_Device_Safe_Presets.png",
+      "https://raw.githubusercontent.com/sachinmandawi/CallFreeze/main/screenshots/05_CallFreeze_Live_Activity_Logs.png",
+      "https://raw.githubusercontent.com/sachinmandawi/CallFreeze/main/screenshots/06_CallFreeze_Root_Shizuku_Safety.png",
+      "https://raw.githubusercontent.com/sachinmandawi/CallFreeze/main/screenshots/07_CallFreeze_Color_Themes.png"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
