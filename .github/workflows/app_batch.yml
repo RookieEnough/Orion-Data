@@ -11,6 +11,7 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: write
 
 jobs:
   batch-process-apps:
@@ -580,3 +581,10 @@ jobs:
                 body: JSON.stringify(payload)
               }
             );
+
+      - name: Trigger Data Plane Build
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh workflow run update_mirror.yml --ref main
+          echo "Data plane build dispatched so new apps reach the store."
