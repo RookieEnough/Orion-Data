@@ -61481,8 +61481,8 @@
   {
     "id": "droidmony",
     "name": "Droidmony",
-    "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
-    "icon": "https://raw.githubusercontent.com/Celinhovp/Droidmony/refs/heads/main/OpenHarmony810_2137538506973155793_1.jpg",
+    "description": "Run HarmonyOS as an ordinary app on arm64 Android phones, no VM and no root. Droidmony starts Huawei HarmonyOS directly on your phone CPU with GPU graphics, sound, cameras and sensors, and can install .hap apps. Needs Android 12+, Snapdragon or supported Mali GPU, and lots of free storage for the firmware container.",
+    "icon": "https://raw.githubusercontent.com/NarYuki/Droidmony/main/harmony/AppScope/resources/base/media/app_icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
@@ -61497,9 +61497,9 @@
     "author": "NarYuki",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/Celinhovp/Droidmony/refs/heads/main/Mint_adam01_2137596101192544303_1.jpg",
-      "https://raw.githubusercontent.com/Celinhovp/Droidmony/refs/heads/main/OpenHarmony810_2137538506973155793_4.jpg",
-      "https://raw.githubusercontent.com/Celinhovp/Droidmony/refs/heads/main/OpenHarmony810_2137538506973155793_3.jpg"
+      "https://raw.githubusercontent.com/NarYuki/Droidmony/main/docs/mali-g925.jpg",
+      "https://raw.githubusercontent.com/NarYuki/Droidmony/main/docs/mali-kirin990-home.jpg",
+      "https://raw.githubusercontent.com/NarYuki/Droidmony/main/docs/mali-kirin990.jpg"
     ],
     "releaseKeyword": "apk"
   },
