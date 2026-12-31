@@ -40476,7 +40476,7 @@
     "icon": "https://raw.githubusercontent.com/Bkhangg/DenRecorder-APK/main/docs/icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
-    "downloadUrl": "#",
+    "downloadUrl": "https://github.com/Bkhangg/DenRecorder-APK/releases/",
     "repoUrl": "https://github.com/Bkhangg/DenRecorder-APK",
     "githubRepo": "Bkhangg/DenRecorder",
     "gitlabRepo": "",
@@ -61783,7 +61783,7 @@
   {
     "id": "fenox",
     "name": "Fenox",
-    "description": "Lightweight FOSS file manager for Android. No trackers, no internet permission.",
+    "description": "Lightweight FOSS file manager for Androids. No trackers, no ads.",
     "icon": "https://raw.githubusercontent.com/nighter000/Fenox/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
     "version": "Latest",
     "latestVersion": "Latest",
