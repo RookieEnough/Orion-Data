@@ -66720,29 +66720,6 @@
     "releaseKeyword": "apk"
   },
   {
-    "id": "vaultx",
-    "name": "VAULTX",
-    "description": "Offline-first Android personal document wallet, encrypted card vault, password manager, TOTP authenticator & device-bound passkey provider",
-    "icon": "https://raw.githubusercontent.com/Kamal-628/VAULTX/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-    "version": "Latest",
-    "latestVersion": "Latest",
-    "downloadUrl": "#",
-    "repoUrl": "https://github.com/Kamal-628/VAULTX",
-    "githubRepo": "Kamal-628/VAULTX",
-    "gitlabRepo": "",
-    "gitlabDomain": "",
-    "packageName": "com.vaultx.app",
-    "category": "Privacy",
-    "platform": "Android",
-    "size": "Varies",
-    "author": "Kamal-628",
-    "officialSite": "",
-    "screenshots": [
-      "https://raw.githubusercontent.com/Kamal-628/VAULTX/main/screenshots/vaultx-overview.png"
-    ],
-    "releaseKeyword": "apk"
-  },
-  {
     "id": "aniarc",
     "name": "AniArc",
     "description": "Anime & Manga tracker for MyAnimeList with Material 3 Expressive Design.",
@@ -66766,60 +66743,6 @@
       "https://raw.githubusercontent.com/quantavil/AniArc/main/docs/screenshots/explore.png",
       "https://raw.githubusercontent.com/quantavil/AniArc/main/docs/screenshots/detail.png",
       "https://raw.githubusercontent.com/quantavil/AniArc/main/docs/screenshots/stats.png"
-    ],
-    "releaseKeyword": "apk"
-  },
-  {
-    "id": "soul-mobile",
-    "name": "Soul Mobile",
-    "description": "Unified Android AI mobile automation assistant.",
-    "icon": "https://raw.githubusercontent.com/ayush-code303/Soul-Mobile/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-    "version": "Latest",
-    "latestVersion": "Latest",
-    "downloadUrl": "#",
-    "repoUrl": "https://github.com/ayush-code303/Soul-Mobile",
-    "githubRepo": "ayush-code303/Soul-Mobile",
-    "gitlabRepo": "",
-    "gitlabDomain": "",
-    "packageName": "app.buddy.assistant",
-    "category": "Utility",
-    "platform": "Android",
-    "size": "Varies",
-    "author": "ayush-code303",
-    "officialSite": "",
-    "screenshots": [
-      "https://raw.githubusercontent.com/ayush-code303/Soul-Mobile/main/docs/images/soul-bubble.png",
-      "https://raw.githubusercontent.com/ayush-code303/Soul-Mobile/main/docs/images/soul-onboarding.png",
-      "https://raw.githubusercontent.com/ayush-code303/Soul-Mobile/main/docs/images/soul-tutorial.png",
-      "https://user90500.na.imgto.link/public/20261231/aebfd6dc0959a33e00541331-40173.avif",
-      "https://user90500.na.imgto.link/public/20261231/7c132668a80f81b3ab8a5442-40175.avif",
-      "https://user90500.na.imgto.link/public/20261231/0711960139156dbe468cb5ad-40177.avif"
-    ],
-    "releaseKeyword": "apk"
-  },
-  {
-    "id": "salat",
-    "name": "Salat",
-    "description": "A fast, lightweight, and privacy-respecting open-source prayer times app with a built-in Qibla compass.\n\nKey Features\nAccurate Prayer Times: Calculated locally for your location.\nQibla Compass: Find the direction of the Kaaba directly on your device.\nOffline-First: Works without an active internet connection once your location is set.\nZero Telemetry: No analytics, no tracking SDKs, no ads, and no data collection.\nLightweight & Fast: Minimal footprint, quick startup, and low battery overhead.\nOpen Source: Transparent code you can inspect, audit, and contribute to.\nSupports English, বাংলা, urdu, Arabic and Indonesian language.\nmultiple theme support including Light, Dark, Dark Teal, Nevy blue, Dark purple.\nPrivacy & Safety\nYour location and prayer preferences stay on your device. Salat does not transmit personal data to third-party servers.",
-    "icon": "https://raw.githubusercontent.com/niazmorsh3d/salat/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-    "version": "Latest",
-    "latestVersion": "Latest",
-    "downloadUrl": "#",
-    "repoUrl": "https://github.com/niazmorsh3d/salat",
-    "githubRepo": "niazmorsh3d/salat",
-    "gitlabRepo": "",
-    "gitlabDomain": "",
-    "packageName": "com.nuurcodex.salat",
-    "category": "Utility",
-    "platform": "Android",
-    "size": "Varies",
-    "author": "niazmorsh3d",
-    "officialSite": "",
-    "screenshots": [
-      "https://github.com/user-attachments/assets/32483619-43a5-4d49-baba-0ef1a0bb4dd4",
-      "https://github.com/user-attachments/assets/80f5da35-6de7-474e-8fc3-0f6ad0f4876e",
-      "https://github.com/user-attachments/assets/7ae23a5d-86ef-48d1-85c7-0fd9886417c8",
-      "https://github.com/user-attachments/assets/fa7d9a53-aa48-4b64-81f6-7005692f19f6"
     ],
     "releaseKeyword": "apk"
   },
