@@ -52363,7 +52363,7 @@
     "id": "arca",
     "name": "Arca",
     "description": "Arca is a high-performance, offline-first archive engine and file manager for Android, built with Jetpack Compose Material 3 Expressive and a Rust JNI native core",
-    "icon": "https://raw.githubusercontent.com/rootLocalGhost/Arca/b554275e316d890dfe01fc76fc65d712b5238554/assets/icon.png",
+    "icon": "https://raw.githubusercontent.com/rootLocalGhost/Arca/aac898eb767be43f6c1c6e0dd70a0b2e37214106/assets/icon.png",
     "version": "Latest",
     "latestVersion": "Latest",
     "downloadUrl": "#",
@@ -52378,11 +52378,11 @@
     "author": "rootLocalGhost",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/rootLocalGhost/Arca/b554275e316d890dfe01fc76fc65d712b5238554/assets/screenshots/main_screen.png",
-      "https://raw.githubusercontent.com/rootLocalGhost/Arca/b554275e316d890dfe01fc76fc65d712b5238554/assets/screenshots/root_folder.png",
-      "https://raw.githubusercontent.com/rootLocalGhost/Arca/b554275e316d890dfe01fc76fc65d712b5238554/assets/screenshots/data_folder.png",
-      "https://raw.githubusercontent.com/rootLocalGhost/Arca/b554275e316d890dfe01fc76fc65d712b5238554/assets/screenshots/actions.png",
-      "https://raw.githubusercontent.com/rootLocalGhost/Arca/b554275e316d890dfe01fc76fc65d712b5238554/assets/screenshots/zip_actions.png"
+      "https://raw.githubusercontent.com/rootLocalGhost/Arca/aac898eb767be43f6c1c6e0dd70a0b2e37214106/assets/screenshots/main_screen.png",
+      "https://raw.githubusercontent.com/rootLocalGhost/Arca/aac898eb767be43f6c1c6e0dd70a0b2e37214106/assets/screenshots/root_folder.png",
+      "https://raw.githubusercontent.com/rootLocalGhost/Arca/aac898eb767be43f6c1c6e0dd70a0b2e37214106/assets/screenshots/data_folder.png",
+      "https://raw.githubusercontent.com/rootLocalGhost/Arca/aac898eb767be43f6c1c6e0dd70a0b2e37214106/assets/screenshots/folder_actions.png",
+      "https://raw.githubusercontent.com/rootLocalGhost/Arca/aac898eb767be43f6c1c6e0dd70a0b2e37214106/assets/screenshots/zip_actions.png"
     ],
     "releaseKeyword": "apk"
   },
@@ -63940,12 +63940,14 @@
     "author": "peppicry",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/peppicry/Hz-Monitor/main/docs/images/monitor.png",
-      "https://raw.githubusercontent.com/peppicry/Hz-Monitor/main/docs/images/indicator.png",
-      "https://raw.githubusercontent.com/peppicry/Hz-Monitor/main/docs/images/rates.png",
-      "https://raw.githubusercontent.com/peppicry/Hz-Monitor/main/docs/images/profiles.png",
-      "https://raw.githubusercontent.com/peppicry/Hz-Monitor/main/docs/images/resolution.png",
-      "https://raw.githubusercontent.com/peppicry/Hz-Monitor/main/docs/images/appearance.png"
+      "https://raw.githubusercontent.com/peppicry/Hz-Monitor/e7324f152c745d5de8f3b4493b2aeda95f98da80/docs/images/monitor.png",
+      "https://raw.githubusercontent.com/peppicry/Hz-Monitor/e7324f152c745d5de8f3b4493b2aeda95f98da80/docs/images/history.png",
+      "https://raw.githubusercontent.com/peppicry/Hz-Monitor/e7324f152c745d5de8f3b4493b2aeda95f98da80/docs/images/rates.png",
+      "https://raw.githubusercontent.com/peppicry/Hz-Monitor/e7324f152c745d5de8f3b4493b2aeda95f98da80/docs/images/resolution.png",
+      "https://raw.githubusercontent.com/peppicry/Hz-Monitor/e7324f152c745d5de8f3b4493b2aeda95f98da80/docs/images/preview.png",
+      "https://raw.githubusercontent.com/peppicry/Hz-Monitor/e7324f152c745d5de8f3b4493b2aeda95f98da80/docs/images/preferences.png",
+      "https://raw.githubusercontent.com/peppicry/Hz-Monitor/e7324f152c745d5de8f3b4493b2aeda95f98da80/docs/images/appearance.png",
+      "https://raw.githubusercontent.com/peppicry/Hz-Monitor/e7324f152c745d5de8f3b4493b2aeda95f98da80/docs/images/indicator.png"
     ],
     "releaseKeyword": "apk"
   },
