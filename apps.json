@@ -57254,11 +57254,12 @@
     "author": "sahillmeer",
     "officialSite": "",
     "screenshots": [
-      "https://raw.githubusercontent.com/sahillmeer/LifeOS/main/screenshots/IMG_20261217_204515.png",
-      "https://raw.githubusercontent.com/sahillmeer/LifeOS/main/screenshots/IMG_20261217_202423.jpg",
-      "https://raw.githubusercontent.com/sahillmeer/LifeOS/main/screenshots/IMG_20261217_202435.jpg",
-      "https://raw.githubusercontent.com/sahillmeer/LifeOS/main/screenshots/IMG_20261217_204534.png",
-      "https://raw.githubusercontent.com/sahillmeer/LifeOS/main/screenshots/IMG_20261217_204553.png"
+      "https://raw.githubusercontent.com/sahillmeer/LifeOS/main/promotional-screenshots/lifeos-v0.2.0-home-dashboard.jpg",
+      "https://raw.githubusercontent.com/sahillmeer/LifeOS/main/promotional-screenshots/lifeos-v0.2.0-tasks.jpg",
+      "https://raw.githubusercontent.com/sahillmeer/LifeOS/main/promotional-screenshots/lifeos-v0.2.0-habits.jpg",
+      "https://raw.githubusercontent.com/sahillmeer/LifeOS/main/promotional-screenshots/lifeos-v0.2.0-insights.jpg",
+      "https://raw.githubusercontent.com/sahillmeer/LifeOS/main/promotional-screenshots/lifeos-v0.2.0-goals.jpg",
+      "https://raw.githubusercontent.com/sahillmeer/LifeOS/main/promotional-screenshots/lifeos-v0.2.0-explore-tools.jpg"
     ],
     "releaseKeyword": "apk"
   },
