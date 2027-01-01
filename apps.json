@@ -67587,5 +67587,26 @@
       "https://raw.githubusercontent.com/nikosavola/Sofabell/main/src/watch/fastlane/metadata/android/en-US/images/wearScreenshots/2.png"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "dream-ui",
+    "name": "Dream UI",
+    "description": "Ultra-light (84 KB) headless .mtz theme applier for MIUI/HyperOS — open or share any .mtz file to apply it, with a 'Keep applying' Quick Settings tile and persistent Shizuku background guard that stops ThemeManager resetting your theme. No launcher icon by design. Android 8.0–16.",
+    "icon": "https://raw.githubusercontent.com/Thunder-Emparor/dream-ui/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/Thunder-Emparor/dream-ui",
+    "githubRepo": "Thunder-Emparor/dream-ui",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.dream.ui",
+    "category": "Customization",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "Thunder-Emparor",
+    "officialSite": "",
+    "screenshots": [],
+    "releaseKeyword": "apk"
   }
 ]
