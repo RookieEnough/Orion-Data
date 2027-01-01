@@ -68006,5 +68006,29 @@
       "https://raw.githubusercontent.com/sapanmalladev-arch/Who-is-the-imposter/main/screenshot3.png"
     ],
     "releaseKeyword": "apk"
+  },
+  {
+    "id": "accela",
+    "name": "ACCELA",
+    "description": "PC games on Android. Search for PC games, download them and keep them in a library on your phone or handheld, then open them in GameNative, GameHub or DroidDeck. If a game has a community Android port, ACCELA can set that up instead. Games are not included: search with your own Hubcap key or open a .zip you already have. Needs Android 8 or newer on an arm64 device.",
+    "icon": "https://raw.githubusercontent.com/33gsen/accela-android/main/accela-android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "version": "Latest",
+    "latestVersion": "Latest",
+    "downloadUrl": "#",
+    "repoUrl": "https://github.com/33gsen/accela-android",
+    "githubRepo": "33gsen/accela-android",
+    "gitlabRepo": "",
+    "gitlabDomain": "",
+    "packageName": "com.tachibanalabs.accela",
+    "category": "Games",
+    "platform": "Android",
+    "size": "Varies",
+    "author": "33gsen",
+    "officialSite": "https://acceladroid.com/",
+    "screenshots": [
+      "https://raw.githubusercontent.com/33gsen/accela-android/main/assets/readme/thor.webp",
+      "https://raw.githubusercontent.com/33gsen/accela-android/main/assets/readme/road-dark.webp"
+    ],
+    "releaseKeyword": "apk"
   }
 ]
