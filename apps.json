@@ -67812,32 +67812,6 @@
     "releaseKeyword": "apk"
   },
   {
-    "id": "alquran",
-    "name": "Alquran",
-    "description": "Al-Quran Al-Kareem",
-    "icon": "https://raw.githubusercontent.com/jaheent/alquran/main/android/app/src/main/assets/fonts/icon.png",
-    "version": "Latest",
-    "latestVersion": "Latest",
-    "downloadUrl": "#",
-    "repoUrl": "https://github.com/jaheent/alquran",
-    "githubRepo": "jaheent/alquran",
-    "gitlabRepo": "",
-    "gitlabDomain": "",
-    "packageName": "com.alquran.space",
-    "category": "Reading",
-    "platform": "Android",
-    "size": "Varies",
-    "author": "jaheent",
-    "officialSite": "",
-    "screenshots": [
-      "https://raw.githubusercontent.com/jaheent/alquran/main/docs/screenshots/home-dark.png",
-      "https://raw.githubusercontent.com/jaheent/alquran/main/docs/screenshots/surahs-dark.png",
-      "https://raw.githubusercontent.com/jaheent/alquran/main/docs/screenshots/home-light.png",
-      "https://raw.githubusercontent.com/jaheent/alquran/main/docs/screenshots/surahs-light.png"
-    ],
-    "releaseKeyword": "apk"
-  },
-  {
     "id": "materialx",
     "name": "MaterialX",
     "description": "Material Expressive X/Twitter client for Android",
