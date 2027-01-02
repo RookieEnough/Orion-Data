@@ -1,0 +1,1 @@
+{"biometric-bypass":{"description":"A simple Xposed module based on LSPosed's Modern Xposed API, that fast-forwards face unlock by skipping the biometric confirmation step in System UI on Android 10+.","screenshots":["https://raw.githubusercontent.com/hxreborn/biometric-bypass/master/fastlane/metadata/android/en-US/images/phoneScreenshots/01_module_enabled.png"]}}

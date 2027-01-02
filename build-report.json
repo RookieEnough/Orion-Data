@@ -1,0 +1,76 @@
+{
+ "apps": 2568,
+ "categories": {
+  "Anime": 51,
+  "Browsers": 44,
+  "Customization": 143,
+  "Development": 84,
+  "Education": 48,
+  "Educational": 1,
+  "Games": 68,
+  "Health": 49,
+  "Media": 348,
+  "Music": 254,
+  "News": 1,
+  "Privacy": 104,
+  "Productivity": 270,
+  "Reading": 87,
+  "Social": 96,
+  "Streaming": 1,
+  "TV": 1,
+  "Tools": 1,
+  "Utilities": 1,
+  "Utility": 914,
+  "media": 1,
+  "music": 1
+ },
+ "generated_at": "2027-01-02T13:16:57Z",
+ "legacy_mirror": {},
+ "notes": [
+  "2,337 of 2,568 apps had their placeholder version replaced by the live tag from the release data",
+  "2,162 of 2,568 apps carry a downloadCount summed from their repo's release assets"
+ ],
+ "repos": 2237,
+ "schema": 3,
+ "tiers": {
+  "0 catalog": {
+   "files": 256,
+   "largest_bytes": 4331,
+   "largest_path": "catalog/9f.bin",
+   "total_bytes": 502188
+  },
+  "1 versions": {
+   "files": 256,
+   "largest_bytes": 558,
+   "largest_path": "versions/9f.bin",
+   "total_bytes": 55858
+  },
+  "2 detail": {
+   "files": 2516,
+   "largest_bytes": 3561,
+   "largest_path": "detail/e1/eb.json",
+   "total_bytes": 2106855
+  },
+  "3 releases": {
+   "files": 2302,
+   "largest_bytes": 181132,
+   "largest_path": "releases/f9/81.json",
+   "total_bytes": 9179822
+  },
+  "apps.json (resolved)": {
+   "files": 1,
+   "largest_bytes": 3382774,
+   "largest_path": "apps.json",
+   "total_bytes": 3382774
+  },
+  "stars": {
+   "files": 1,
+   "largest_bytes": 0,
+   "largest_path": "",
+   "total_bytes": 64558
+  }
+ },
+ "warnings": [
+  "22 app(s) have a releaseKeyword that matches no asset in any of their releases, so the client cannot build a download link for them: android-tv-desktop-toolkit='apk', archivekey='apk', ascii-aesthetic-new-tab='apk', astraeus='apk', aurora='apk', chocolatey='cli', clamwin='setup', filee='apk', files='installer', illegalcord='apk', material-capsule='number', mirrovia='apk', nashi-app='apk', ola-s1-mods='apk', parabolic='apk', ..."
+ ]
+}
