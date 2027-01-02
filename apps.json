@@ -68939,36 +68939,6 @@
     "releaseKeyword": "apk"
   },
   {
-    "id": "five-prayers-android",
-    "name": "Five Prayers Android",
-    "description": "Five Prayers Android: A set of muslim tools",
-    "icon": "https://raw.githubusercontent.com/Five-Prayers/five-prayers-android/main/app/src/main/ic_launcher-playstore.png",
-    "version": "Latest",
-    "latestVersion": "Latest",
-    "downloadUrl": "#",
-    "repoUrl": "https://github.com/Five-Prayers/five-prayers-android",
-    "githubRepo": "Five-Prayers/five-prayers-android",
-    "gitlabRepo": "",
-    "gitlabDomain": "",
-    "packageName": "com.hbouzidi.fiveprayers",
-    "category": "Productivity",
-    "platform": "Android",
-    "size": "Varies",
-    "author": "Five-Prayers",
-    "officialSite": "",
-    "screenshots": [
-      "https://raw.githubusercontent.com/Five-Prayers/five-prayers-android/main/screenshots/pixel_4xl/Screenshot_0.png",
-      "https://raw.githubusercontent.com/Five-Prayers/five-prayers-android/main/screenshots/pixel_4xl/Screenshot_1.png",
-      "https://raw.githubusercontent.com/Five-Prayers/five-prayers-android/main/screenshots/pixel_4xl/Screenshot_2.png",
-      "https://raw.githubusercontent.com/Five-Prayers/five-prayers-android/main/screenshots/pixel_4xl/Screenshot_3.png",
-      "https://raw.githubusercontent.com/Five-Prayers/five-prayers-android/main/screenshots/pixel_4xl/Screenshot_4.png",
-      "https://raw.githubusercontent.com/Five-Prayers/five-prayers-android/main/screenshots/pixel_4xl/Screenshot_5.png",
-      "https://raw.githubusercontent.com/Five-Prayers/five-prayers-android/main/screenshots/pixel_4xl/Screenshot_6.png",
-      "https://raw.githubusercontent.com/Five-Prayers/five-prayers-android/main/screenshots/pixel_4xl/Screenshot_7.png"
-    ],
-    "releaseKeyword": "apk"
-  },
-  {
     "id": "twidget",
     "name": "Twidget",
     "description": "X/Twitter follower dashboard with One UI design",
